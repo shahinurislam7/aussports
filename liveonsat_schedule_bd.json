@@ -4,6 +4,17 @@
     "Start_Time": "02:00",
     "End_Time": "04:30",
     "League": "Carabao Cup",
+    "Matchup": "Manchester City - Bradford City",
+    "Services": [
+      "Paramount+",
+      "DAZN Canada"
+    ]
+  },
+  {
+    "Date": "2026-12-16",
+    "Start_Time": "02:00",
+    "End_Time": "04:30",
+    "League": "Carabao Cup",
     "Matchup": "Manchester City vs Bradford City",
     "Services": [
       "Action 24 Hellas",
@@ -62,9 +73,9 @@
     ]
   },
   {
-    "Date": "2026-12-16",
-    "Start_Time": "13:00",
-    "End_Time": "15:30",
+    "Date": "2026-12-17",
+    "Start_Time": "02:00",
+    "End_Time": "04:30",
     "League": "Carabao Cup",
     "Matchup": "Liverpool FC - AFC Bournemouth",
     "Services": [
@@ -134,9 +145,9 @@
     ]
   },
   {
-    "Date": "2026-12-17",
-    "Start_Time": "13:00",
-    "End_Time": "15:30",
+    "Date": "2026-12-18",
+    "Start_Time": "02:00",
+    "End_Time": "04:30",
     "League": "Carabao Cup",
     "Matchup": "Fleetwood Town - Everton",
     "Services": [
