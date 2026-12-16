@@ -2,7 +2,7 @@
 """
 Live Match M3U Playlist Generator (Football + Cricket, Live + Upcoming)
 Timezone: Bangladesh Standard Time (Asia/Dhaka, GMT+6)
-Output: live_matches.m3u & cleaned generated_logos/ folder
+Output: live_matches.m3u, cleaned generated_logos/ & cleaned raw_upcoming_links/
 """
 
 import json
@@ -21,6 +21,7 @@ from PIL import Image, ImageDraw, ImageFilter, ImageFont
 BANGLADESH_TZ = pytz.timezone("Asia/Dhaka")
 
 GITHUB_RAW_BASE = "https://raw.githubusercontent.com/sani3122/sanify/main"
+GITHUB_REFS_RAW_BASE = "https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main"
 BRANDING_TEXT = "SANIFY TV"
 
 FOOTBALL_JSON_LOCAL = "liveonsat_schedule_bd.json"
@@ -43,7 +44,7 @@ FOOTBALL_ICON_FOLDERS = [
     "Bundesliga",
     "AFC Champions League Elite",
     "English Championship",
-    "football"
+    "football",
 ]
 CRICKET_ICON_FOLDER = "Cricket"
 
@@ -76,15 +77,20 @@ GROUP_LIVE_CRICKET = "CRICKET||🔴LIVE NOW"
 GROUP_UPCOMING_FOOTBALL = "FOOTBALL||🔜UPCOMING EVENT"
 GROUP_UPCOMING_CRICKET = "CRICKET||🔜UPCOMING EVENT"
 
-# Upcoming window (in hours) & loop video placeholder
+# Upcoming window (in hours) & per-match variant playlist generator
 UPCOMING_WINDOW_HOURS = 24
 UPCOMING_SOON_STREAM_URL = (
     "https://raw.githubusercontent.com/sani3122/zyphovy/refs/heads/main/stream-here/master.m3u8"
 )
+UPCOMING_STREAM_BANDWIDTH = 3300000
 UPCOMING_LOOP_STREAM = True
 
 M3U_OUTPUT_FILE = "live_matches.m3u"
 GENERATED_LOGOS_DIR = "generated_logos"
+RAW_UPCOMING_LINKS_DIR = "raw_upcoming_links"
+
+# Set to True if you want old posters/links kept until a separate cleanup step
+KEEP_OLD_POSTERS_UNTIL_CLEANUP = False
 
 IMAGE_CACHE: dict[str, Image.Image | None] = {}
 
@@ -519,7 +525,16 @@ def fetch_league_default_logo(league_name: str, sport: str) -> tuple[Image.Image
     return None, None
 
 
-# ==================== POSTER RENDERER ====================
+def find_existing_fallback_poster(poster_key: str) -> str | None:
+    if not os.path.isdir(GENERATED_LOGOS_DIR):
+        return None
+    for fname in os.listdir(GENERATED_LOGOS_DIR):
+        if fname.startswith(f"{poster_key}_") and fname.endswith(".png"):
+            return f"{GITHUB_RAW_BASE}/{GENERATED_LOGOS_DIR}/{fname}"
+    return None
+
+
+# ==================== POSTER & VARIANT M3U RENDERERS ====================
 def draw_centered_text(
     draw: ImageDraw.ImageDraw,
     text: str,
@@ -546,109 +561,142 @@ def create_match_poster(
     status: str,
     start_dt: datetime,
     poster_key: str,
-) -> tuple[str, str]:
-    league_raw, league_styled = fetch_league_default_logo(league, sport)
-    if league_raw is not None and league_styled is not None:
-        raw_home = raw_away = league_raw
-        home_logo = away_logo = league_styled
-    else:
-        raw_home, home_logo = get_raw_and_styled_logo(home_team, sport)
-        raw_away, away_logo = get_raw_and_styled_logo(away_team, sport) if away_team else (None, None)
-
-    if sport == "cricket":
-        left_fallback = (26, 155, 78)
-        right_fallback = (210, 34, 52)
-    else:
-        left_fallback = (34, 98, 205)
-        right_fallback = (210, 38, 56)
-
-    left_rgb = extract_vibrant_bg_rgb(raw_home, left_fallback)
-    if away_team:
-        right_rgb = extract_vibrant_bg_rgb(raw_away, right_fallback)
-    else:
-        right_rgb = extract_vibrant_bg_rgb(raw_home, right_fallback)
-
-    card = build_angled_split_background(left_rgb, right_rgb)
-    draw = ImageDraw.Draw(card)
-
-    is_live = status == "LIVE"
-    badge_text = "● LIVE" if is_live else "● UPCOMING"
-    badge_bg = (165, 24, 38, 240) if is_live else (155, 115, 18, 240)
-    badge_fg = (255, 120, 135, 255) if is_live else (255, 228, 95, 255)
-
-    draw.rounded_rectangle([40, 32, 225, 78], radius=22, fill=badge_bg)
-    draw.text((60, 41), badge_text, font=FONT_BADGE, fill=badge_fg)
-
-    time_label = start_dt.strftime("%b %d, %Y %I:%M %p BST").upper()
-    t_bbox = draw.textbbox((0, 0), time_label, font=FONT_TIME)
-    t_w = t_bbox[2] - t_bbox[0]
-    draw.text((CARD_W - 40 - t_w + 1, 43), time_label, font=FONT_TIME, fill=(0, 0, 0, 140))
-    draw.text((CARD_W - 40 - t_w, 42), time_label, font=FONT_TIME, fill=(248, 250, 255, 245))
-
-    draw_centered_text(draw, sport.upper(), CARD_W // 2, 120, FONT_SPORT, (245, 248, 255, 235))
-
-    if away_team:
-        left_cx = int(CARD_W * 0.23)
-        right_cx = int(CARD_W * 0.77)
-        slot_top = 205
-        slot_h = 235
-
-        if home_logo:
-            card.paste(
-                home_logo,
-                (left_cx - home_logo.width // 2, slot_top + (slot_h - home_logo.height) // 2),
-                home_logo,
-            )
-        else:
-            draw.ellipse(
-                [left_cx - 80, slot_top + 35, left_cx + 80, slot_top + 195],
-                fill=(255, 255, 255, 40),
-                outline=LOGO_STROKE_COLOR,
-                width=4,
-            )
-            abbr = "".join(w[0] for w in home_team.split()[:2]).upper() or "H"
-            draw_centered_text(draw, abbr, left_cx, slot_top + 94, FONT_LEAGUE, (255, 255, 255, 255))
-
-        if away_logo:
-            card.paste(
-                away_logo,
-                (right_cx - away_logo.width // 2, slot_top + (slot_h - away_logo.height) // 2),
-                away_logo,
-            )
-        else:
-            draw.ellipse(
-                [right_cx - 80, slot_top + 35, right_cx + 80, slot_top + 195],
-                fill=(255, 255, 255, 40),
-                outline=LOGO_STROKE_COLOR,
-                width=4,
-            )
-            abbr = "".join(w[0] for w in away_team.split()[:2]).upper() or "A"
-            draw_centered_text(draw, abbr, right_cx, slot_top + 94, FONT_LEAGUE, (255, 255, 255, 255))
-
-        draw_centered_text(draw, "VS", CARD_W // 2, slot_top + 82, FONT_VS, (255, 255, 255, 255))
-
-        draw_centered_text(draw, home_team.upper()[:22], left_cx, 495, FONT_TEAM, (255, 255, 255, 255))
-        draw_centered_text(draw, away_team.upper()[:22], right_cx, 495, FONT_TEAM, (255, 255, 255, 255))
-    else:
-        center_logo = home_logo
-        if center_logo:
-            card.paste(
-                center_logo,
-                (CARD_W // 2 - center_logo.width // 2, 200),
-                center_logo,
-            )
-        title_text = (home_team or league).upper()[:30]
-        draw_centered_text(draw, title_text, CARD_W // 2, 485, FONT_LEAGUE, (255, 255, 255, 255))
-
-    draw_centered_text(draw, BRANDING_TEXT.upper(), CARD_W // 2, CARD_H - 42, FONT_BRAND, (240, 245, 255, 200))
-
+    rand_code: str | None = None,
+) -> tuple[str, str, str]:
     os.makedirs(GENERATED_LOGOS_DIR, exist_ok=True)
-    rand_code = generate_9digit_code()
-    out_filename = f"{poster_key}_{rand_code}.png"
+    code = rand_code or generate_9digit_code()
+    out_filename = f"{poster_key}_{code}.png"
     out_path = os.path.join(GENERATED_LOGOS_DIR, out_filename)
-    card.convert("RGB").save(out_path, format="PNG", optimize=True)
 
-    return out_filename, f"{GITHUB_RAW_BASE}/{GENERATED_LOGOS_DIR}/{out_filename}"
+    try:
+        league_raw, league_styled = fetch_league_default_logo(league, sport)
+        if league_raw is not None and league_styled is not None:
+            raw_home = raw_away = league_raw
+            home_logo = away_logo = league_styled
+        else:
+            raw_home, home_logo = get_raw_and_styled_logo(home_team, sport)
+            raw_away, away_logo = get_raw_and_styled_logo(away_team, sport) if away_team else (None, None)
+
+        if sport == "cricket":
+            left_fallback = (26, 155, 78)
+            right_fallback = (210, 34, 52)
+        else:
+            left_fallback = (34, 98, 205)
+            right_fallback = (210, 38, 56)
+
+        left_rgb = extract_vibrant_bg_rgb(raw_home, left_fallback)
+        if away_team:
+            right_rgb = extract_vibrant_bg_rgb(raw_away, right_fallback)
+        else:
+            right_rgb = extract_vibrant_bg_rgb(raw_home, right_fallback)
+
+        card = build_angled_split_background(left_rgb, right_rgb)
+        draw = ImageDraw.Draw(card)
+
+        is_live = status == "LIVE"
+        badge_text = "● LIVE" if is_live else "● UPCOMING"
+        badge_bg = (165, 24, 38, 240) if is_live else (155, 115, 18, 240)
+        badge_fg = (255, 120, 135, 255) if is_live else (255, 228, 95, 255)
+
+        draw.rounded_rectangle([40, 32, 225, 78], radius=22, fill=badge_bg)
+        draw.text((60, 41), badge_text, font=FONT_BADGE, fill=badge_fg)
+
+        time_label = start_dt.strftime("%b %d, %Y %I:%M %p BST").upper()
+        t_bbox = draw.textbbox((0, 0), time_label, font=FONT_TIME)
+        t_w = t_bbox[2] - t_bbox[0]
+        draw.text((CARD_W - 40 - t_w + 1, 43), time_label, font=FONT_TIME, fill=(0, 0, 0, 140))
+        draw.text((CARD_W - 40 - t_w, 42), time_label, font=FONT_TIME, fill=(248, 250, 255, 245))
+
+        draw_centered_text(draw, sport.upper(), CARD_W // 2, 120, FONT_SPORT, (245, 248, 255, 235))
+
+        if away_team:
+            left_cx = int(CARD_W * 0.23)
+            right_cx = int(CARD_W * 0.77)
+            slot_top = 205
+            slot_h = 235
+
+            if home_logo:
+                card.paste(
+                    home_logo,
+                    (left_cx - home_logo.width // 2, slot_top + (slot_h - home_logo.height) // 2),
+                    home_logo,
+                )
+            else:
+                draw.ellipse(
+                    [left_cx - 80, slot_top + 35, left_cx + 80, slot_top + 195],
+                    fill=(255, 255, 255, 40),
+                    outline=LOGO_STROKE_COLOR,
+                    width=4,
+                )
+                abbr = "".join(w[0] for w in home_team.split()[:2]).upper() or "H"
+                draw_centered_text(draw, abbr, left_cx, slot_top + 94, FONT_LEAGUE, (255, 255, 255, 255))
+
+            if away_logo:
+                card.paste(
+                    away_logo,
+                    (right_cx - away_logo.width // 2, slot_top + (slot_h - away_logo.height) // 2),
+                    away_logo,
+                )
+            else:
+                draw.ellipse(
+                    [right_cx - 80, slot_top + 35, right_cx + 80, slot_top + 195],
+                    fill=(255, 255, 255, 40),
+                    outline=LOGO_STROKE_COLOR,
+                    width=4,
+                )
+                abbr = "".join(w[0] for w in away_team.split()[:2]).upper() or "A"
+                draw_centered_text(draw, abbr, right_cx, slot_top + 94, FONT_LEAGUE, (255, 255, 255, 255))
+
+            draw_centered_text(draw, "VS", CARD_W // 2, slot_top + 82, FONT_VS, (255, 255, 255, 255))
+
+            draw_centered_text(draw, home_team.upper()[:22], left_cx, 495, FONT_TEAM, (255, 255, 255, 255))
+            draw_centered_text(draw, away_team.upper()[:22], right_cx, 495, FONT_TEAM, (255, 255, 255, 255))
+        else:
+            center_logo = home_logo
+            if center_logo:
+                card.paste(
+                    center_logo,
+                    (CARD_W // 2 - center_logo.width // 2, 200),
+                    center_logo,
+                )
+            title_text = (home_team or league).upper()[:30]
+            draw_centered_text(draw, title_text, CARD_W // 2, 485, FONT_LEAGUE, (255, 255, 255, 255))
+
+        draw_centered_text(draw, BRANDING_TEXT.upper(), CARD_W // 2, CARD_H - 42, FONT_BRAND, (240, 245, 255, 200))
+
+        card.convert("RGB").save(out_path, format="PNG", optimize=True)
+        return out_filename, f"{GITHUB_RAW_BASE}/{GENERATED_LOGOS_DIR}/{out_filename}", code
+    except Exception as e:
+        print(f"⚠️ Poster render failed for {poster_key}: {e}")
+        fallback_url = find_existing_fallback_poster(poster_key)
+        if fallback_url:
+            return "", fallback_url, code
+        return out_filename, f"{GITHUB_RAW_BASE}/{GENERATED_LOGOS_DIR}/{out_filename}", code
+
+
+def create_upcoming_variant_m3u(match_slug: str, rand_code: str) -> tuple[str, str]:
+    """
+    Creates raw_upcoming_links/<match_slug>_upcoming_<rand_code>.m3u8 pointing
+    to UPCOMING_SOON_STREAM_URL, and returns (filename, raw_url).
+    """
+    os.makedirs(RAW_UPCOMING_LINKS_DIR, exist_ok=True)
+    out_filename = f"{match_slug}_upcoming_{rand_code}.m3u8"
+    out_path = os.path.join(RAW_UPCOMING_LINKS_DIR, out_filename)
+
+    content = "\n".join(
+        [
+            "#EXTM3U",
+            "#EXT-X-VERSION:3",
+            f"#EXT-X-STREAM-INF:PROGRAM-ID=1,BANDWIDTH={UPCOMING_STREAM_BANDWIDTH}",
+            UPCOMING_SOON_STREAM_URL,
+        ]
+    ) + "\n"
+
+    with open(out_path, "w", encoding="utf-8") as f:
+        f.write(content)
+
+    raw_url = f"{GITHUB_REFS_RAW_BASE}/{RAW_UPCOMING_LINKS_DIR}/{out_filename}"
+    return out_filename, raw_url
 
 
 # ==================== SCHEDULE & M3U ====================
@@ -683,6 +731,7 @@ def process_sport_schedule(
     channel_links: dict[str, list[dict]],
     now_bd: datetime,
     active_poster_files: set,
+    active_upcoming_m3u_files: set,
 ) -> tuple[list[str], int]:
     entries = []
     matched_count = 0
@@ -707,15 +756,18 @@ def process_sport_schedule(
             continue
 
         home_team, away_team = split_teams(matchup)
-        base_slug = re.sub(r"[^a-z0-9]+", "_", f"{sport}_{matchup}".lower()).strip("_")
+        match_slug = re.sub(r"[^a-z0-9]+", "_", matchup.lower()).strip("_") or "match"
+        poster_base_slug = re.sub(r"[^a-z0-9]+", "_", f"{sport}_{matchup}".lower()).strip("_")
+        rand_code = generate_9digit_code()
 
         if start_dt <= now_bd <= end_dt:
             matched_count += 1
-            poster_key = f"{base_slug}_live"
-            out_filename, logo_url = create_match_poster(
-                home_team, away_team, league, sport, "LIVE", start_dt, poster_key
+            poster_key = f"{poster_base_slug}_live"
+            out_filename, logo_url, _ = create_match_poster(
+                home_team, away_team, league, sport, "LIVE", start_dt, poster_key, rand_code
             )
-            active_poster_files.add(out_filename)
+            if out_filename:
+                active_poster_files.add(out_filename)
             group_title = GROUP_LIVE_CRICKET if sport == "cricket" else GROUP_LIVE_FOOTBALL
 
             total_streams = len(available_streams)
@@ -730,11 +782,16 @@ def process_sport_schedule(
 
         elif now_bd < start_dt <= upcoming_cutoff:
             matched_count += 1
-            poster_key = f"{base_slug}_upcoming"
-            out_filename, logo_url = create_match_poster(
-                home_team, away_team, league, sport, "UPCOMING", start_dt, poster_key
+            poster_key = f"{poster_base_slug}_upcoming"
+            out_filename, logo_url, _ = create_match_poster(
+                home_team, away_team, league, sport, "UPCOMING", start_dt, poster_key, rand_code
             )
-            active_poster_files.add(out_filename)
+            if out_filename:
+                active_poster_files.add(out_filename)
+
+            variant_filename, variant_url = create_upcoming_variant_m3u(match_slug, rand_code)
+            active_upcoming_m3u_files.add(variant_filename)
+
             group_title = (
                 GROUP_UPCOMING_CRICKET if sport == "cricket" else GROUP_UPCOMING_FOOTBALL
             )
@@ -746,10 +803,37 @@ def process_sport_schedule(
             ]
             if UPCOMING_LOOP_STREAM:
                 lines.append("#EXTVLCOPT:input-repeat=-1")
-            lines.extend(format_stream_lines(UPCOMING_SOON_STREAM_URL))
+            lines.extend(format_stream_lines(variant_url))
             entries.append("\n".join(lines))
 
     return entries, matched_count
+
+
+def cleanup_expired_files(active_poster_files: set, active_upcoming_m3u_files: set):
+    """Deletes old posters and upcoming variant M3Us ONLY after new files & M3U are written."""
+    if KEEP_OLD_POSTERS_UNTIL_CLEANUP:
+        print("ℹ️ KEEP_OLD_POSTERS_UNTIL_CLEANUP is True; skipping expired file cleanup.")
+        return
+
+    if os.path.exists(GENERATED_LOGOS_DIR):
+        for file in os.listdir(GENERATED_LOGOS_DIR):
+            if file.endswith(".png") and file not in active_poster_files:
+                file_path = os.path.join(GENERATED_LOGOS_DIR, file)
+                try:
+                    os.remove(file_path)
+                    print(f"🗑️ Deleted expired poster: {file}")
+                except Exception as e:
+                    print(f"⚠️ Failed to delete {file}: {e}")
+
+    if os.path.exists(RAW_UPCOMING_LINKS_DIR):
+        for file in os.listdir(RAW_UPCOMING_LINKS_DIR):
+            if file.endswith(".m3u8") and file not in active_upcoming_m3u_files:
+                file_path = os.path.join(RAW_UPCOMING_LINKS_DIR, file)
+                try:
+                    os.remove(file_path)
+                    print(f"🗑️ Deleted expired upcoming M3U: {file}")
+                except Exception as e:
+                    print(f"⚠️ Failed to delete {file}: {e}")
 
 
 def generate_m3u():
@@ -762,30 +846,36 @@ def generate_m3u():
 
     m3u_entries = ["#EXTM3U"]
     active_poster_files = set()
+    active_upcoming_m3u_files = set()
 
+    # Step 1: Generate all new posters, upcoming variant M3Us & M3U entries first
     fb_entries, fb_count = process_sport_schedule(
-        football_schedule, "football", channel_links, now_bd, active_poster_files
+        football_schedule,
+        "football",
+        channel_links,
+        now_bd,
+        active_poster_files,
+        active_upcoming_m3u_files,
     )
     cr_entries, cr_count = process_sport_schedule(
-        cricket_schedule, "cricket", channel_links, now_bd, active_poster_files
+        cricket_schedule,
+        "cricket",
+        channel_links,
+        now_bd,
+        active_poster_files,
+        active_upcoming_m3u_files,
     )
 
     m3u_entries.extend(fb_entries)
     m3u_entries.extend(cr_entries)
     total_matches = fb_count + cr_count
 
-    if os.path.exists(GENERATED_LOGOS_DIR):
-        for file in os.listdir(GENERATED_LOGOS_DIR):
-            if file.endswith(".png") and file not in active_poster_files:
-                file_path = os.path.join(GENERATED_LOGOS_DIR, file)
-                try:
-                    os.remove(file_path)
-                    print(f"🗑️ Deleted expired poster: {file}")
-                except Exception as e:
-                    print(f"⚠️ Failed to delete {file}: {e}")
-
+    # Step 2: Write the new live_matches.m3u file
     with open(M3U_OUTPUT_FILE, "w", encoding="utf-8") as f:
         f.write("\n".join(m3u_entries) + "\n")
+
+    # Step 3: Clean up expired posters & upcoming variant M3Us only AFTER new outputs are ready
+    cleanup_expired_files(active_poster_files, active_upcoming_m3u_files)
 
     print(
         f"✅ M3U Playlist generated with {total_matches} active/upcoming matches "
