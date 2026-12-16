@@ -4,17 +4,6 @@
     "Start_Time": "02:00",
     "End_Time": "04:30",
     "League": "Carabao Cup",
-    "Matchup": "Liverpool FC - AFC Bournemouth",
-    "Services": [
-      "Paramount+",
-      "DAZN Canada"
-    ]
-  },
-  {
-    "Date": "2026-12-17",
-    "Start_Time": "02:00",
-    "End_Time": "04:30",
-    "League": "Carabao Cup",
     "Matchup": "Liverpool vs Bournemouth",
     "Services": [
       "Action 24 Hellas",
@@ -86,18 +75,6 @@
     "Start_Time": "02:00",
     "End_Time": "04:30",
     "League": "Carabao Cup",
-    "Matchup": "Fleetwood Town - Everton",
-    "Services": [
-      "Paramount+",
-      "CBS Golazo Network",
-      "DAZN Canada"
-    ]
-  },
-  {
-    "Date": "2026-12-18",
-    "Start_Time": "02:00",
-    "End_Time": "04:30",
-    "League": "Carabao Cup",
     "Matchup": "Fleetwood Town vs Everton",
     "Services": [
       "Arena Premium 1 Slovenija",
@@ -141,21 +118,6 @@
       "Viaplay TV Suomi HD",
       "ViaPlay TV+ Nederland",
       "ViaPlay Ísland HD"
-    ]
-  },
-  {
-    "Date": "2026-12-18",
-    "Start_Time": "12:30",
-    "End_Time": "15:00",
-    "League": "Bundesliga",
-    "Matchup": "Bayern München - Werder Bremen",
-    "Services": [
-      "Peacock ES",
-      "NBC Universo",
-      "TeleXitos",
-      "Fandango",
-      "DAZN Canada",
-      "Show more"
     ]
   },
   {
@@ -222,6 +184,21 @@
       "TV4 Sportkanalen HD",
       "VG+ Sport Norge",
       "Ziggo Sport 2"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "01:30",
+    "End_Time": "04:00",
+    "League": "Bundesliga",
+    "Matchup": "Bayern München - Werder Bremen",
+    "Services": [
+      "Peacock ES",
+      "NBC Universo",
+      "TeleXitos",
+      "Fandango",
+      "DAZN Canada",
+      "Show more"
     ]
   },
   {
@@ -336,34 +313,6 @@
       "TV4 Play Sverige",
       "VG+ Sport Norge",
       "Ziggo Sport 2"
-    ]
-  },
-  {
-    "Date": "2026-12-19",
-    "Start_Time": "07:30",
-    "End_Time": "10:00",
-    "League": "Bundesliga",
-    "Matchup": "Bayer Leverkusen - Eintracht Frankfurt",
-    "Services": [
-      "Peacock ES",
-      "Telemundo",
-      "Fandango",
-      "DAZN Canada",
-      "OneSoccer"
-    ]
-  },
-  {
-    "Date": "2026-12-19",
-    "Start_Time": "10:30",
-    "End_Time": "13:00",
-    "League": "Bundesliga",
-    "Matchup": "RB Leipzig - Borussia Dortmund",
-    "Services": [
-      "Sling TV",
-      "Peacock ES",
-      "USA Network",
-      "DAZN Canada",
-      "OneSoccer"
     ]
   },
   {
@@ -494,6 +443,20 @@
       "TV2 Sport Premium HD",
       "ViaPlay Norge HD",
       "Ziggo Sport 2"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "20:30",
+    "End_Time": "23:00",
+    "League": "Bundesliga",
+    "Matchup": "Bayer Leverkusen - Eintracht Frankfurt",
+    "Services": [
+      "Peacock ES",
+      "Telemundo",
+      "Fandango",
+      "DAZN Canada",
+      "OneSoccer"
     ]
   },
   {
@@ -856,6 +819,20 @@
       "Telemundo",
       "WHDT-TV",
       "Show more"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "23:30",
+    "End_Time": "02:00",
+    "League": "Bundesliga",
+    "Matchup": "RB Leipzig - Borussia Dortmund",
+    "Services": [
+      "Sling TV",
+      "Peacock ES",
+      "USA Network",
+      "DAZN Canada",
+      "OneSoccer"
     ]
   },
   {
