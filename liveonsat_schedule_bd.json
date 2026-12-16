@@ -342,7 +342,9 @@
     "League": "Premier League",
     "Matchup": "Brentford - Newcastle United",
     "Services": [
+      "Sling TV",
       "NBC Universo",
+      "USA Network",
       "DAZN Canada"
     ]
   },
@@ -527,7 +529,9 @@
     "League": "Premier League",
     "Matchup": "Leeds United - Fulham",
     "Services": [
+      "Sling TV",
       "NBC Universo",
+      "USA Network",
       "DAZN Canada"
     ]
   },
@@ -688,6 +692,55 @@
       "ViaPlay Sverige HD",
       "ViaPlay TV Nederland HD",
       "VOYO Pro TV Romania"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "21:15",
+    "End_Time": "23:45",
+    "League": "La Liga",
+    "Matchup": "Valencia vs Espanyol",
+    "Services": [
+      "Arena Premium 3 BiH HD",
+      "Arena Premium 3 Srbija HD",
+      "beIN Sports 1 HD",
+      "beIN Sports MENA 9 HD",
+      "Canal+ Sport 1 Polska HD",
+      "Canal+ Sport 6 Polska HD",
+      "DAZN 2 Portugal HD",
+      "DAZN Belgium",
+      "DAZN Deutsch",
+      "DAZN France",
+      "DAZN Italia",
+      "DAZN Japan",
+      "DAZN Portugal",
+      "Digi Sport 2 Romania HD",
+      "Disney+ Danmark",
+      "Disney+ France",
+      "Disney+ Suomi",
+      "Disney+ Sverige",
+      "ESPN+ USA",
+      "Fast Sports",
+      "LaLiga TV Bar HD",
+      "LaLiga TV UK",
+      "M+ LaLiga HD",
+      "M+ LaLiga HDR",
+      "Magenta Hellas Sport 4 League",
+      "MATCH! Futbol 2 HD",
+      "MAX Sport 4 Bulgaria HD",
+      "Megogo Futbol 2",
+      "Nova Sport 4 Czech HD",
+      "Prima Sport RO 2 HD",
+      "S Sport 1 Türkiye HD",
+      "S Sport+ Streaming",
+      "SportKlub 6 Hrvatska",
+      "Spíler 2 TV Hungary HD",
+      "SuperSport LaLiga HD",
+      "TSN Malta 4 HD",
+      "TV2 Play Norge",
+      "TV2 Sport Premium HD",
+      "ViaPlay Norge HD",
+      "Ziggo Sport 2"
     ]
   }
 ]
