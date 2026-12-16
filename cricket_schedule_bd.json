@@ -256,6 +256,18 @@
   },
   {
     "Date": "2026-12-19",
+    "Start_Time": "08:45",
+    "End_Time": "13:15",
+    "League": "Vijay Hazare Trophy",
+    "Matchup": "Puducherry vs Uttar Pradesh",
+    "Services": [
+      "Puducherry",
+      "Uttar Pradesh",
+      "STAR SPORTS KHEL"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
     "Start_Time": "13:30",
     "End_Time": "22:00",
     "League": "Test Match Cricket",
