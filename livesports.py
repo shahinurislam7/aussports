@@ -163,6 +163,8 @@ def normalize_league(league: str) -> str:
         return "Ligue 1"
     if "champions league" in league_lower and "afc" not in league_lower and "elite" not in league_lower:
         return "UEFA Champions League"
+    if "champions league" in league_lower or "afc" in league_lower or "elite" in league_lower:
+        return "AFC Champions League Elite"
     if "europa league" in league_lower:
         return "UEFA Europa League"
     if "conference league" in league_lower:
@@ -175,7 +177,7 @@ def normalize_league(league: str) -> str:
         return "FIFA World Cup"
     if "friendly" in league_lower:
         return "International Friendlies"
-    if "pro league" in league_lower or "saudi" in league_lower:
+    if "saudi pro league" in league_lower or "pro league" in league_lower:
         return "Saudi Pro League"
     return league.strip()
 
