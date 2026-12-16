@@ -29,28 +29,7 @@
     "Services": [
       "TNT Sports",
       "HBO Max",
-      "TNT Sports 1",
-      "India",
-      "Sri Lanka",
-      "JioHotstar",
-      "STAR SPORTS 2",
-      "STAR SPORTS 2 HINDI",
-      "TATA PLAY 4K",
-      "STAR SPORTS 2 TAMIL",
-      "SHOW MORE"
-    ]
-  },
-  {
-    "Date": "2026-12-16",
-    "Start_Time": "14:30",
-    "End_Time": "19:00",
-    "League": "Women's U19 Asia Cup",
-    "Matchup": "Sri Lanka U19 vs Nepal U19",
-    "Services": [
-      "Sri Lanka U19 - Nepal U19",
-      "SONY LIV SONY TEN 1",
-      "SONY LIV",
-      "SONY TEN 1"
+      "TNT Sports 1"
     ]
   },
   {
@@ -107,7 +86,10 @@
     "Services": [
       "TNT Sports",
       "HBO Max",
-      "TNT Sports 1"
+      "TNT Sports 1",
+      "Australia",
+      "New Zealand",
+      "EUROSPORT INDIA"
     ]
   },
   {
@@ -352,7 +334,10 @@
     "Services": [
       "TNT Sports",
       "HBO Max",
-      "TNT Sports 1"
+      "TNT Sports 1",
+      "Australia",
+      "New Zealand",
+      "EUROSPORT INDIA"
     ]
   },
   {
@@ -382,7 +367,10 @@
     "League": "Big Bash League",
     "Matchup": "Perth Scorchers vs Hobart Hurricanes",
     "Services": [
-      "Sky Sports"
+      "Sky Sports",
+      "Perth Scorchers",
+      "Hobart Hurricanes",
+      "EUROSPORT INDIA"
     ]
   },
   {
@@ -395,6 +383,17 @@
       "TNT Sports",
       "HBO Max",
       "TNT Sports 4"
+    ]
+  },
+  {
+    "Date": "2026-12-20",
+    "Start_Time": "20:00",
+    "End_Time": "00:30",
+    "League": "International League T20",
+    "Matchup": "TBA vs TBA",
+    "Services": [
+      "TBA",
+      "UNITE8 SPORTS 1"
     ]
   },
   {
@@ -415,6 +414,20 @@
       "TNT Sports",
       "HBO Max",
       "TNT Sports 3"
+    ]
+  },
+  {
+    "Date": "2026-12-21",
+    "Start_Time": "03:30",
+    "End_Time": "12:00",
+    "League": "Women's ODI",
+    "Matchup": "New Zealand vs Bangladesh",
+    "Services": [
+      "New Zealand",
+      "Bangladesh",
+      "SONY LIV SONY TEN 5",
+      "SONY LIV",
+      "SONY TEN 5"
     ]
   },
   {
