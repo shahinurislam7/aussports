@@ -151,6 +151,16 @@
   },
   {
     "Date": "2026-12-18",
+    "Start_Time": "17:30",
+    "End_Time": "22:00",
+    "League": "Indian Street Premier League",
+    "Matchup": "Falcon Risers Hyderabad vs Tiigers of Kolkata",
+    "Services": [
+      "STAR SPORTS KHEL"
+    ]
+  },
+  {
+    "Date": "2026-12-18",
     "Start_Time": "20:00",
     "End_Time": "00:30",
     "League": "International League T20",
@@ -159,6 +169,17 @@
       "TNT Sports",
       "HBO Max",
       "TNT Sports 3"
+    ]
+  },
+  {
+    "Date": "2026-12-18",
+    "Start_Time": "20:00",
+    "End_Time": "00:30",
+    "League": "International League T20",
+    "Matchup": "TBA vs TBA",
+    "Services": [
+      "TBA",
+      "UNITE8 SPORTS 1"
     ]
   },
   {
