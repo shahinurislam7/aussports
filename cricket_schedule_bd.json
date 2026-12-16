@@ -1,19 +1,6 @@
 [
   {
     "Date": "2026-12-16",
-    "Start_Time": "10:30",
-    "End_Time": "15:00",
-    "League": "Women's U19 Asia Cup",
-    "Matchup": "Bangladesh U19 vs UAE U19",
-    "Services": [
-      "Bangladesh U19 - UAE U19",
-      "SONY LIV SONY TEN 1",
-      "SONY LIV",
-      "SONY TEN 1"
-    ]
-  },
-  {
-    "Date": "2026-12-16",
     "Start_Time": "13:30",
     "End_Time": "22:00",
     "League": "One Day International",
@@ -163,7 +150,10 @@
     "League": "Big Bash League",
     "Matchup": "Hobart Hurricanes vs Brisbane Heat",
     "Services": [
-      "Sky Sports"
+      "Sky Sports",
+      "Hobart Hurricanes",
+      "Brisbane Heat",
+      "EUROSPORT INDIA"
     ]
   },
   {
@@ -209,6 +199,20 @@
       "HBO Max",
       "TNT Sports 3",
       "TNT Sports 10"
+    ]
+  },
+  {
+    "Date": "2026-12-18",
+    "Start_Time": "03:30",
+    "End_Time": "12:00",
+    "League": "Women's ODI",
+    "Matchup": "New Zealand vs Bangladesh",
+    "Services": [
+      "New Zealand",
+      "Bangladesh",
+      "SONY LIV SONY TEN 5",
+      "SONY LIV",
+      "SONY TEN 5"
     ]
   },
   {
@@ -323,7 +327,13 @@
     "Services": [
       "TNT Sports",
       "HBO Max",
-      "TNT Sports 3"
+      "TNT Sports 3",
+      "India",
+      "Sri Lanka",
+      "JioHotstar",
+      "STAR SPORTS 2",
+      "STAR SPORTS 2 HINDI",
+      "STAR SPORTS 2 TAMIL"
     ]
   },
   {
