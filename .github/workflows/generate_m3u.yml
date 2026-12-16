@@ -12,7 +12,7 @@ jobs:
   generate-m3u:
     runs-on: ubuntu-24.04
     steps:
-      - name: Checkout repository
+      - name: Checkout aussports
         uses: actions/checkout@v4
 
       - name: Set up Python 3.10
@@ -23,12 +23,12 @@ jobs:
       - name: Install Python dependencies
         run: |
           python -m pip install --upgrade pip
-          pip install requests beautifulsoup4 pytz Pillow aiohttp
+          pip install -r requirements.txt
 
       - name: Run generate_m3u.py
         run: python generate_m3u.py
 
-      - name: Publish live_matches.m3u and generated_logos to sani3122/sanify
+      - name: Publish live_matches.m3u, generated_logos, and raw_upcoming_links to sani3122/sanify
         env:
           PUBLIC_REPO_TOKEN: ${{ secrets.PUBLIC_REPO_TOKEN }}
         run: |
@@ -39,13 +39,21 @@ jobs:
           git clone "https://x-access-token:${PUBLIC_REPO_TOKEN}@github.com/sani3122/sanify.git" /tmp/public_publish
 
           cp live_matches.m3u /tmp/public_publish/live_matches.m3u
+
           rm -rf /tmp/public_publish/generated_logos
-          cp -r generated_logos /tmp/public_publish/generated_logos
+          if [ -d generated_logos ]; then
+            cp -r generated_logos /tmp/public_publish/generated_logos
+          fi
+
+          rm -rf /tmp/public_publish/raw_upcoming_links
+          if [ -d raw_upcoming_links ]; then
+            cp -r raw_upcoming_links /tmp/public_publish/raw_upcoming_links
+          fi
 
           cd /tmp/public_publish
           git add -A
           if ! git diff --staged --quiet; then
-            git commit -m "Update live_matches.m3u & posters [skip ci]"
+            git commit -m "Update live_matches.m3u, posters & upcoming links [skip ci]"
             git push origin main
           fi
           
