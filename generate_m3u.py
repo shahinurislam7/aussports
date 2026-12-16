@@ -80,7 +80,7 @@ GROUP_UPCOMING_CRICKET = "CRICKET||🔜UPCOMING EVENT"
 # Upcoming window (in hours) & per-match variant playlist generator
 UPCOMING_WINDOW_HOURS = 24
 UPCOMING_SOON_STREAM_URL = (
-    "https://raw.githubusercontent.com/sani3122/zyphovy/refs/heads/main/stream-here/master.m3u8"
+    "https://raw.githubusercontent.com/sani3122/zyphovy/refs/heads/main/stream-here/playlist-1.m3u8"
 )
 UPCOMING_STREAM_BANDWIDTH = 3300000
 UPCOMING_LOOP_STREAM = True
