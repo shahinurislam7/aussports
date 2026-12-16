@@ -145,8 +145,8 @@
   },
   {
     "Date": "2026-12-18",
-    "Start_Time": "10:30",
-    "End_Time": "13:00",
+    "Start_Time": "23:30",
+    "End_Time": "02:00",
     "League": "Serie A",
     "Matchup": "Frosinone - Lazio",
     "Services": [
@@ -333,33 +333,6 @@
       "TV4 Play Sverige",
       "VG+ Sport Norge",
       "Ziggo Sport 2"
-    ]
-  },
-  {
-    "Date": "2026-12-19",
-    "Start_Time": "10:00",
-    "End_Time": "12:30",
-    "League": "Serie A",
-    "Matchup": "AC Milan - Como",
-    "Services": [
-      "Paramount+",
-      "NBC Universo",
-      "TLN",
-      "DAZN Canada"
-    ]
-  },
-  {
-    "Date": "2026-12-19",
-    "Start_Time": "12:45",
-    "End_Time": "15:15",
-    "League": "Serie A",
-    "Matchup": "Roma - Juventus",
-    "Services": [
-      "Paramount+",
-      "Telemundo",
-      "CBS Golazo Network",
-      "TLN",
-      "DAZN Canada"
     ]
   }
 ]
