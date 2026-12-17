@@ -630,20 +630,6 @@
   },
   {
     "Date": "2026-12-18",
-    "Start_Time": "10:30",
-    "End_Time": "13:00",
-    "League": "Serie A",
-    "Matchup": "Frosinone - Lazio",
-    "Services": [
-      "Paramount+",
-      "NBC Universo",
-      "TeleXitos",
-      "CBS Golazo Network",
-      "DAZN Canada"
-    ]
-  },
-  {
-    "Date": "2026-12-18",
     "Start_Time": "22:00",
     "End_Time": "00:30",
     "League": "UEFA Champions League",
@@ -654,6 +640,20 @@
       "beIN Sports MENA 1 HD",
       "beIN Sports US 3",
       "DAZN Deutsch"
+    ]
+  },
+  {
+    "Date": "2026-12-18",
+    "Start_Time": "23:30",
+    "End_Time": "02:00",
+    "League": "Serie A",
+    "Matchup": "Frosinone - Lazio",
+    "Services": [
+      "Paramount+",
+      "NBC Universo",
+      "TeleXitos",
+      "CBS Golazo Network",
+      "DAZN Canada"
     ]
   },
   {
@@ -896,33 +896,6 @@
       "ViaPlay Suomi HD",
       "ViaPlay Sverige HD",
       "ViaPlay Ísland HD"
-    ]
-  },
-  {
-    "Date": "2026-12-19",
-    "Start_Time": "10:00",
-    "End_Time": "12:30",
-    "League": "Serie A",
-    "Matchup": "AC Milan - Como",
-    "Services": [
-      "Paramount+",
-      "NBC Universo",
-      "TLN",
-      "DAZN Canada"
-    ]
-  },
-  {
-    "Date": "2026-12-19",
-    "Start_Time": "12:45",
-    "End_Time": "15:15",
-    "League": "Serie A",
-    "Matchup": "Roma - Juventus",
-    "Services": [
-      "Paramount+",
-      "Telemundo",
-      "CBS Golazo Network",
-      "TLN",
-      "DAZN Canada"
     ]
   },
   {
@@ -1374,6 +1347,19 @@
     "Start_Time": "23:00",
     "End_Time": "01:30",
     "League": "Serie A",
+    "Matchup": "AC Milan - Como",
+    "Services": [
+      "Paramount+",
+      "NBC Universo",
+      "TLN",
+      "DAZN Canada"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "23:00",
+    "End_Time": "01:30",
+    "League": "Serie A",
     "Matchup": "AC Milan vs Como 1907",
     "Services": [
       "Arena Premium 2 BiH HD",
@@ -1430,8 +1416,7 @@
       "Peacock",
       "NBC",
       "Telemundo",
-      "WHDT-TV",
-      "Show more"
+      "DAZN Canada"
     ]
   },
   {
@@ -1630,6 +1615,20 @@
     "Start_Time": "01:45",
     "End_Time": "04:15",
     "League": "Serie A",
+    "Matchup": "Roma - Juventus",
+    "Services": [
+      "Paramount+",
+      "Telemundo",
+      "CBS Golazo Network",
+      "TLN",
+      "DAZN Canada"
+    ]
+  },
+  {
+    "Date": "2026-12-20",
+    "Start_Time": "01:45",
+    "End_Time": "04:15",
+    "League": "Serie A",
     "Matchup": "Roma vs Juventus",
     "Services": [
       "Arena 4 Hungary HD",
@@ -1734,20 +1733,6 @@
       "TV2 Sport 1 Norge HD",
       "ViaPlay Norge HD",
       "Ziggo Sport 1 HD"
-    ]
-  },
-  {
-    "Date": "2026-12-20",
-    "Start_Time": "12:45",
-    "End_Time": "15:15",
-    "League": "Serie A",
-    "Matchup": "Atalanta - Napoli",
-    "Services": [
-      "Paramount+",
-      "Telemundo",
-      "CBS Golazo Network",
-      "TLN",
-      "DAZN Canada"
     ]
   },
   {
@@ -1993,6 +1978,96 @@
       "TV2 Sport Premium HD",
       "ViaPlay Norge HD",
       "Ziggo Sport 1 HD"
+    ]
+  },
+  {
+    "Date": "2026-12-20",
+    "Start_Time": "22:30",
+    "End_Time": "01:00",
+    "League": "Premier League",
+    "Matchup": "Arsenal FC - Manchester United",
+    "Services": [
+      "Sling TV",
+      "Peacock",
+      "NBC",
+      "Telemundo",
+      "NBC Sports 4K",
+      "Show more"
+    ]
+  },
+  {
+    "Date": "2026-12-20",
+    "Start_Time": "22:30",
+    "End_Time": "01:00",
+    "League": "Premier League",
+    "Matchup": "Arsenal vs Manchester United",
+    "Services": [
+      "Arena Premium 1 BiH HD",
+      "Arena Premium 1 Srbija HD",
+      "Arena Sport 1 Hrvatska HD",
+      "Arena Sport 1 Slovenija HD",
+      "Astro Grandstand HD",
+      "Astro Premier League HD",
+      "Astro Sports UHD",
+      "beIN Connect MENA",
+      "beIN Connect Türkiye",
+      "beIN MENA 4K UHD",
+      "beIN Sports MENA 1 HD",
+      "beIN Sports MENA English 1 HD",
+      "beIN Sports Türkiye 3 HD",
+      "Canal+ Cesko HD",
+      "Canal+ Extra 1 Polska HD",
+      "Canal+ France HD",
+      "Canal+ France UHD HDR",
+      "Canal+ Live 1 France HD",
+      "Canal+ Sport Cesko HD",
+      "Coupang Play OTT",
+      "Cytavision Sports 3 HD",
+      "DAZN 1 Bar Espana",
+      "DAZN 1 Espana HD",
+      "DAZN Canada",
+      "DAZN España",
+      "DAZN Portugal",
+      "Diema Sport 2 HD",
+      "Go3 Extra Sport Baltics",
+      "Monomax Streaming",
+      "NBA TV USA HD",
+      "NBC Sports Network",
+      "Nova Sports Prime Hellas HD",
+      "Peacock Premium USA",
+      "Play Sports 1 Belgium",
+      "Premier League+",
+      "See Dansk HD",
+      "Setanta Sports 1 Eurasia HD",
+      "Setanta Sports Ukraine HD",
+      "Sky Go UK",
+      "Sky Sport 1 Austria HD",
+      "Sky Sport Premier League DE HD",
+      "Sky Sport Top Event HD",
+      "Sky Sport Uno Italia HD",
+      "Sky Sports Main Event HD",
+      "Sky Sports Main Event UHD",
+      "Sky Sports Premier League HD",
+      "Sky UK Ultra HD 1",
+      "Spíler 1 TV Hungary HD",
+      "SuperSport 3 Albania HD",
+      "SuperSport Grandstand HD",
+      "SuperSport Kickoff HD",
+      "SuperSport Premier League HD",
+      "SÝN Sport 1 Ísland HD",
+      "Telemundo USA",
+      "TSN Malta 2 HD",
+      "V Sport Premier League HD",
+      "V Sport Premium HD",
+      "V Sport Ultra 4K UHD",
+      "ViaPlay 2 Urheilu HD",
+      "ViaPlay Danmark HD",
+      "ViaPlay Nederland HD",
+      "ViaPlay Norge HD",
+      "ViaPlay Suomi HD",
+      "ViaPlay Sverige HD",
+      "ViaPlay TV Nederland HD",
+      "VOYO Pro TV Romania"
     ]
   }
 ]
