@@ -51,8 +51,8 @@
   },
   {
     "Date": "2026-12-18",
-    "Start_Time": "10:30",
-    "End_Time": "13:00",
+    "Start_Time": "23:30",
+    "End_Time": "02:00",
     "League": "Serie A",
     "Matchup": "Frosinone - Lazio",
     "Services": [
@@ -61,21 +61,6 @@
       "TeleXitos",
       "CBS Golazo Network",
       "DAZN Canada"
-    ]
-  },
-  {
-    "Date": "2026-12-18",
-    "Start_Time": "12:30",
-    "End_Time": "15:00",
-    "League": "Bundesliga",
-    "Matchup": "Bayern München - Werder Bremen",
-    "Services": [
-      "Peacock ES",
-      "NBC Universo",
-      "TeleXitos",
-      "Fandango",
-      "DAZN Canada",
-      "Show more"
     ]
   },
   {
@@ -128,6 +113,21 @@
       "TV4 Sportkanalen HD",
       "VG+ Sport Norge",
       "Ziggo Sport 2"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "01:30",
+    "End_Time": "04:00",
+    "League": "Bundesliga",
+    "Matchup": "Bayern München - Werder Bremen",
+    "Services": [
+      "Peacock ES",
+      "NBC Universo",
+      "TeleXitos",
+      "Fandango",
+      "DAZN Canada",
+      "Show more"
     ]
   },
   {
@@ -246,121 +246,14 @@
   },
   {
     "Date": "2026-12-19",
-    "Start_Time": "05:30",
-    "End_Time": "08:00",
+    "Start_Time": "18:30",
+    "End_Time": "21:00",
     "League": "Premier League",
     "Matchup": "Brentford - Newcastle United",
     "Services": [
       "Sling TV",
       "NBC Universo",
       "USA Network",
-      "DAZN Canada"
-    ]
-  },
-  {
-    "Date": "2026-12-19",
-    "Start_Time": "07:30",
-    "End_Time": "10:00",
-    "League": "Bundesliga",
-    "Matchup": "Bayer Leverkusen - Eintracht Frankfurt",
-    "Services": [
-      "Peacock ES",
-      "Telemundo",
-      "Fandango",
-      "DAZN Canada",
-      "OneSoccer"
-    ]
-  },
-  {
-    "Date": "2026-12-19",
-    "Start_Time": "08:00",
-    "End_Time": "10:30",
-    "League": "Premier League",
-    "Matchup": "AFC Bournemouth - Coventry City",
-    "Services": [
-      "Peacock",
-      "NBCSN Extra",
-      "DAZN Canada"
-    ]
-  },
-  {
-    "Date": "2026-12-19",
-    "Start_Time": "08:00",
-    "End_Time": "10:30",
-    "League": "Premier League",
-    "Matchup": "Leeds United - Fulham",
-    "Services": [
-      "Sling TV",
-      "NBC Universo",
-      "USA Network",
-      "DAZN Canada"
-    ]
-  },
-  {
-    "Date": "2026-12-19",
-    "Start_Time": "08:00",
-    "End_Time": "10:30",
-    "League": "Premier League",
-    "Matchup": "Manchester City - Hull City",
-    "Services": [
-      "Peacock",
-      "NBCS Network",
-      "DAZN Canada"
-    ]
-  },
-  {
-    "Date": "2026-12-19",
-    "Start_Time": "10:00",
-    "End_Time": "12:30",
-    "League": "Serie A",
-    "Matchup": "AC Milan - Como",
-    "Services": [
-      "Paramount+",
-      "NBC Universo",
-      "TLN",
-      "DAZN Canada"
-    ]
-  },
-  {
-    "Date": "2026-12-19",
-    "Start_Time": "10:30",
-    "End_Time": "13:00",
-    "League": "Premier League",
-    "Matchup": "Liverpool FC - Tottenham Hotspur",
-    "Services": [
-      "Sling TV",
-      "Peacock",
-      "NBC",
-      "Telemundo",
-      "WHDT-TV",
-      "Show more"
-    ]
-  },
-  {
-    "Date": "2026-12-19",
-    "Start_Time": "10:30",
-    "End_Time": "13:00",
-    "League": "Bundesliga",
-    "Matchup": "RB Leipzig - Borussia Dortmund",
-    "Services": [
-      "Sling TV",
-      "Peacock ES",
-      "USA Network",
-      "DAZN Canada",
-      "OneSoccer"
-    ]
-  },
-  {
-    "Date": "2026-12-19",
-    "Start_Time": "12:45",
-    "End_Time": "15:15",
-    "League": "Serie A",
-    "Matchup": "Roma - Juventus",
-    "Services": [
-      "Paramount+",
-      "Telemundo",
-      "CBS Golazo Network",
-      "TLN",
       "DAZN Canada"
     ]
   },
@@ -486,6 +379,20 @@
     "Start_Time": "20:30",
     "End_Time": "23:00",
     "League": "Bundesliga",
+    "Matchup": "Bayer Leverkusen - Eintracht Frankfurt",
+    "Services": [
+      "Peacock ES",
+      "Telemundo",
+      "Fandango",
+      "DAZN Canada",
+      "OneSoccer"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "20:30",
+    "End_Time": "23:00",
+    "League": "Bundesliga",
     "Matchup": "Bayer Leverkusen vs Eintracht Frankfurt",
     "Services": [
       "Arena 4 Hungary HD",
@@ -517,6 +424,43 @@
       "ViaPlay Suomi HD",
       "ViaPlay Sverige HD",
       "ViaPlay Ísland HD"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "21:00",
+    "End_Time": "23:30",
+    "League": "Premier League",
+    "Matchup": "AFC Bournemouth - Coventry City",
+    "Services": [
+      "Peacock",
+      "NBCSN Extra",
+      "DAZN Canada"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "21:00",
+    "End_Time": "23:30",
+    "League": "Premier League",
+    "Matchup": "Leeds United - Fulham",
+    "Services": [
+      "Sling TV",
+      "NBC Universo",
+      "USA Network",
+      "DAZN Canada"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "21:00",
+    "End_Time": "23:30",
+    "League": "Premier League",
+    "Matchup": "Manchester City - Hull City",
+    "Services": [
+      "Peacock",
+      "NBCS Network",
+      "DAZN Canada"
     ]
   },
   {
@@ -733,6 +677,19 @@
     "Start_Time": "23:00",
     "End_Time": "01:30",
     "League": "Serie A",
+    "Matchup": "AC Milan - Como",
+    "Services": [
+      "Paramount+",
+      "NBC Universo",
+      "TLN",
+      "DAZN Canada"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "23:00",
+    "End_Time": "01:30",
+    "League": "Serie A",
     "Matchup": "AC Milan vs Como 1907",
     "Services": [
       "Arena Premium 2 BiH HD",
@@ -776,6 +733,35 @@
       "TV4 Play Sverige",
       "VG+ Sport Norge",
       "Ziggo Sport 1 HD"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "23:30",
+    "End_Time": "02:00",
+    "League": "Premier League",
+    "Matchup": "Liverpool FC - Tottenham Hotspur",
+    "Services": [
+      "Sling TV",
+      "Peacock",
+      "NBC",
+      "Telemundo",
+      "WHDT-TV",
+      "Show more"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "23:30",
+    "End_Time": "02:00",
+    "League": "Bundesliga",
+    "Matchup": "RB Leipzig - Borussia Dortmund",
+    "Services": [
+      "Sling TV",
+      "Peacock ES",
+      "USA Network",
+      "DAZN Canada",
+      "OneSoccer"
     ]
   },
   {
@@ -946,6 +932,20 @@
       "ViaPlay Suomi HD",
       "ViaPlay Sverige HD",
       "ViaPlay Ísland HD"
+    ]
+  },
+  {
+    "Date": "2026-12-20",
+    "Start_Time": "01:45",
+    "End_Time": "04:15",
+    "League": "Serie A",
+    "Matchup": "Roma - Juventus",
+    "Services": [
+      "Paramount+",
+      "Telemundo",
+      "CBS Golazo Network",
+      "TLN",
+      "DAZN Canada"
     ]
   },
   {
