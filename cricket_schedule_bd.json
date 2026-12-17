@@ -1,18 +1,6 @@
 [
   {
     "Date": "2026-12-17",
-    "Start_Time": "06:00",
-    "End_Time": "14:30",
-    "League": "Test Match Cricket",
-    "Matchup": "Australia vs New Zealand",
-    "Services": [
-      "TNT Sports",
-      "HBO Max",
-      "TNT Sports 1"
-    ]
-  },
-  {
-    "Date": "2026-12-17",
     "Start_Time": "13:30",
     "End_Time": "22:00",
     "League": "Test Match Cricket",
@@ -249,7 +237,9 @@
       "JioHotstar",
       "STAR SPORTS 2",
       "STAR SPORTS 2 HINDI",
-      "STAR SPORTS 2 TAMIL"
+      "TATA PLAY 4K",
+      "STAR SPORTS 2 TAMIL",
+      "SHOW MORE"
     ]
   },
   {
