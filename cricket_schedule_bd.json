@@ -317,6 +317,17 @@
   },
   {
     "Date": "2026-12-20",
+    "Start_Time": "17:30",
+    "End_Time": "22:00",
+    "League": "Indian Street Premier League",
+    "Matchup": "Bengaluru Strikers vs Tiigers of Kolkata",
+    "Services": [
+      "Bengaluru Strikers - Tiigers of Kolkata",
+      "STAR SPORTS KHEL"
+    ]
+  },
+  {
+    "Date": "2026-12-20",
     "Start_Time": "20:00",
     "End_Time": "00:30",
     "League": "International League T20",
@@ -340,6 +351,17 @@
   },
   {
     "Date": "2026-12-20",
+    "Start_Time": "20:00",
+    "End_Time": "00:30",
+    "League": "Indian Street Premier League",
+    "Matchup": "Chennai Singams vs Srinagar Ke Veer",
+    "Services": [
+      "Chennai Singams - Srinagar Ke Veer",
+      "STAR SPORTS KHEL"
+    ]
+  },
+  {
+    "Date": "2026-12-20",
     "Start_Time": "23:30",
     "End_Time": "08:00",
     "League": "One Day International",
@@ -356,20 +378,6 @@
       "TNT Sports",
       "HBO Max",
       "TNT Sports 3"
-    ]
-  },
-  {
-    "Date": "2026-12-21",
-    "Start_Time": "03:30",
-    "End_Time": "12:00",
-    "League": "Women's ODI",
-    "Matchup": "New Zealand vs Bangladesh",
-    "Services": [
-      "New Zealand",
-      "Bangladesh",
-      "SONY LIV SONY TEN 5",
-      "SONY LIV",
-      "SONY TEN 5"
     ]
   },
   {
