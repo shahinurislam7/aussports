@@ -650,6 +650,16 @@
   },
   {
     "Date": "2026-12-18",
+    "Start_Time": "04:00",
+    "End_Time": "06:30",
+    "League": "Carabao Cup",
+    "Matchup": "Semifinal Draw",
+    "Services": [
+      "Paramount+"
+    ]
+  },
+  {
+    "Date": "2026-12-18",
     "Start_Time": "22:00",
     "End_Time": "00:30",
     "League": "UEFA Champions League",
