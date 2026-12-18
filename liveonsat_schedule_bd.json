@@ -1,21 +1,6 @@
 [
   {
     "Date": "2026-12-18",
-    "Start_Time": "12:30",
-    "End_Time": "15:00",
-    "League": "Bundesliga",
-    "Matchup": "Bayern München - Werder Bremen",
-    "Services": [
-      "Peacock ES",
-      "NBC Universo",
-      "TeleXitos",
-      "Fandango",
-      "DAZN Canada",
-      "Show more"
-    ]
-  },
-  {
-    "Date": "2026-12-18",
     "Start_Time": "22:00",
     "End_Time": "00:30",
     "League": "UEFA Champions League",
@@ -110,6 +95,21 @@
       "DAZN Deutsch",
       "SuperSport Africa HD",
       "SuperSport MáXimo 360"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "01:30",
+    "End_Time": "04:00",
+    "League": "Bundesliga",
+    "Matchup": "Bayern München - Werder Bremen",
+    "Services": [
+      "Peacock ES",
+      "NBC Universo",
+      "TeleXitos",
+      "Fandango",
+      "DAZN Canada",
+      "Show more"
     ]
   },
   {
@@ -272,34 +272,6 @@
   },
   {
     "Date": "2026-12-19",
-    "Start_Time": "07:30",
-    "End_Time": "10:00",
-    "League": "Bundesliga",
-    "Matchup": "Bayer Leverkusen - Eintracht Frankfurt",
-    "Services": [
-      "Peacock ES",
-      "Telemundo",
-      "Fandango",
-      "DAZN Canada",
-      "OneSoccer"
-    ]
-  },
-  {
-    "Date": "2026-12-19",
-    "Start_Time": "10:30",
-    "End_Time": "13:00",
-    "League": "Bundesliga",
-    "Matchup": "RB Leipzig - Borussia Dortmund",
-    "Services": [
-      "Sling TV",
-      "Peacock ES",
-      "USA Network",
-      "DAZN Canada",
-      "OneSoccer"
-    ]
-  },
-  {
-    "Date": "2026-12-19",
     "Start_Time": "18:30",
     "End_Time": "21:00",
     "League": "Premier League",
@@ -428,6 +400,20 @@
       "TV2 Sport Premium HD",
       "ViaPlay Norge HD",
       "Ziggo Sport 2"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "20:30",
+    "End_Time": "23:00",
+    "League": "Bundesliga",
+    "Matchup": "Bayer Leverkusen - Eintracht Frankfurt",
+    "Services": [
+      "Peacock ES",
+      "Telemundo",
+      "Fandango",
+      "DAZN Canada",
+      "OneSoccer"
     ]
   },
   {
@@ -805,6 +791,20 @@
       "NBC",
       "Telemundo",
       "DAZN Canada"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "23:30",
+    "End_Time": "02:00",
+    "League": "Bundesliga",
+    "Matchup": "RB Leipzig - Borussia Dortmund",
+    "Services": [
+      "Sling TV",
+      "Peacock ES",
+      "USA Network",
+      "DAZN Canada",
+      "OneSoccer"
     ]
   },
   {
