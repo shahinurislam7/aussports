@@ -161,7 +161,7 @@ def normalize_league(league: str) -> str:
         return "Bundesliga"
     if "ligue 1" in league_lower:
         return "Ligue 1"
-    if "uefa champions league" in league_lower or "uefa" in league_lower or "champions" in league_lower:
+    if "uefa champions league" in league_lower or "uefa" in league_lower or "champions" in league_lower and "african" not in league_lower:
         return "UEFA Champions League"
     if "champions league" in league_lower or "afc" in league_lower or "elite" in league_lower:
         return "AFC Champions League Elite"
