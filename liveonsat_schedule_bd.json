@@ -1,20 +1,6 @@
 [
   {
     "Date": "2026-12-18",
-    "Start_Time": "22:00",
-    "End_Time": "00:30",
-    "League": "UEFA Champions League",
-    "Matchup": "Pyramids vs Al Hilal Omdurman",
-    "Services": [
-      "beIN Sports 2 HD",
-      "beIN Sports France 5 HD max",
-      "beIN Sports MENA 1 HD",
-      "beIN Sports US 3",
-      "DAZN Deutsch"
-    ]
-  },
-  {
-    "Date": "2026-12-18",
     "Start_Time": "23:30",
     "End_Time": "02:00",
     "League": "Serie A",
@@ -87,23 +73,6 @@
       "TV4 Sportkanalen HD",
       "VG+ Sport Norge",
       "Ziggo Sport 2"
-    ]
-  },
-  {
-    "Date": "2026-12-19",
-    "Start_Time": "01:00",
-    "End_Time": "03:30",
-    "League": "UEFA Champions League",
-    "Matchup": "Espérance ST vs Petro de Luanda",
-    "Services": [
-      "beIN Sports 2 HD",
-      "beIN Sports MENA 1 HD",
-      "beIN Sports US 6",
-      "beIN Sports US Español",
-      "beIN Sports US HD",
-      "DAZN Deutsch",
-      "SuperSport Africa HD",
-      "SuperSport MáXimo 360"
     ]
   },
   {
@@ -794,27 +763,6 @@
   },
   {
     "Date": "2026-12-19",
-    "Start_Time": "22:00",
-    "End_Time": "00:30",
-    "League": "UEFA Champions League",
-    "Matchup": "Zamalek vs Young Africans",
-    "Services": [
-      "beIN Sports MENA 2 HD"
-    ]
-  },
-  {
-    "Date": "2026-12-19",
-    "Start_Time": "22:00",
-    "End_Time": "00:30",
-    "League": "UEFA Champions League",
-    "Matchup": "Club Africain vs MC Alger",
-    "Services": [
-      "beIN Sports MENA 5 HD",
-      "DAZN Deutsch"
-    ]
-  },
-  {
-    "Date": "2026-12-19",
     "Start_Time": "23:00",
     "End_Time": "01:30",
     "League": "Serie A",
@@ -1108,29 +1056,6 @@
       "DAZN España",
       "LaLiga Hypermotion HD",
       "LaLiga TV Bar 2"
-    ]
-  },
-  {
-    "Date": "2026-12-20",
-    "Start_Time": "01:00",
-    "End_Time": "03:30",
-    "League": "UEFA Champions League",
-    "Matchup": "Nahdat Berkane vs Simba",
-    "Services": [
-      "beIN Sports France 9 HD max",
-      "beIN Sports MENA 2 HD",
-      "SuperSport Africa HD"
-    ]
-  },
-  {
-    "Date": "2026-12-20",
-    "Start_Time": "01:00",
-    "End_Time": "03:30",
-    "League": "UEFA Champions League",
-    "Matchup": "Maghreb Fès vs Horoya",
-    "Services": [
-      "beIN Sports MENA 5 HD",
-      "DAZN Deutsch"
     ]
   },
   {
