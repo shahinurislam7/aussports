@@ -8,10 +8,7 @@
     "Services": [
       "TNT Sports",
       "HBO Max",
-      "TNT Sports 1",
-      "Australia",
-      "New Zealand",
-      "EUROSPORT INDIA"
+      "TNT Sports 1"
     ]
   },
   {
@@ -295,6 +292,20 @@
   },
   {
     "Date": "2026-12-21",
+    "Start_Time": "03:30",
+    "End_Time": "12:00",
+    "League": "Women's ODI",
+    "Matchup": "New Zealand vs Bangladesh",
+    "Services": [
+      "New Zealand",
+      "Bangladesh",
+      "SONY LIV SONY TEN 5",
+      "SONY LIV",
+      "SONY TEN 5"
+    ]
+  },
+  {
+    "Date": "2026-12-21",
     "Start_Time": "06:00",
     "End_Time": "14:30",
     "League": "Test Match Cricket",
@@ -336,7 +347,10 @@
     "Services": [
       "Sky Sports Cricket",
       "Sky Sports Main Event",
-      "Sky Sports"
+      "Sky Sports",
+      "Sydney Sixers",
+      "Melbourne Renegades",
+      "EUROSPORT INDIA"
     ]
   },
   {
@@ -359,7 +373,14 @@
     "Services": [
       "TNT Sports",
       "HBO Max",
-      "TNT Sports 1"
+      "TNT Sports 1",
+      "India",
+      "Sri Lanka",
+      "JioHotstar",
+      "STAR SPORTS 1",
+      "STAR SP. 1 HINDI",
+      "Star Sports 1 Hindi",
+      "TATA PLAY 4K"
     ]
   },
   {
