@@ -1,14 +1,6 @@
 [
   {
     "Date": "2026-12-18",
-    "Start_Time": "09:30",
-    "End_Time": "18:00",
-    "League": "One Day International",
-    "Matchup": "Sri Lanka Women vs Australia Women",
-    "Services": []
-  },
-  {
-    "Date": "2026-12-18",
     "Start_Time": "13:30",
     "End_Time": "22:00",
     "League": "Test Match Cricket",
@@ -16,10 +8,7 @@
     "Services": [
       "Sky Sports Cricket",
       "Sky Sports Main Event",
-      "Sky Sports Ultra HDR",
-      "South Africa",
-      "England",
-      "EUROSPORT INDIA"
+      "Sky Sports Ultra HDR"
     ]
   },
   {
