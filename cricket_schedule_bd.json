@@ -1,17 +1,5 @@
 [
   {
-    "Date": "2026-12-18",
-    "Start_Time": "20:00",
-    "End_Time": "00:30",
-    "League": "International League T20",
-    "Matchup": "Gulf Giants vs Dubai Capitals",
-    "Services": [
-      "TNT Sports",
-      "HBO Max",
-      "TNT Sports 3"
-    ]
-  },
-  {
     "Date": "2026-12-19",
     "Start_Time": "06:00",
     "End_Time": "14:30",
@@ -175,7 +163,7 @@
     "Start_Time": "20:00",
     "End_Time": "00:30",
     "League": "International League T20",
-    "Matchup": "Abu Dhabi Knight Riders vs TBC",
+    "Matchup": "Abu Dhabi Knight Riders vs Gulf Giants",
     "Services": [
       "TNT Sports",
       "HBO Max",
