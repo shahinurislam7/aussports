@@ -1,6 +1,72 @@
 [
   {
     "Date": "2026-12-18",
+    "Start_Time": "14:40",
+    "End_Time": "17:10",
+    "League": "UEFA Champions League",
+    "Matchup": "Sydney FC vs Perth Glory",
+    "Services": [
+      "HBO Max",
+      "Sportdigital FUSSBALL HD",
+      "TNT Sports 2 HD",
+      "Veikkaus TV"
+    ]
+  },
+  {
+    "Date": "2026-12-18",
+    "Start_Time": "15:30",
+    "End_Time": "18:00",
+    "League": "UEFA Champions League",
+    "Matchup": "Johor Darul Ta'zim vs Sabah",
+    "Services": [
+      "Astro Arena Bola 2 HD"
+    ]
+  },
+  {
+    "Date": "2026-12-18",
+    "Start_Time": "18:00",
+    "End_Time": "20:30",
+    "League": "UEFA Champions League",
+    "Matchup": "Llapi vs Feronikeli",
+    "Services": [
+      "ART Motion Sport 1 HD"
+    ]
+  },
+  {
+    "Date": "2026-12-18",
+    "Start_Time": "19:00",
+    "End_Time": "21:30",
+    "League": "UEFA Champions League",
+    "Matchup": "Al Khaleej vs Al Diriyah",
+    "Services": [
+      "Thmanyah KSA"
+    ]
+  },
+  {
+    "Date": "2026-12-18",
+    "Start_Time": "20:45",
+    "End_Time": "23:15",
+    "League": "UEFA Champions League",
+    "Matchup": "Al Taawoun vs Al Faisaly",
+    "Services": [
+      "Thmanyah KSA"
+    ]
+  },
+  {
+    "Date": "2026-12-18",
+    "Start_Time": "21:00",
+    "End_Time": "23:30",
+    "League": "UEFA Champions League",
+    "Matchup": "Sepsi OSK vs Csikszereda",
+    "Services": [
+      "Arena Premium 1 BiH HD",
+      "Arena Sport 1 Hrvatska HD",
+      "Digi Sport 1 Romania HD",
+      "Prima Sport RO 1 HD"
+    ]
+  },
+  {
+    "Date": "2026-12-18",
     "Start_Time": "22:00",
     "End_Time": "00:30",
     "League": "UEFA Champions League",
@@ -11,6 +77,137 @@
       "beIN Sports MENA 1 HD",
       "beIN Sports US 3",
       "DAZN Deutsch"
+    ]
+  },
+  {
+    "Date": "2026-12-18",
+    "Start_Time": "23:00",
+    "End_Time": "01:30",
+    "League": "UEFA Champions League",
+    "Matchup": "Kasimpasa vs Fenerbahçe",
+    "Services": [
+      "Arena M2 Premium MKD HD",
+      "Arena Premium 2 Srbija HD",
+      "Arena Premium 3 BiH HD",
+      "beIN Connect Australia",
+      "beIN Connect Canada",
+      "beIN Connect Hong Kong",
+      "beIN Connect Indonesia",
+      "beIN Connect Malaysia",
+      "beIN Connect New Zealand",
+      "beIN Connect Philippines",
+      "beIN Connect Singapore",
+      "beIN Connect Thailand",
+      "beIN Connect USA",
+      "beIN Sports 1 HD",
+      "beIN Sports Australia 1 HD",
+      "beIN Sports Canada HD",
+      "beIN Sports France 2 HD",
+      "beIN Sports HK 2 HD",
+      "beIN Sports Indonesia 1 HD",
+      "beIN Sports MENA 3 HD",
+      "beIN Sports Philippines 1 HD",
+      "beIN Sports Singapore HD",
+      "beIN Sports Thailand 1 HD",
+      "beIN Sports Türkiye 1 HD",
+      "beIN Sports US 5",
+      "beIN Sports US Español",
+      "beIN Sports US HD",
+      "Disney+ Argentina",
+      "Disney+ Brazil",
+      "Disney+ Caribbean",
+      "Disney+ Chile",
+      "Disney+ Mexico",
+      "Disney+ Norte",
+      "Disney+ Sur",
+      "ESPN 4 Brazil HD",
+      "ESPN Africa",
+      "Fanatiz USA",
+      "Fubo Sports USA",
+      "FuboTV Canada",
+      "MATCH! Futbol 3 HD",
+      "Prima Sport RO 4 HD",
+      "Sport 2 Hungary HD",
+      "Sport TV2 Portugal HD",
+      "Sport+ Qazaqstan",
+      "SportKlub 1 Hrvatska HD",
+      "SportKlub 2 Slovenija",
+      "SuperSport 2 Albania HD",
+      "SuperSport ESPN HD"
+    ]
+  },
+  {
+    "Date": "2026-12-18",
+    "Start_Time": "23:00",
+    "End_Time": "01:30",
+    "League": "UEFA Champions League",
+    "Matchup": "Amedspor vs Göztepe",
+    "Services": [
+      "beIN Sports Türkiye 2 HD"
+    ]
+  },
+  {
+    "Date": "2026-12-18",
+    "Start_Time": "23:00",
+    "End_Time": "01:30",
+    "League": "UEFA Champions League",
+    "Matchup": "Istra 1961 vs Osijek",
+    "Services": [
+      "Arena Sport 1 BiH HD",
+      "MAX Sport 1 Hrvatska HD"
+    ]
+  },
+  {
+    "Date": "2026-12-18",
+    "Start_Time": "23:00",
+    "End_Time": "01:30",
+    "League": "UEFA Champions League",
+    "Matchup": "Nîmes vs Cannes",
+    "Services": [
+      "beIN Sports France 6 HD max"
+    ]
+  },
+  {
+    "Date": "2026-12-18",
+    "Start_Time": "23:00",
+    "End_Time": "01:30",
+    "League": "UEFA Champions League",
+    "Matchup": "Reims vs Rouen",
+    "Services": [
+      "beIN Sports France 7 HD max"
+    ]
+  },
+  {
+    "Date": "2026-12-18",
+    "Start_Time": "23:00",
+    "End_Time": "01:30",
+    "League": "UEFA Champions League",
+    "Matchup": "Nice vs Toulouse",
+    "Services": [
+      "beIN Sports France 1 HD",
+      "beIN Sports MENA 2 HD",
+      "beIN Sports MENA French 2 HD",
+      "beIN Sports Türkiye 4 HD",
+      "beIN Sports US 4",
+      "beIN Sports US XTRA",
+      "beIN Sports US XTRA Español",
+      "Como TV",
+      "Megogo Futbol 2",
+      "Megogo Sport Kazakhstan",
+      "Megogo Sport Ukraine HD",
+      "Sportdigital FUSSBALL HD",
+      "ST Sports Life"
+    ]
+  },
+  {
+    "Date": "2026-12-18",
+    "Start_Time": "23:00",
+    "End_Time": "01:30",
+    "League": "UEFA Champions League",
+    "Matchup": "Bursaspor vs Umraniyespor",
+    "Services": [
+      "beIN Sports Türkiye Max 1 HD",
+      "TRT Spor Türkiye HD"
     ]
   },
   {
@@ -91,6 +288,71 @@
   },
   {
     "Date": "2026-12-19",
+    "Start_Time": "00:00",
+    "End_Time": "02:30",
+    "League": "UEFA Champions League",
+    "Matchup": "Viktoria Cologne vs Waldhof Mannheim",
+    "Services": [
+      "Kanal 1 Xtra Slovakia HD",
+      "Magenta Deutsch Sport",
+      "SportKlub 6 Hrvatska"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "00:00",
+    "End_Time": "02:30",
+    "League": "UEFA Champions League",
+    "Matchup": "CFR Cluj vs Corvinul Hunedoara",
+    "Services": [
+      "Arena Sport 6 Hrvatska HD",
+      "Digi Sport 1 Romania HD",
+      "Prima Sport RO 1 HD"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "00:30",
+    "End_Time": "03:00",
+    "League": "UEFA Champions League",
+    "Matchup": "Rapperswil-Jona vs Étoile Carouge",
+    "Services": [
+      "Blue Sport 1 Live HD"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "00:30",
+    "End_Time": "03:00",
+    "League": "UEFA Champions League",
+    "Matchup": "Stade Nyonnais vs Yverdon Sport",
+    "Services": [
+      "Blue Sport 2 Live HD",
+      "Veikkaus TV"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "00:30",
+    "End_Time": "03:00",
+    "League": "UEFA Champions League",
+    "Matchup": "Wil 1900 vs Lausanne Ouchy",
+    "Services": [
+      "Blue Sport 3 Live HD"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "01:00",
+    "End_Time": "03:30",
+    "League": "UEFA Champions League",
+    "Matchup": "Patro Eisden vs Excelsior Virton",
+    "Services": [
+      "DAZN Belgium"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
     "Start_Time": "01:00",
     "End_Time": "03:30",
     "League": "UEFA Champions League",
@@ -104,6 +366,68 @@
       "DAZN Deutsch",
       "SuperSport Africa HD",
       "SuperSport MáXimo 360"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "01:00",
+    "End_Time": "03:30",
+    "League": "UEFA Champions League",
+    "Matchup": "Volendam vs Emmen",
+    "Services": [
+      "ESPN 4 Nederland HD"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "01:00",
+    "End_Time": "03:30",
+    "League": "UEFA Champions League",
+    "Matchup": "De Graafschap vs Heracles Almelo",
+    "Services": [
+      "ESPN 3 Nederland HD"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "01:00",
+    "End_Time": "03:30",
+    "League": "UEFA Champions League",
+    "Matchup": "NAC Breda vs Roda JC",
+    "Services": [
+      "ESPN Extra Nederland"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "01:00",
+    "End_Time": "03:30",
+    "League": "UEFA Champions League",
+    "Matchup": "Dordrecht vs Den Bosch",
+    "Services": [
+      "ESPN Extra Nederland"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "01:00",
+    "End_Time": "03:30",
+    "League": "UEFA Champions League",
+    "Matchup": "MVV Maastricht vs FC Oss",
+    "Services": [
+      "ESPN Extra Nederland"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "01:15",
+    "End_Time": "03:45",
+    "League": "UEFA Champions League",
+    "Matchup": "Aarau vs Inter Milan",
+    "Services": [
+      "Blue Sport D 1 HD",
+      "Blue ZOOM D Schweiz",
+      "Veikkaus TV"
     ]
   },
   {
@@ -198,6 +522,77 @@
   },
   {
     "Date": "2026-12-19",
+    "Start_Time": "01:30",
+    "End_Time": "04:00",
+    "League": "UEFA Champions League",
+    "Matchup": "Hellas Verona vs Cremonese",
+    "Services": [
+      "Arena Sport 6 Srbija HD",
+      "Blue Sport 6 Live HD",
+      "DAZN Italia",
+      "Destination Calcio",
+      "LaB Channel",
+      "Telekanal Futbol HD"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "01:30",
+    "End_Time": "04:00",
+    "League": "UEFA Champions League",
+    "Matchup": "Sambenedettese vs Ostia Mare",
+    "Services": [
+      "Sky Go Italy",
+      "Sky Sport 253 Italia HD"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "01:30",
+    "End_Time": "04:00",
+    "League": "UEFA Champions League",
+    "Matchup": "Grosseto vs Forli",
+    "Services": [
+      "Sky Go Italy",
+      "Sky Sport 254 Italia HD"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "01:30",
+    "End_Time": "04:00",
+    "League": "UEFA Champions League",
+    "Matchup": "Team Altamura vs Salernitana",
+    "Services": [
+      "Sky Go Italy",
+      "Sky Sport 252 Italia HD",
+      "Sky Sport MIX Italia HD"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "01:30",
+    "End_Time": "04:00",
+    "League": "UEFA Champions League",
+    "Matchup": "Monopoli vs Picerno",
+    "Services": [
+      "Sky Go Italy",
+      "Sky Sport 256 Italia HD"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "01:30",
+    "End_Time": "04:00",
+    "League": "UEFA Champions League",
+    "Matchup": "Scafatese vs Savoia",
+    "Services": [
+      "Sky Go Italy",
+      "Sky Sport 255 Italia HD"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
     "Start_Time": "01:45",
     "End_Time": "04:15",
     "League": "Serie A",
@@ -264,6 +659,177 @@
   },
   {
     "Date": "2026-12-19",
+    "Start_Time": "01:45",
+    "End_Time": "04:15",
+    "League": "UEFA Champions League",
+    "Matchup": "Clermont Foot vs Red Star FC",
+    "Services": [
+      "beIN Sports France 8 HD max"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "01:45",
+    "End_Time": "04:15",
+    "League": "UEFA Champions League",
+    "Matchup": "Airbus UK vs Llandudno",
+    "Services": [
+      "Cymru Football TV"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "01:45",
+    "End_Time": "04:15",
+    "League": "UEFA Champions League",
+    "Matchup": "Ammanford vs Barry Town United",
+    "Services": [
+      "Cymru Football TV"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "01:45",
+    "End_Time": "04:15",
+    "League": "UEFA Champions League",
+    "Matchup": "Llansawel vs Caernarfon Town",
+    "Services": [
+      "Cymru Football TV"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "01:45",
+    "End_Time": "04:15",
+    "League": "UEFA Champions League",
+    "Matchup": "Cardiff Met vs Connah's Quay",
+    "Services": [
+      "Cymru Football TV"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "01:45",
+    "End_Time": "04:15",
+    "League": "UEFA Champions League",
+    "Matchup": "Colwyn Bay vs The New Saints",
+    "Services": [
+      "Cymru Football TV"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "01:45",
+    "End_Time": "04:15",
+    "League": "UEFA Champions League",
+    "Matchup": "Flint Town United vs Trefelin",
+    "Services": [
+      "Cymru Football TV"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "01:45",
+    "End_Time": "04:15",
+    "League": "UEFA Champions League",
+    "Matchup": "Pen-Y-Bont vs Holywell Town",
+    "Services": [
+      "Cymru Football TV"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "01:45",
+    "End_Time": "04:15",
+    "League": "UEFA Champions League",
+    "Matchup": "Fylde vs Southend United",
+    "Services": [
+      "DAZN Great Britain",
+      "DAZN Ireland"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "01:45",
+    "End_Time": "04:15",
+    "League": "UEFA Champions League",
+    "Matchup": "Antwerp vs Leuven",
+    "Services": [
+      "DAZN Belgium",
+      "DAZN Pro League 1 HD"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "01:45",
+    "End_Time": "04:15",
+    "League": "UEFA Champions League",
+    "Matchup": "Stade Bordelais vs Lorient",
+    "Services": [
+      "beIN Sports France 7 HD max",
+      "beIN Sports MENA 2 HD",
+      "beIN Sports Türkiye 3 HD",
+      "beIN Sports US 3",
+      "beIN Sports US XTRA",
+      "beIN Sports US XTRA Español",
+      "Megogo Futbol 3",
+      "Megogo Sport Ukraine HD",
+      "Sport TV2 Slovenija",
+      "Sportdigital 1+ Deutsch HD",
+      "ST Sports Focus"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "01:45",
+    "End_Time": "04:15",
+    "League": "UEFA Champions League",
+    "Matchup": "Oberlauterbach vs Strasbourg",
+    "Services": [
+      "beIN Sports France 4 HD max",
+      "beIN Sports MENA 3 HD",
+      "beIN Sports Türkiye 4 HD",
+      "beIN Sports US 4",
+      "Como TV",
+      "Megogo Futbol 2",
+      "Megogo Sport Kazakhstan",
+      "Sportdigital FUSSBALL HD",
+      "Sporty TV Africa HD",
+      "ST Sports Life"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "01:45",
+    "End_Time": "04:15",
+    "League": "UEFA Champions League",
+    "Matchup": "Bayonne vs Angers",
+    "Services": [
+      "beIN Sports France 6 HD max"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "01:45",
+    "End_Time": "04:15",
+    "League": "UEFA Champions League",
+    "Matchup": "Versailles vs Nantes",
+    "Services": [
+      "beIN Sports France 5 HD max"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "01:45",
+    "End_Time": "04:15",
+    "League": "UEFA Champions League",
+    "Matchup": "Cambridge United vs Stevenage",
+    "Services": [
+      "Paramount+ USA"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
     "Start_Time": "02:00",
     "End_Time": "04:30",
     "League": "English Championship",
@@ -306,6 +872,297 @@
       "ViaPlay Suomi HD",
       "ViaPlay Sverige HD",
       "ViaPlay Ísland HD"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "02:00",
+    "End_Time": "04:30",
+    "League": "UEFA Champions League",
+    "Matchup": "Pontarlier vs St Etienne",
+    "Services": [
+      "beIN Sports France 1 HD",
+      "beIN Sports MENA French 1 HD"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "10:00",
+    "End_Time": "12:30",
+    "League": "UEFA Champions League",
+    "Matchup": "Wellington Phoenix vs Auckland FC",
+    "Services": [
+      "HBO Max",
+      "TNT Sports 2 HD",
+      "Veikkaus TV"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "10:00",
+    "End_Time": "12:30",
+    "League": "UEFA Champions League",
+    "Matchup": "JEF United Chiba vs Cerezo Osaka",
+    "Services": [
+      "DAZN Japan"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "10:00",
+    "End_Time": "12:30",
+    "League": "UEFA Champions League",
+    "Matchup": "Kyoto Sanga vs Fagiano Okayama",
+    "Services": [
+      "DAZN Japan"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "11:00",
+    "End_Time": "13:30",
+    "League": "UEFA Champions League",
+    "Matchup": "Mito Hollyhock vs FC Tokyo",
+    "Services": [
+      "DAZN Japan"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "11:00",
+    "End_Time": "13:30",
+    "League": "UEFA Champions League",
+    "Matchup": "Nagoya Grampus vs Sanfrecce Hiroshima",
+    "Services": [
+      "DAZN Japan"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "11:30",
+    "End_Time": "14:00",
+    "League": "UEFA Champions League",
+    "Matchup": "Avispa Fukuoka vs Shimizu S-Pulse",
+    "Services": [
+      "DAZN Japan"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "11:30",
+    "End_Time": "14:00",
+    "League": "UEFA Champions League",
+    "Matchup": "V-Varen Nagasaki vs Urawa Red Diamonds",
+    "Services": [
+      "DAZN Japan"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "11:55",
+    "End_Time": "14:25",
+    "League": "UEFA Champions League",
+    "Matchup": "Melbourne City vs Melbourne Victory",
+    "Services": [
+      "HBO Max",
+      "TNT Sports 3 HD"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "12:00",
+    "End_Time": "14:30",
+    "League": "UEFA Champions League",
+    "Matchup": "Brisbane Roar vs Western Sydney",
+    "Services": [
+      "HBO Max",
+      "TNT Sports 2 HD",
+      "Veikkaus TV"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "12:00",
+    "End_Time": "14:30",
+    "League": "UEFA Champions League",
+    "Matchup": "Canberra United vs Newcastle United",
+    "Services": [
+      "HBO Max",
+      "TNT Sports 5 HD"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "12:00",
+    "End_Time": "14:30",
+    "League": "UEFA Champions League",
+    "Matchup": "Kashima Antlers vs Tokyo Verdy",
+    "Services": [
+      "DAZN Japan"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "12:00",
+    "End_Time": "14:30",
+    "League": "UEFA Champions League",
+    "Matchup": "Vissel Kobe vs Yokohama F-Marinos",
+    "Services": [
+      "DAZN Japan",
+      "YouTube: J.League International"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "13:00",
+    "End_Time": "15:30",
+    "League": "UEFA Champions League",
+    "Matchup": "Gamba Osaka vs Machida Zelvia",
+    "Services": [
+      "DAZN Japan"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "13:00",
+    "End_Time": "15:30",
+    "League": "UEFA Champions League",
+    "Matchup": "Kawasaki Frontale vs Kashiwa Reysol",
+    "Services": [
+      "DAZN Japan",
+      "YouTube: J.League International"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "14:30",
+    "End_Time": "17:00",
+    "League": "UEFA Champions League",
+    "Matchup": "Penang vs Negeri Sembilan",
+    "Services": [
+      "Astro Arena Bola 2 HD"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "14:40",
+    "End_Time": "17:10",
+    "League": "UEFA Champions League",
+    "Matchup": "Melbourne City vs Melbourne Victory",
+    "Services": [
+      "HBO Max",
+      "Sportdigital FUSSBALL HD",
+      "TNT Sports 1 HD",
+      "Veikkaus TV"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "15:00",
+    "End_Time": "17:30",
+    "League": "UEFA Champions League",
+    "Matchup": "Perth Glory vs Western Sydney",
+    "Services": [
+      "HBO Max",
+      "TNT Sports 6",
+      "Veikkaus TV"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "16:30",
+    "End_Time": "19:00",
+    "League": "UEFA Champions League",
+    "Matchup": "Konyaspor vs Eyüpspor",
+    "Services": [
+      "beIN Sports Türkiye 1 HD"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "16:30",
+    "End_Time": "19:00",
+    "League": "UEFA Champions League",
+    "Matchup": "Batman Petrolspor vs Antalyaspor",
+    "Services": [
+      "beIN Sports Türkiye 2 HD",
+      "TRT Spor Türkiye HD"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "17:00",
+    "End_Time": "19:30",
+    "League": "UEFA Champions League",
+    "Matchup": "Belenenses vs Vitória Sernache",
+    "Services": [
+      "Canal 11",
+      "Canal 11 Portugal HD"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "17:00",
+    "End_Time": "19:30",
+    "League": "UEFA Champions League",
+    "Matchup": "Académica vs AVS Futebol",
+    "Services": [
+      "Sport TV1 Portugal HD"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "17:30",
+    "End_Time": "20:00",
+    "League": "UEFA Champions League",
+    "Matchup": "Rudeš vs Gorica",
+    "Services": [
+      "Arena Sport 3 BiH HD",
+      "MAX Sport 1 Hrvatska HD",
+      "MAX Sport 2 Hrvatska HD"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "17:30",
+    "End_Time": "20:00",
+    "League": "UEFA Champions League",
+    "Matchup": "Petrolul vs Voluntari",
+    "Services": [
+      "Arena Sport 2 Hrvatska HD",
+      "Arena Sport 6 BiH HD",
+      "Digi Sport 1 Romania HD",
+      "Prima Sport RO 1 HD"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "18:00",
+    "End_Time": "20:30",
+    "League": "UEFA Champions League",
+    "Matchup": "Les Ulis vs St Ouen l´Aumône",
+    "Services": [
+      "beIN Sports France 4 HD max"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "18:00",
+    "End_Time": "20:30",
+    "League": "UEFA Champions League",
+    "Matchup": "Drenica vs Gjilani",
+    "Services": [
+      "ART Motion Sport 1 HD"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "18:00",
+    "End_Time": "20:30",
+    "League": "UEFA Champions League",
+    "Matchup": "Vushtrria vs Dukagjini",
+    "Services": [
+      "ART Motion Sport 2 HD"
     ]
   },
   {
@@ -391,6 +1248,130 @@
   },
   {
     "Date": "2026-12-19",
+    "Start_Time": "18:30",
+    "End_Time": "21:00",
+    "League": "UEFA Champions League",
+    "Matchup": "Woking vs Eastleigh",
+    "Services": [
+      "DAZN Great Britain",
+      "DAZN Ireland"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "18:30",
+    "End_Time": "21:00",
+    "League": "UEFA Champions League",
+    "Matchup": "Sutton United vs Kidderminster",
+    "Services": [
+      "DAZN Great Britain",
+      "DAZN Ireland"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "18:30",
+    "End_Time": "21:00",
+    "League": "UEFA Champions League",
+    "Matchup": "Hornchurch vs Harrogate Town",
+    "Services": [
+      "DAZN Great Britain",
+      "DAZN Ireland"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "18:30",
+    "End_Time": "21:00",
+    "League": "UEFA Champions League",
+    "Matchup": "Boston United vs Yeovil Town",
+    "Services": [
+      "DAZN Great Britain",
+      "DAZN Ireland"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "18:30",
+    "End_Time": "21:00",
+    "League": "UEFA Champions League",
+    "Matchup": "Northampton Town vs Exeter City",
+    "Services": [
+      "Sky Sports+"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "18:30",
+    "End_Time": "21:00",
+    "League": "UEFA Champions League",
+    "Matchup": "Sheffield Wednesday vs Luton Town",
+    "Services": [
+      "Sky Sports+"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "18:30",
+    "End_Time": "21:00",
+    "League": "UEFA Champions League",
+    "Matchup": "Barnsley vs Huddersfield Town",
+    "Services": [
+      "Sky Sports+"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "18:30",
+    "End_Time": "21:00",
+    "League": "UEFA Champions League",
+    "Matchup": "Nyíregyháza vs Vasas",
+    "Services": [
+      "M4 Sport Hungary HD"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "18:30",
+    "End_Time": "21:00",
+    "League": "UEFA Champions League",
+    "Matchup": "KF Tirana vs Vllaznia Shkodër",
+    "Services": [
+      "FIFA+",
+      "FIFA+ on DAZN",
+      "RTSH Tani"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "18:30",
+    "End_Time": "21:00",
+    "League": "UEFA Champions League",
+    "Matchup": "Vora vs Laçi",
+    "Services": [
+      "FIFA+",
+      "FIFA+ on DAZN",
+      "RTSH Tani"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "18:45",
+    "End_Time": "21:15",
+    "League": "UEFA Champions League",
+    "Matchup": "Cambrian United vs Haverfordwest",
+    "Services": [
+      "BBC iPlayer",
+      "BBC iPlayer 4K",
+      "BBC Sport Website",
+      "Cymru Football TV",
+      "S4C Clic",
+      "S4C Sgorio Cymru",
+      "YouTube: Sgorio"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
     "Start_Time": "19:00",
     "End_Time": "21:30",
     "League": "La Liga",
@@ -448,12 +1429,276 @@
     "Date": "2026-12-19",
     "Start_Time": "19:00",
     "End_Time": "21:30",
+    "League": "UEFA Champions League",
+    "Matchup": "Istanbul Basaksehir vs Erzurumspor",
+    "Services": [
+      "beIN Sports Türkiye 1 HD"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "19:00",
+    "End_Time": "21:30",
+    "League": "UEFA Champions League",
+    "Matchup": "Hansa Rostock vs Preußen Münster",
+    "Services": [
+      "Magenta Deutsch Sport",
+      "MDR Fernsehen HD",
+      "NDR Fernsehen HD",
+      "OneFootball",
+      "SportKlub 3 Slovenija",
+      "SportKlub 7 Hrvatska"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "19:00",
+    "End_Time": "21:30",
+    "League": "UEFA Champions League",
+    "Matchup": "Duisburg vs Alemannia Aachen",
+    "Services": [
+      "Kanal 1 Xtra Slovakia HD",
+      "Magenta Deutsch Sport",
+      "SportKlub 2 Hrvatska",
+      "SportKlub 2 Slovenija",
+      "WDR Fernsehen HD"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "19:00",
+    "End_Time": "21:30",
+    "League": "UEFA Champions League",
+    "Matchup": "Jahn Regensburg vs Fortuna Cologne",
+    "Services": [
+      "Magenta Deutsch Sport",
+      "SportKlub 6 Slovenija",
+      "SportKlub 9 Hrvatska"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "19:00",
+    "End_Time": "21:30",
+    "League": "UEFA Champions League",
+    "Matchup": "Würzburger Kickers vs Sonnenhof Großaspach",
+    "Services": [
+      "Magenta Deutsch Sport",
+      "SportKlub 10 Hrvatska"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "19:00",
+    "End_Time": "21:30",
     "League": "La Liga",
     "Matchup": "Sabadell vs Las Palmas",
     "Services": [
       "DAZN España",
       "LaLiga Hypermotion HD",
       "LaLiga TV Bar 2"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "19:00",
+    "End_Time": "21:30",
+    "League": "UEFA Champions League",
+    "Matchup": "Kelantan Red Warrior vs Melaka FC",
+    "Services": [
+      "Astro Arena Bola 2 HD"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "19:00",
+    "End_Time": "21:30",
+    "League": "UEFA Champions League",
+    "Matchup": "Kayserispor vs Boluspor",
+    "Services": [
+      "beIN Sports HABER HD",
+      "TRT Spor Türkiye HD"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "19:00",
+    "End_Time": "21:30",
+    "League": "UEFA Champions League",
+    "Matchup": "Erokspor vs Bandirmaspor",
+    "Services": [
+      "beIN Sports Türkiye 2 HD",
+      "TRT Türk HD"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "19:30",
+    "End_Time": "22:00",
+    "League": "UEFA Champions League",
+    "Matchup": "Trento vs Novara",
+    "Services": [
+      "Sky Go Italy",
+      "Sky Sport 253 Italia HD"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "19:30",
+    "End_Time": "22:00",
+    "League": "UEFA Champions League",
+    "Matchup": "Pianese vs Spezia",
+    "Services": [
+      "Sky Go Italy",
+      "Sky Sport 252 Italia HD"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "19:30",
+    "End_Time": "22:00",
+    "League": "UEFA Champions League",
+    "Matchup": "Torres vs Vis Pesaro",
+    "Services": [
+      "Sky Go Italy",
+      "Sky Sport 256 Italia HD"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "19:30",
+    "End_Time": "22:00",
+    "League": "UEFA Champions League",
+    "Matchup": "Sorrento vs Potenza",
+    "Services": [
+      "Sky Go Italy",
+      "Sky Sport 251 Italia HD",
+      "Sky Sport Calcio HD"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "19:30",
+    "End_Time": "22:00",
+    "League": "UEFA Champions League",
+    "Matchup": "Cosenza vs Barletta",
+    "Services": [
+      "Sky Go Italy",
+      "Sky Sport 255 Italia HD"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "19:30",
+    "End_Time": "22:00",
+    "League": "UEFA Champions League",
+    "Matchup": "Sekhukhune United vs Golden Arrows",
+    "Services": [
+      "SuperSport Kickoff HD",
+      "SuperSport OTT 2"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "19:30",
+    "End_Time": "22:00",
+    "League": "UEFA Champions League",
+    "Matchup": "Marumo Gallants vs Kaizer Chiefs",
+    "Services": [
+      "SuperSport PSL HD"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "20:00",
+    "End_Time": "22:30",
+    "League": "UEFA Champions League",
+    "Matchup": "Benevento vs Pisa",
+    "Services": [
+      "Arena Sport 5 BiH HD",
+      "Blue Sport 2 Live HD",
+      "DAZN Italia",
+      "Destination Calcio",
+      "LaB Channel"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "20:00",
+    "End_Time": "22:30",
+    "League": "UEFA Champions League",
+    "Matchup": "Juventus vs Mantova",
+    "Services": [
+      "DAZN Italia",
+      "LaB Channel"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "20:00",
+    "End_Time": "22:30",
+    "League": "UEFA Champions League",
+    "Matchup": "Padova vs Cesena",
+    "Services": [
+      "DAZN Italia",
+      "LaB Channel"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "20:00",
+    "End_Time": "22:30",
+    "League": "UEFA Champions League",
+    "Matchup": "Carrarese vs Avellino",
+    "Services": [
+      "DAZN Italia",
+      "LaB Channel"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "20:00",
+    "End_Time": "22:30",
+    "League": "UEFA Champions League",
+    "Matchup": "LR Vicenza vs SüdTirol",
+    "Services": [
+      "DAZN Italia",
+      "LaB Channel"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "20:00",
+    "End_Time": "22:30",
+    "League": "UEFA Champions League",
+    "Matchup": "Varaždin vs Lokomotiva Zagreb",
+    "Services": [
+      "Arena Sport 3 BiH HD",
+      "MAX Sport 1 Hrvatska HD",
+      "MAX Sport 2 Hrvatska HD"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "20:00",
+    "End_Time": "22:30",
+    "League": "UEFA Champions League",
+    "Matchup": "Farul Constanta vs Arges",
+    "Services": [
+      "Arena Sport 4 Hrvatska HD",
+      "Digi Sport 1 Romania HD",
+      "Prima Sport RO 1 HD"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "20:00",
+    "End_Time": "22:30",
+    "League": "UEFA Champions League",
+    "Matchup": "Amarante vs Chaves",
+    "Services": [
+      "Sport TV+ Portugal",
+      "Sport TV2 Portugal HD"
     ]
   },
   {
@@ -514,6 +1759,56 @@
       "ViaPlay Suomi HD",
       "ViaPlay Sverige HD",
       "ViaPlay Ísland HD"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "20:30",
+    "End_Time": "23:00",
+    "League": "UEFA Champions League",
+    "Matchup": "Montpellier vs La Tamponnaise",
+    "Services": [
+      "beIN Sports France 4 HD max"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "20:30",
+    "End_Time": "23:00",
+    "League": "UEFA Champions League",
+    "Matchup": "Chambly vs Epinal",
+    "Services": [
+      "beIN Sports France 5 HD max"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "20:30",
+    "End_Time": "23:00",
+    "League": "UEFA Champions League",
+    "Matchup": "St Pryvé St Hilaire vs Orléans",
+    "Services": [
+      "beIN Sports France 8 HD max"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "20:30",
+    "End_Time": "23:00",
+    "League": "UEFA Champions League",
+    "Matchup": "Thaon vs Quevilly-Rouen",
+    "Services": [
+      "beIN Sports France 6 HD max"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "20:30",
+    "End_Time": "23:00",
+    "League": "UEFA Champions League",
+    "Matchup": "Limonest vs Annecy",
+    "Services": [
+      "beIN Sports France 7 HD max"
     ]
   },
   {
@@ -728,6 +2023,236 @@
   },
   {
     "Date": "2026-12-19",
+    "Start_Time": "21:00",
+    "End_Time": "23:30",
+    "League": "UEFA Champions League",
+    "Matchup": "Dundee United vs Kilmarnock",
+    "Services": [
+      "Dundee United TV",
+      "Kilmarnock TV"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "21:00",
+    "End_Time": "23:30",
+    "League": "UEFA Champions League",
+    "Matchup": "Hibernian vs St Johnstone",
+    "Services": [
+      "Hibs TV",
+      "Saints TV"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "21:00",
+    "End_Time": "23:30",
+    "League": "UEFA Champions League",
+    "Matchup": "Motherwell vs Dundee",
+    "Services": [
+      "Dundee TV",
+      "Motherwell TV"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "21:00",
+    "End_Time": "23:30",
+    "League": "UEFA Champions League",
+    "Matchup": "St Mirren vs Falkirk",
+    "Services": [
+      "Falkirk TV",
+      "St Mirren TV"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "21:00",
+    "End_Time": "23:30",
+    "League": "UEFA Champions League",
+    "Matchup": "East Fife vs Cove Rangers",
+    "Services": [
+      "East Fife TV"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "21:00",
+    "End_Time": "23:30",
+    "League": "UEFA Champions League",
+    "Matchup": "Hamilton Academical vs Alloa Athletic",
+    "Services": [
+      "Accies FC TV",
+      "WASP TV"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "21:00",
+    "End_Time": "23:30",
+    "League": "UEFA Champions League",
+    "Matchup": "Montrose vs East Kilbride",
+    "Services": [
+      "Montrose FC LIVE"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "21:00",
+    "End_Time": "23:30",
+    "League": "UEFA Champions League",
+    "Matchup": "Queen of the South vs Peterhead",
+    "Services": [
+      "QOS TV Live"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "21:00",
+    "End_Time": "23:30",
+    "League": "UEFA Champions League",
+    "Matchup": "Elgin City vs Spartans",
+    "Services": [
+      "Elgin City TV",
+      "Spartans FC TV"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "21:00",
+    "End_Time": "23:30",
+    "League": "UEFA Champions League",
+    "Matchup": "Forfar Athletic vs Dumbarton",
+    "Services": [
+      "Dumbarton FC"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "21:00",
+    "End_Time": "23:30",
+    "League": "UEFA Champions League",
+    "Matchup": "Kelty Hearts vs Clyde",
+    "Services": [
+      "Clyde TV",
+      "Kelty Hearts TV"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "21:00",
+    "End_Time": "23:30",
+    "League": "UEFA Champions League",
+    "Matchup": "Beveren vs Mechelen",
+    "Services": [
+      "DAZN Belgium",
+      "DAZN Pro League 1 HD"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "21:00",
+    "End_Time": "23:30",
+    "League": "UEFA Champions League",
+    "Matchup": "Dender vs Eupen",
+    "Services": [
+      "DAZN Belgium"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "21:00",
+    "End_Time": "23:30",
+    "League": "UEFA Champions League",
+    "Matchup": "Debrecen vs Paks",
+    "Services": [
+      "M4 Sport Hungary HD"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "21:00",
+    "End_Time": "23:30",
+    "League": "UEFA Champions League",
+    "Matchup": "Caldas vs União Santarém",
+    "Services": [
+      "Canal 11"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "21:00",
+    "End_Time": "23:30",
+    "League": "UEFA Champions League",
+    "Matchup": "Lusitano de Evora vs Louletano",
+    "Services": [
+      "Canal 11"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "21:00",
+    "End_Time": "23:30",
+    "League": "UEFA Champions League",
+    "Matchup": "Marco 09 vs São João Ver",
+    "Services": [
+      "Canal 11"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "21:00",
+    "End_Time": "23:30",
+    "League": "UEFA Champions League",
+    "Matchup": "Skënderbeu vs Partizan Tirana",
+    "Services": [
+      "FIFA+",
+      "FIFA+ on DAZN",
+      "RTSH Tani"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "21:00",
+    "End_Time": "23:30",
+    "League": "UEFA Champions League",
+    "Matchup": "Airdrieonians vs Ross County",
+    "Services": [
+      "Diamonds TV"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "21:00",
+    "End_Time": "23:30",
+    "League": "UEFA Champions League",
+    "Matchup": "Karmiotissa vs Omonia 29is Maiou",
+    "Services": [
+      "Cytavision Sports 1 HD"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "21:00",
+    "End_Time": "23:30",
+    "League": "UEFA Champions League",
+    "Matchup": "Reading vs Leicester City",
+    "Services": [
+      "Paramount+ USA"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "21:00",
+    "End_Time": "23:30",
+    "League": "UEFA Champions League",
+    "Matchup": "Grimsby Town vs Barnet",
+    "Services": [
+      "Paramount+ USA"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
     "Start_Time": "21:15",
     "End_Time": "23:45",
     "League": "La Liga",
@@ -794,6 +2319,56 @@
   },
   {
     "Date": "2026-12-19",
+    "Start_Time": "21:30",
+    "End_Time": "00:00",
+    "League": "UEFA Champions League",
+    "Matchup": "Meppen vs Ingolstadt",
+    "Services": [
+      "Kanal 1 Xtra Slovakia HD",
+      "Magenta Deutsch Sport"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "21:30",
+    "End_Time": "00:00",
+    "League": "UEFA Champions League",
+    "Matchup": "Excelsior vs AZ Alkmaar",
+    "Services": [
+      "Arena Sport 4 BiH HD",
+      "ESPN 2 Nederland HD",
+      "ESPN Extra Nederland",
+      "Kanal 1 Sport Slovakia HD",
+      "Nova Sports 1 Hellas HD",
+      "Sportdigital FUSSBALL 2",
+      "SportKlub 2 Hrvatska",
+      "TV Start Triumph HD"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "22:00",
+    "End_Time": "00:30",
+    "League": "UEFA Champions League",
+    "Matchup": "Galatasaray vs Alanyaspor",
+    "Services": [
+      "Arena Sport 5 BiH HD",
+      "Arena Sport 7 Srbija HD",
+      "beIN Sports 2 HD",
+      "beIN Sports France 3 HD",
+      "beIN Sports MENA 8 HD",
+      "beIN Sports Türkiye 1 HD",
+      "MATCH! Futbol 3 HD",
+      "Prima Sport RO 4 HD",
+      "Sport TV4 Portugal HD",
+      "SportKlub 3 Slovenija",
+      "SportKlub 7 Hrvatska",
+      "SuperSport 6 Albania HD",
+      "SuperSport ESPN 2 HD"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
     "Start_Time": "22:00",
     "End_Time": "00:30",
     "League": "UEFA Champions League",
@@ -811,6 +2386,123 @@
     "Services": [
       "beIN Sports MENA 5 HD",
       "DAZN Deutsch"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "22:00",
+    "End_Time": "00:30",
+    "League": "UEFA Champions League",
+    "Matchup": "Al Qadisiyah vs Al Ahli",
+    "Services": [
+      "HT Spor Türkiye HD",
+      "M+ Liga de Campeones 2 HD",
+      "S Sport+ Streaming",
+      "Sport TV3 Portugal HD",
+      "Sportdigital FUSSBALL HD",
+      "SportKlub 10 Hrvatska",
+      "SportKlub 6 Slovenija",
+      "SuperSport 7 Albania HD",
+      "SuperSport ESPN HD"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "22:00",
+    "End_Time": "00:30",
+    "League": "UEFA Champions League",
+    "Matchup": "Fatih Karagümrük vs Bodrumspor",
+    "Services": [
+      "beIN Sports Türkiye 2 HD",
+      "TRT Spor Türkiye HD"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "22:00",
+    "End_Time": "00:30",
+    "League": "UEFA Champions League",
+    "Matchup": "AmaZulu vs Kruger United",
+    "Services": [
+      "SuperSport PSL HD"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "22:15",
+    "End_Time": "00:45",
+    "League": "UEFA Champions League",
+    "Matchup": "Empoli vs Sampdoria",
+    "Services": [
+      "DAZN Italia",
+      "LaB Channel"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "22:30",
+    "End_Time": "01:00",
+    "League": "UEFA Champions League",
+    "Matchup": "Pescara vs Latina",
+    "Services": [
+      "Sky Go Italy",
+      "Sky Sport 252 Italia HD"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "22:30",
+    "End_Time": "01:00",
+    "League": "UEFA Champions League",
+    "Matchup": "Livorno vs Gubbio",
+    "Services": [
+      "Sky Go Italy",
+      "Sky Sport 254 Italia HD"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "22:30",
+    "End_Time": "01:00",
+    "League": "UEFA Champions League",
+    "Matchup": "Vado vs Pineto",
+    "Services": [
+      "Sky Go Italy",
+      "Sky Sport 256 Italia HD"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "22:30",
+    "End_Time": "01:00",
+    "League": "UEFA Champions League",
+    "Matchup": "Campobasso vs Reggiana",
+    "Services": [
+      "Sky Go Italy",
+      "Sky Sport 253 Italia HD"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "22:30",
+    "End_Time": "01:00",
+    "League": "UEFA Champions League",
+    "Matchup": "Casertana vs Crotone",
+    "Services": [
+      "Sky Go Italy",
+      "Sky Sport 255 Italia HD"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "22:30",
+    "End_Time": "01:00",
+    "League": "UEFA Champions League",
+    "Matchup": "Audace Cerignola vs Bari",
+    "Services": [
+      "Sky Go Italy",
+      "Sky Sport 251 Italia HD",
+      "Sky Sport Calcio HD"
     ]
   },
   {
@@ -879,6 +2571,146 @@
       "TVNet Sport Azerbaijan",
       "VG+ Sport Norge",
       "Ziggo Sport 1 HD"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "23:00",
+    "End_Time": "01:30",
+    "League": "UEFA Champions League",
+    "Matchup": "Rijeka vs Slaven Belupo",
+    "Services": [
+      "Arena Sport 3 BiH HD",
+      "MAX Sport 1 Hrvatska HD"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "23:00",
+    "End_Time": "01:30",
+    "League": "UEFA Champions League",
+    "Matchup": "Lausanne Sport vs St Gallen",
+    "Services": [
+      "Blue Sport 2 Live HDR",
+      "Blue Sport D 1 HD",
+      "Sport 1 Baltic",
+      "Sport 1 Ukraine",
+      "Veikkaus TV"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "23:00",
+    "End_Time": "01:30",
+    "League": "UEFA Champions League",
+    "Matchup": "Grasshoppers vs Luzern",
+    "Services": [
+      "Blue Sport 2 Live HD",
+      "Blue Sport 3 Live HDR",
+      "Veikkaus TV"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "23:00",
+    "End_Time": "01:30",
+    "League": "UEFA Champions League",
+    "Matchup": "Kriens vs Neuchâtel Xamax",
+    "Services": [
+      "Blue Sport 3 Live HD"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "23:00",
+    "End_Time": "01:30",
+    "League": "UEFA Champions League",
+    "Matchup": "UCS Cosne vs Auxerre",
+    "Services": [
+      "beIN Sports France 4 HD max"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "23:00",
+    "End_Time": "01:30",
+    "League": "UEFA Champions League",
+    "Matchup": "St Paul-en-Jarez vs Troyes",
+    "Services": [
+      "beIN Sports France 5 HD max"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "23:00",
+    "End_Time": "01:30",
+    "League": "UEFA Champions League",
+    "Matchup": "Châteaubriant vs Brest",
+    "Services": [
+      "beIN Sports France 7 HD max"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "23:00",
+    "End_Time": "01:30",
+    "League": "UEFA Champions League",
+    "Matchup": "Botosani vs FCSB",
+    "Services": [
+      "Arena Sport 6 BiH HD",
+      "Arena Sport 6 Hrvatska HD",
+      "Digi Sport 1 Romania HD",
+      "Prima Sport RO 1 HD"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "23:00",
+    "End_Time": "01:30",
+    "League": "UEFA Champions League",
+    "Matchup": "Anorthosis vs Apollon Limassol",
+    "Services": [
+      "Arena Sport 1x2 Srbija",
+      "Cablenet Sports 1 HD",
+      "Magenta Hellas Sport 2 HD"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "23:00",
+    "End_Time": "01:30",
+    "League": "UEFA Champions League",
+    "Matchup": "Lannion vs Le Mans",
+    "Services": [
+      "beIN Sports France 6 HD max",
+      "beIN Sports MENA Xtra 1 HD",
+      "beIN Sports Türkiye 4 HD",
+      "Megogo Futbol 3",
+      "Megogo Sport Kazakhstan",
+      "Megogo Sport Ukraine HD",
+      "Sport TV3 Slovenija",
+      "Sportdigital 1+ Deutsch HD"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "23:00",
+    "End_Time": "01:30",
+    "League": "UEFA Champions League",
+    "Matchup": "Racing CFF vs Le Havre",
+    "Services": [
+      "beIN Sports France 8 HD max"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "23:15",
+    "End_Time": "01:45",
+    "League": "UEFA Champions League",
+    "Matchup": "Cercle Brugge vs Zulte Waregem",
+    "Services": [
+      "DAZN Belgium",
+      "DAZN Pro League 1 HD"
     ]
   },
   {
@@ -1102,12 +2934,110 @@
     "Date": "2026-12-19",
     "Start_Time": "23:30",
     "End_Time": "02:00",
+    "League": "UEFA Champions League",
+    "Matchup": "Worthing vs Gateshead",
+    "Services": [
+      "DAZN Great Britain",
+      "DAZN Ireland"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "23:30",
+    "End_Time": "02:00",
+    "League": "UEFA Champions League",
+    "Matchup": "Forest Green Rovers vs Scunthorpe United",
+    "Services": [
+      "DAZN Great Britain",
+      "DAZN Ireland"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "23:30",
+    "End_Time": "02:00",
+    "League": "UEFA Champions League",
+    "Matchup": "Altrincham vs Boreham Wood",
+    "Services": [
+      "DAZN Great Britain",
+      "DAZN Ireland"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "23:30",
+    "End_Time": "02:00",
+    "League": "UEFA Champions League",
+    "Matchup": "Ujpest vs Ferencváros",
+    "Services": [
+      "M4 Sport Hungary HD"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "23:30",
+    "End_Time": "02:00",
     "League": "La Liga",
     "Matchup": "Burgos vs Girona",
     "Services": [
       "DAZN España",
       "LaLiga Hypermotion HD",
       "LaLiga TV Bar 2"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "23:30",
+    "End_Time": "02:00",
+    "League": "UEFA Champions League",
+    "Matchup": "Elbasani vs Teuta",
+    "Services": [
+      "FIFA+",
+      "FIFA+ on DAZN",
+      "RTSH Tani"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "23:45",
+    "End_Time": "02:15",
+    "League": "UEFA Champions League",
+    "Matchup": "Fortuna Sittard vs Sparta Rotterdam",
+    "Services": [
+      "ESPN 1 Nederland HD",
+      "ESPN Extra Nederland"
+    ]
+  },
+  {
+    "Date": "2026-12-20",
+    "Start_Time": "00:00",
+    "End_Time": "02:30",
+    "League": "UEFA Champions League",
+    "Matchup": "Alverca vs Gil Vicente",
+    "Services": [
+      "Sport TV2 Portugal HD",
+      "Veikkaus TV"
+    ]
+  },
+  {
+    "Date": "2026-12-20",
+    "Start_Time": "00:30",
+    "End_Time": "03:00",
+    "League": "UEFA Champions League",
+    "Matchup": "Ascoli vs Modena",
+    "Services": [
+      "DAZN Italia",
+      "LaB Channel"
+    ]
+  },
+  {
+    "Date": "2026-12-20",
+    "Start_Time": "01:00",
+    "End_Time": "03:30",
+    "League": "UEFA Champions League",
+    "Matchup": "Almere City vs Vitesse Arnhem",
+    "Services": [
+      "ESPN 2 Nederland HD"
     ]
   },
   {
@@ -1131,6 +3061,28 @@
     "Services": [
       "beIN Sports MENA 5 HD",
       "DAZN Deutsch"
+    ]
+  },
+  {
+    "Date": "2026-12-20",
+    "Start_Time": "01:30",
+    "End_Time": "04:00",
+    "League": "UEFA Champions League",
+    "Matchup": "Basel vs Zürich",
+    "Services": [
+      "Arena Premium 1 BiH HD",
+      "Arena Premium 5 Srbija HD",
+      "Blue Sport 1 Live UHD",
+      "Blue Sport 4 Live HDR",
+      "Blue Sport 5 Live HD",
+      "Blue Sport D 1 HD",
+      "PLAY RSI",
+      "PLAY RTS Sport",
+      "PLAY SRF",
+      "SportKlub 6 Slovenija",
+      "SportKlub 8 Hrvatska",
+      "SRF Info Schweiz HD",
+      "Veikkaus TV"
     ]
   },
   {
@@ -1209,6 +3161,42 @@
   },
   {
     "Date": "2026-12-20",
+    "Start_Time": "01:45",
+    "End_Time": "04:15",
+    "League": "UEFA Champions League",
+    "Matchup": "Tamworth vs Hartlepool United",
+    "Services": [
+      "DAZN Great Britain",
+      "DAZN Ireland"
+    ]
+  },
+  {
+    "Date": "2026-12-20",
+    "Start_Time": "01:45",
+    "End_Time": "04:15",
+    "League": "UEFA Champions League",
+    "Matchup": "Lommel vs RAAL La Louvière",
+    "Services": [
+      "DAZN Belgium",
+      "DAZN Pro League 2 HD"
+    ]
+  },
+  {
+    "Date": "2026-12-20",
+    "Start_Time": "01:45",
+    "End_Time": "04:15",
+    "League": "UEFA Champions League",
+    "Matchup": "Sporting Charleroi vs Racing Genk",
+    "Services": [
+      "DAZN Belgium",
+      "DAZN France",
+      "DAZN Great Britain",
+      "DAZN Ireland",
+      "DAZN Pro League 1 HD"
+    ]
+  },
+  {
+    "Date": "2026-12-20",
     "Start_Time": "02:00",
     "End_Time": "04:30",
     "League": "La Liga",
@@ -1277,6 +3265,17 @@
     "Date": "2026-12-20",
     "Start_Time": "02:00",
     "End_Time": "04:30",
+    "League": "UEFA Champions League",
+    "Matchup": "Utrecht vs Heerenveen",
+    "Services": [
+      "ESPN 1 Nederland HD",
+      "ESPN Extra Nederland"
+    ]
+  },
+  {
+    "Date": "2026-12-20",
+    "Start_Time": "02:00",
+    "End_Time": "04:30",
     "League": "La Liga",
     "Matchup": "Almería vs Real Valladolid",
     "Services": [
@@ -1289,6 +3288,51 @@
       "Orange Fútbol 2 HD",
       "Premier Sports GB Player HD",
       "Prima Sport RO PPV 2"
+    ]
+  },
+  {
+    "Date": "2026-12-20",
+    "Start_Time": "02:00",
+    "End_Time": "04:30",
+    "League": "UEFA Champions League",
+    "Matchup": "Saint-Pierre Milizac vs Paris St Germain",
+    "Services": [
+      "beIN Sports France 1 HD",
+      "beIN Sports MENA 3 HD",
+      "beIN Sports MENA French 1 HD",
+      "beIN Sports Türkiye 4 HD",
+      "Megogo Futbol 3",
+      "Megogo Sport Kazakhstan",
+      "Sport TV1 Slovenija",
+      "Sportdigital FUSSBALL HD"
+    ]
+  },
+  {
+    "Date": "2026-12-20",
+    "Start_Time": "02:30",
+    "End_Time": "05:00",
+    "League": "UEFA Champions League",
+    "Matchup": "Arouca vs Casa Pia",
+    "Services": [
+      "Sport TV1 Portugal HD",
+      "Veikkaus TV"
+    ]
+  },
+  {
+    "Date": "2026-12-20",
+    "Start_Time": "04:30",
+    "End_Time": "07:00",
+    "League": "UEFA Champions League",
+    "Matchup": "River Plate vs Belgrano",
+    "Services": [
+      "Arena Premium 2 BiH HD",
+      "Fanatiz EU",
+      "M+ Liga de Campeones HD",
+      "Okko Futbol HD",
+      "Premier Sports 2 Ireland HD",
+      "Premier Sports 2 UK HD",
+      "Premier Sports GB Player HD",
+      "Sportdigital FUSSBALL HD"
     ]
   },
   {
