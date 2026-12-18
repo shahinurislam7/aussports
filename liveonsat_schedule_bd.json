@@ -1,6 +1,49 @@
 [
   {
     "Date": "2026-12-18",
+    "Start_Time": "14:40",
+    "End_Time": "17:10",
+    "League": "UEFA Champions League",
+    "Matchup": "Sydney FC vs Perth Glory",
+    "Services": [
+      "HBO Max",
+      "Sportdigital FUSSBALL HD",
+      "TNT Sports 2 HD",
+      "Veikkaus TV"
+    ]
+  },
+  {
+    "Date": "2026-12-18",
+    "Start_Time": "15:30",
+    "End_Time": "18:00",
+    "League": "UEFA Champions League",
+    "Matchup": "Johor Darul Ta'zim vs Sabah",
+    "Services": [
+      "Astro Arena Bola 2 HD"
+    ]
+  },
+  {
+    "Date": "2026-12-18",
+    "Start_Time": "19:00",
+    "End_Time": "21:30",
+    "League": "UEFA Champions League",
+    "Matchup": "Al Khaleej vs Al Diriyah",
+    "Services": [
+      "Thmanyah KSA"
+    ]
+  },
+  {
+    "Date": "2026-12-18",
+    "Start_Time": "20:45",
+    "End_Time": "23:15",
+    "League": "UEFA Champions League",
+    "Matchup": "Al Taawoun vs Al Faisaly",
+    "Services": [
+      "Thmanyah KSA"
+    ]
+  },
+  {
+    "Date": "2026-12-18",
     "Start_Time": "22:00",
     "End_Time": "00:30",
     "League": "UEFA Champions League",
@@ -34,6 +77,7 @@
     "League": "Serie A",
     "Matchup": "Frosinone vs Lazio",
     "Services": [
+      "Arena M3 Premium MKD HD",
       "Arena Premium 1 Slovenija",
       "Arena Premium 2 BiH HD",
       "Arena Premium 3 Srbija HD",
@@ -41,7 +85,9 @@
       "Astro Football HD",
       "Astro Grandstand HD",
       "beIN Sports Australia 3 HD",
+      "CBS Sports Golazo N/W",
       "Cytavision Sports 4 HD",
+      "Cytavision Sports PPV 3 HD",
       "DAZN 1 Bar Deutsch HD",
       "DAZN Belgium",
       "DAZN Deutsch",
@@ -52,6 +98,7 @@
       "DAZN Italia",
       "Digi Sport 2 Romania HD",
       "Eleven Sports 1 Polska HD",
+      "ESPN 1 Brazil HD",
       "Magenta Hellas Sport 5 HD",
       "Match 4 Hungary HD",
       "MATCH! Futbol 1 HD",
@@ -60,14 +107,19 @@
       "Megogo Futbol 1",
       "MTV Katsomon+",
       "MTV Urheilu 1 Suomi HD",
+      "NBC Universo USA",
       "Paramount+ USA",
       "Peacock Premium USA",
+      "Persiana Sport HD",
       "Prima Sport RO 2 HD",
+      "Q Sport League HD",
       "S Sport+ Streaming",
+      "Setanta Sports 1 Baltic",
       "Sky Sport 251 Italia HD",
       "Sky Sport Calcio HD",
       "Sky Sport Italia 4K UHD",
       "Sport 1 Czechia HD",
+      "Sport TV Azerbaijan",
       "Sport TV1 Portugal HD",
       "SuperSport Football HD",
       "Tring Sport 1 HD",
@@ -78,6 +130,47 @@
       "TV4 Sportkanalen HD",
       "VG+ Sport Norge",
       "Ziggo Sport 2"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "00:30",
+    "End_Time": "03:00",
+    "League": "UEFA Champions League",
+    "Matchup": "Rapperswil-Jona vs Étoile Carouge",
+    "Services": [
+      "Blue Sport 1 Live HD"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "00:30",
+    "End_Time": "03:00",
+    "League": "UEFA Champions League",
+    "Matchup": "Stade Nyonnais vs Yverdon Sport",
+    "Services": [
+      "Blue Sport 2 Live HD",
+      "Veikkaus TV"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "00:30",
+    "End_Time": "03:00",
+    "League": "UEFA Champions League",
+    "Matchup": "Wil 1900 vs Lausanne Ouchy",
+    "Services": [
+      "Blue Sport 3 Live HD"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "01:00",
+    "End_Time": "03:30",
+    "League": "UEFA Champions League",
+    "Matchup": "Patro Eisden vs Excelsior Virton",
+    "Services": [
+      "DAZN Belgium"
     ]
   },
   {
@@ -95,6 +188,18 @@
       "DAZN Deutsch",
       "SuperSport Africa HD",
       "SuperSport MáXimo 360"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "01:15",
+    "End_Time": "03:45",
+    "League": "UEFA Champions League",
+    "Matchup": "Aarau vs Inter Milan",
+    "Services": [
+      "Blue Sport D 1 HD",
+      "Blue ZOOM D Schweiz",
+      "Veikkaus TV"
     ]
   },
   {
@@ -125,32 +230,49 @@
       "BBC iPlayer",
       "BBC iPlayer 4K",
       "BBC Sport Website",
+      "beIN Sports 3 HD",
       "beIN Sports Australia 1 HD",
       "beIN Sports France 9 HD max",
+      "Canal+ Sport 1 Afrique HD",
       "DAZN 1 Portugal HD",
       "DAZN Portugal",
       "Diema Sport 3 HD",
       "Digi Sport 4 Romania",
       "Eleven Sports 2 Polska HD",
+      "Fast Sports 1 Armenia",
+      "Idman TV HD",
+      "IRIB Varzesh HD",
+      "LaLiga TV Bar HD",
+      "NBC Universo USA",
       "Nova Sport 3 Czech HD",
       "Nova Sports 3 Cyprus HD",
       "Nova Sports 3 Hellas HD",
+      "Okko Futbol HD",
+      "Okko Prime Sport HD",
       "OneFootball",
+      "Persiana Sport HD",
       "Play Sports 1 Belgium",
+      "Premier Sports 5 Mongolia HD",
       "Prima Sport RO 3 HD",
+      "ProSiebenSat.1 4K UHD",
       "S Sport+ Streaming",
       "SAT.1 Deutschland HD",
       "SAT.1 Schweiz HD",
       "SAT.1 Österreich HD",
       "Setanta Sports 1 Eurasia HD",
+      "Setanta Sports 1 Georgia HD",
+      "Setanta Sports 2 Baltic",
       "Setanta Sports+ Ukraine HD",
       "Sky Sport Arena Italia HD",
       "Sky Sport Bundesliga 1 HD",
       "Sky Sport Bundesliga HD",
       "Sky Sport Bundesliga UHD",
       "Sky Sport Top Event HD",
+      "Sport TV 2 Azerbaijan",
       "Sport TV1 Slovenija",
       "SportKlub 2 Hrvatska",
+      "SporTV Brazil HD",
+      "ST World Football HD",
       "Tring Sport 3 HD",
       "TSN Malta 5 HD",
       "TV2 Play Norge",
@@ -177,6 +299,7 @@
     "League": "Serie A",
     "Matchup": "Lecce vs Inter Milan",
     "Services": [
+      "Arena M3 Premium MKD HD",
       "Arena Premium 1 Slovenija",
       "Arena Premium 2 BiH HD",
       "Arena Premium 3 Srbija HD",
@@ -184,8 +307,11 @@
       "Astro Football HD",
       "Astro Grandstand HD",
       "beIN Sports Australia 3 HD",
+      "CBS Sports Golazo N/W",
       "Cytavision Sports 4 HD",
+      "Cytavision Sports PPV 3 HD",
       "DAZN 1 Bar Deutsch HD",
+      "DAZN 1 Belgium",
       "DAZN 1 Italia HD",
       "DAZN Belgium",
       "DAZN Deutsch",
@@ -196,6 +322,7 @@
       "DAZN Italia",
       "Digi Sport 2 Romania HD",
       "Eleven Sports 1 Polska HD",
+      "ESPN 1 Brazil HD",
       "HBO Max",
       "M+ #Vamos Bar 1",
       "M+ Vamos 1 España HD",
@@ -210,10 +337,13 @@
       "Orange Fútbol 3 HD",
       "Paramount+ USA",
       "Peacock Premium USA",
+      "Persiana Sports 2 HD",
       "Polsat Sport 3 HD",
       "Prima Sport RO 2 HD",
+      "Q Sport League HD",
       "S Sport 2 Türkiye HD",
       "S Sport+ Streaming",
+      "Setanta Sports 1 Baltic",
       "Sport 1 Czechia HD",
       "Sport TV1 Portugal HD",
       "SuperSport Football HD",
@@ -230,6 +360,38 @@
   },
   {
     "Date": "2026-12-19",
+    "Start_Time": "01:45",
+    "End_Time": "04:15",
+    "League": "UEFA Champions League",
+    "Matchup": "Fylde vs Southend United",
+    "Services": [
+      "DAZN Great Britain",
+      "DAZN Ireland"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "01:45",
+    "End_Time": "04:15",
+    "League": "UEFA Champions League",
+    "Matchup": "Antwerp vs Leuven",
+    "Services": [
+      "DAZN Belgium",
+      "DAZN Pro League 1 HD"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "01:45",
+    "End_Time": "04:15",
+    "League": "UEFA Champions League",
+    "Matchup": "Cambridge United vs Stevenage",
+    "Services": [
+      "Paramount+ USA"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
     "Start_Time": "02:00",
     "End_Time": "04:30",
     "League": "English Championship",
@@ -241,11 +403,15 @@
       "beIN Sports Australia 2 HD",
       "beIN Sports MENA 4 HD",
       "beIN Sports MENA English 1 HD",
+      "Como TV",
       "Diema Sport 2 HD",
+      "ESPN 4 Brazil HD",
       "Magenta Hellas Sport 3 HD",
       "Nova Sport 6 Czech HD",
       "Paramount+ USA",
+      "Persiana Sports 3 HD",
       "S Sport+ Streaming",
+      "Setanta Sports 2 Georgia HD",
       "Setanta Sports Ukraine HD",
       "Sky Go UK",
       "Sky Sport Premier League DE HD",
@@ -268,6 +434,189 @@
       "ViaPlay Suomi HD",
       "ViaPlay Sverige HD",
       "ViaPlay Ísland HD"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "10:00",
+    "End_Time": "12:30",
+    "League": "UEFA Champions League",
+    "Matchup": "Wellington Phoenix vs Auckland FC",
+    "Services": [
+      "HBO Max",
+      "TNT Sports 2 HD",
+      "Veikkaus TV"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "10:00",
+    "End_Time": "12:30",
+    "League": "UEFA Champions League",
+    "Matchup": "JEF United Chiba vs Cerezo Osaka",
+    "Services": [
+      "DAZN Japan"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "10:00",
+    "End_Time": "12:30",
+    "League": "UEFA Champions League",
+    "Matchup": "Kyoto Sanga vs Fagiano Okayama",
+    "Services": [
+      "DAZN Japan"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "11:00",
+    "End_Time": "13:30",
+    "League": "UEFA Champions League",
+    "Matchup": "Mito Hollyhock vs FC Tokyo",
+    "Services": [
+      "DAZN Japan"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "11:00",
+    "End_Time": "13:30",
+    "League": "UEFA Champions League",
+    "Matchup": "Nagoya Grampus vs Sanfrecce Hiroshima",
+    "Services": [
+      "DAZN Japan"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "11:30",
+    "End_Time": "14:00",
+    "League": "UEFA Champions League",
+    "Matchup": "Avispa Fukuoka vs Shimizu S-Pulse",
+    "Services": [
+      "DAZN Japan"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "11:30",
+    "End_Time": "14:00",
+    "League": "UEFA Champions League",
+    "Matchup": "V-Varen Nagasaki vs Urawa Red Diamonds",
+    "Services": [
+      "DAZN Japan"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "11:55",
+    "End_Time": "14:25",
+    "League": "UEFA Champions League",
+    "Matchup": "Melbourne City vs Melbourne Victory",
+    "Services": [
+      "HBO Max",
+      "TNT Sports 3 HD"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "12:00",
+    "End_Time": "14:30",
+    "League": "UEFA Champions League",
+    "Matchup": "Brisbane Roar vs Western Sydney",
+    "Services": [
+      "HBO Max",
+      "TNT Sports 2 HD",
+      "Veikkaus TV"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "12:00",
+    "End_Time": "14:30",
+    "League": "UEFA Champions League",
+    "Matchup": "Canberra United vs Newcastle United",
+    "Services": [
+      "HBO Max",
+      "TNT Sports 5 HD"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "12:00",
+    "End_Time": "14:30",
+    "League": "UEFA Champions League",
+    "Matchup": "Kashima Antlers vs Tokyo Verdy",
+    "Services": [
+      "DAZN Japan"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "12:00",
+    "End_Time": "14:30",
+    "League": "UEFA Champions League",
+    "Matchup": "Vissel Kobe vs Yokohama F-Marinos",
+    "Services": [
+      "DAZN Japan",
+      "YouTube: J.League International"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "13:00",
+    "End_Time": "15:30",
+    "League": "UEFA Champions League",
+    "Matchup": "Gamba Osaka vs Machida Zelvia",
+    "Services": [
+      "DAZN Japan"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "13:00",
+    "End_Time": "15:30",
+    "League": "UEFA Champions League",
+    "Matchup": "Kawasaki Frontale vs Kashiwa Reysol",
+    "Services": [
+      "DAZN Japan",
+      "YouTube: J.League International"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "14:30",
+    "End_Time": "17:00",
+    "League": "UEFA Champions League",
+    "Matchup": "Penang vs Negeri Sembilan",
+    "Services": [
+      "Astro Arena Bola 2 HD"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "14:40",
+    "End_Time": "17:10",
+    "League": "UEFA Champions League",
+    "Matchup": "Melbourne City vs Melbourne Victory",
+    "Services": [
+      "HBO Max",
+      "Sportdigital FUSSBALL HD",
+      "TNT Sports 1 HD",
+      "Veikkaus TV"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "15:00",
+    "End_Time": "17:30",
+    "League": "UEFA Champions League",
+    "Matchup": "Perth Glory vs Western Sydney",
+    "Services": [
+      "HBO Max",
+      "TNT Sports 6",
+      "Veikkaus TV"
     ]
   },
   {
@@ -308,6 +657,7 @@
       "Canal+ Sport Cesko HD",
       "Coupang Play OTT",
       "Cytavision Sports 3 HD",
+      "Cytavision Sports PPV 3 HD",
       "DAZN 1 Bar Espana",
       "DAZN 1 Espana HD",
       "DAZN 1 Portugal HD",
@@ -317,6 +667,7 @@
       "Diema Sport 2 HD",
       "Go3 Extra Sport Baltics",
       "HBO Max",
+      "Idman TV HD",
       "Monomax Streaming",
       "NBC Universo USA",
       "Nova Sports Premier League HD",
@@ -351,6 +702,80 @@
   },
   {
     "Date": "2026-12-19",
+    "Start_Time": "18:30",
+    "End_Time": "21:00",
+    "League": "UEFA Champions League",
+    "Matchup": "Woking vs Eastleigh",
+    "Services": [
+      "DAZN Great Britain",
+      "DAZN Ireland"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "18:30",
+    "End_Time": "21:00",
+    "League": "UEFA Champions League",
+    "Matchup": "Sutton United vs Kidderminster",
+    "Services": [
+      "DAZN Great Britain",
+      "DAZN Ireland"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "18:30",
+    "End_Time": "21:00",
+    "League": "UEFA Champions League",
+    "Matchup": "Hornchurch vs Harrogate Town",
+    "Services": [
+      "DAZN Great Britain",
+      "DAZN Ireland"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "18:30",
+    "End_Time": "21:00",
+    "League": "UEFA Champions League",
+    "Matchup": "Boston United vs Yeovil Town",
+    "Services": [
+      "DAZN Great Britain",
+      "DAZN Ireland"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "18:30",
+    "End_Time": "21:00",
+    "League": "UEFA Champions League",
+    "Matchup": "Northampton Town vs Exeter City",
+    "Services": [
+      "Sky Sports+"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "18:30",
+    "End_Time": "21:00",
+    "League": "UEFA Champions League",
+    "Matchup": "Sheffield Wednesday vs Luton Town",
+    "Services": [
+      "Sky Sports+"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "18:30",
+    "End_Time": "21:00",
+    "League": "UEFA Champions League",
+    "Matchup": "Barnsley vs Huddersfield Town",
+    "Services": [
+      "Sky Sports+"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
     "Start_Time": "19:00",
     "End_Time": "21:30",
     "League": "La Liga",
@@ -378,6 +803,7 @@
       "Disney+ Suomi",
       "Disney+ Sverige",
       "ESPN+ USA",
+      "Fast Sports 1 Armenia",
       "Fast Sports",
       "LaLiga TV Bar HD",
       "LaLiga TV UK",
@@ -390,6 +816,7 @@
       "Prima Sport RO 2 HD",
       "S Sport 1 Türkiye HD",
       "S Sport+ Streaming",
+      "Setanta Sports Qazaqstan HD",
       "SportKlub 1 Slovenija HD",
       "SportKlub 6 Hrvatska",
       "Spíler 2 TV Hungary HD",
@@ -400,6 +827,28 @@
       "TV2 Sport Premium HD",
       "ViaPlay Norge HD",
       "Ziggo Sport 2"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "19:00",
+    "End_Time": "21:30",
+    "League": "La Liga",
+    "Matchup": "Sabadell vs Las Palmas",
+    "Services": [
+      "DAZN España",
+      "LaLiga Hypermotion HD",
+      "LaLiga TV Bar 2"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "19:00",
+    "End_Time": "21:30",
+    "League": "UEFA Champions League",
+    "Matchup": "Kelantan Red Warrior vs Melaka FC",
+    "Services": [
+      "Astro Arena Bola 2 HD"
     ]
   },
   {
@@ -433,10 +882,13 @@
       "Diema Sport 3 HD",
       "Digi Sport 3 Romania",
       "Eleven Sports 1 Polska HD",
+      "Fast Sports 2 Armenia",
       "Nova Sport 3 Czech HD",
       "Nova Sports 3 Cyprus HD",
       "Nova Sports 3 Hellas HD",
+      "Okko Prime Sport HD",
       "OneFootball",
+      "Premier Sports 5 Mongolia HD",
       "Prima Sport RO 3 HD",
       "S Sport+ Streaming",
       "Setanta Sports+ Ukraine HD",
@@ -501,69 +953,6 @@
     "Start_Time": "21:00",
     "End_Time": "23:30",
     "League": "Premier League",
-    "Matchup": "Manchester City vs Hull City",
-    "Services": [
-      "Arena Premium 1 BiH HD",
-      "Arena Premium 1 Slovenija",
-      "Arena Premium 1 Srbija HD",
-      "Arena Sport 1 Hrvatska HD",
-      "Astro Grandstand HD",
-      "Astro Premier League HD",
-      "beIN Connect MENA",
-      "beIN Connect Türkiye",
-      "beIN Sports MENA 1 HD",
-      "beIN Sports MENA English 1 HD",
-      "beIN Sports Türkiye 3 HD",
-      "Canal+ Cesko HD",
-      "Canal+ Extra 1 Polska HD",
-      "Canal+ Foot HD",
-      "Canal+ Live 6 France HD",
-      "Canal+ Sport Cesko HD",
-      "Coupang Play OTT",
-      "Cytavision Sports 3 HD",
-      "DAZN 1 Bar Espana",
-      "DAZN 1 Espana HD",
-      "DAZN 1 Portugal HD",
-      "DAZN Canada",
-      "DAZN España",
-      "DAZN Portugal",
-      "Diema Sport 2 HD",
-      "Go3 Extra Sport Baltics",
-      "Monomax Streaming",
-      "NBC Sports Network",
-      "Nova Sports Premier League HD",
-      "Peacock Premium USA",
-      "Play Sports 1 Belgium",
-      "Premier League+",
-      "Premier Sports 1 Ireland HD",
-      "Setanta Sports 1 Eurasia HD",
-      "Sky Sport Italia 4K UHD",
-      "Sky Sport Premier League DE HD",
-      "Sky Sport Uno Italia HD",
-      "Spíler 1 TV Hungary HD",
-      "SuperSport 3 Albania HD",
-      "SuperSport Africa HD",
-      "SuperSport Premier League HD",
-      "SÝN Sport 2 Ísland HD",
-      "TSN Malta 2 HD",
-      "TV3 MAX Dansk HD",
-      "V Sport Premier League HD",
-      "V Sport Premium HD",
-      "ViaPlay 2 Urheilu HD",
-      "ViaPlay Danmark HD",
-      "ViaPlay Nederland HD",
-      "ViaPlay Norge HD",
-      "ViaPlay Suomi HD",
-      "ViaPlay Sverige HD",
-      "ViaPlay TV Nederland HD",
-      "VOYO Pro TV Romania"
-    ]
-  },
-  {
-    "Date": "2026-12-19",
-    "Start_Time": "21:00",
-    "End_Time": "23:30",
-    "League": "Premier League",
     "Matchup": "Leeds United vs Fulham",
     "Services": [
       "Arena Premium 2 Srbija HD",
@@ -580,11 +969,13 @@
       "Canal+ Sport 8 Czech HD",
       "Coupang Play OTT",
       "Cytavision Sports 6 HD",
+      "Cytavision Sports PPV 5 HD",
       "DAZN 2 Bar Espana",
       "DAZN 2 Espana HD",
       "DAZN Canada",
       "DAZN España",
       "DAZN Portugal",
+      "Fast Sports 1 Armenia",
       "Go3 Extra Sport Baltics",
       "Monomax Streaming",
       "NBC Universo USA",
@@ -618,6 +1009,71 @@
     "Start_Time": "21:00",
     "End_Time": "23:30",
     "League": "Premier League",
+    "Matchup": "Manchester City vs Hull City",
+    "Services": [
+      "Arena Premium 1 BiH HD",
+      "Arena Premium 1 Slovenija",
+      "Arena Premium 1 Srbija HD",
+      "Arena Sport 1 Hrvatska HD",
+      "Astro Grandstand HD",
+      "Astro Premier League HD",
+      "beIN Connect MENA",
+      "beIN Connect Türkiye",
+      "beIN Sports MENA 1 HD",
+      "beIN Sports MENA English 1 HD",
+      "beIN Sports Türkiye 3 HD",
+      "Canal+ Cesko HD",
+      "Canal+ Extra 1 Polska HD",
+      "Canal+ Foot HD",
+      "Canal+ Live 6 France HD",
+      "Canal+ Sport Cesko HD",
+      "Coupang Play OTT",
+      "Cytavision Sports 3 HD",
+      "Cytavision Sports PPV 3 HD",
+      "DAZN 1 Bar Espana",
+      "DAZN 1 Espana HD",
+      "DAZN 1 Portugal HD",
+      "DAZN Canada",
+      "DAZN España",
+      "DAZN Portugal",
+      "Diema Sport 2 HD",
+      "Go3 Extra Sport Baltics",
+      "Monomax Streaming",
+      "NBC Sports Network",
+      "Nova Sports Premier League HD",
+      "Peacock Premium USA",
+      "Play Sports 1 Belgium",
+      "Premier League+",
+      "Premier Sports 1 Ireland HD",
+      "Setanta Sports 1 Eurasia HD",
+      "Sky Sport Italia 4K UHD",
+      "Sky Sport Premier League DE HD",
+      "Sky Sport Uno Italia HD",
+      "Spíler 1 TV Hungary HD",
+      "SuperSport 3 Albania HD",
+      "SuperSport Africa HD",
+      "SuperSport Premier League HD",
+      "SÝN Sport 2 Ísland HD",
+      "TSN Malta 2 HD",
+      "TV3 MAX Dansk HD",
+      "TVNet Sport Azerbaijan",
+      "V Sport Premier League HD",
+      "V Sport Premium HD",
+      "ViaPlay 2 Urheilu HD",
+      "ViaPlay Danmark HD",
+      "ViaPlay Nederland HD",
+      "ViaPlay Norge HD",
+      "ViaPlay Suomi HD",
+      "ViaPlay Sverige HD",
+      "ViaPlay TV Nederland HD",
+      "VOYO Pro TV Romania"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "21:00",
+    "End_Time": "23:30",
+    "League": "Premier League",
     "Matchup": "Bournemouth vs Coventry City",
     "Services": [
       "Arena Premium 5 Srbija HD",
@@ -634,6 +1090,7 @@
       "Canal+ Sport 7 Czech HD",
       "Coupang Play OTT",
       "Cytavision Sports 5 HD",
+      "Cytavision Sports PPV 6 HD",
       "DAZN 3 Espana HD",
       "DAZN 4 Portugal HD",
       "DAZN Canada",
@@ -647,6 +1104,7 @@
       "Peacock Premium USA",
       "Play Sports 2 Belgium",
       "Premier League+",
+      "Setanta Sports Qazaqstan HD",
       "Sky Sport Max Italia HD",
       "SuperSport 5 Albania HD",
       "SuperSport Football Plus HD",
@@ -661,6 +1119,130 @@
       "ViaPlay Sverige HD",
       "ViaPlay TV Nederland HD",
       "VOYO Pro TV Romania"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "21:00",
+    "End_Time": "23:30",
+    "League": "UEFA Champions League",
+    "Matchup": "East Fife vs Cove Rangers",
+    "Services": [
+      "East Fife TV"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "21:00",
+    "End_Time": "23:30",
+    "League": "UEFA Champions League",
+    "Matchup": "Hamilton Academical vs Alloa Athletic",
+    "Services": [
+      "Accies FC TV",
+      "WASP TV"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "21:00",
+    "End_Time": "23:30",
+    "League": "UEFA Champions League",
+    "Matchup": "Montrose vs East Kilbride",
+    "Services": [
+      "Montrose FC LIVE"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "21:00",
+    "End_Time": "23:30",
+    "League": "UEFA Champions League",
+    "Matchup": "Queen of the South vs Peterhead",
+    "Services": [
+      "QOS TV Live"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "21:00",
+    "End_Time": "23:30",
+    "League": "UEFA Champions League",
+    "Matchup": "Elgin City vs Spartans",
+    "Services": [
+      "Elgin City TV",
+      "Spartans FC TV"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "21:00",
+    "End_Time": "23:30",
+    "League": "UEFA Champions League",
+    "Matchup": "Forfar Athletic vs Dumbarton",
+    "Services": [
+      "Dumbarton FC"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "21:00",
+    "End_Time": "23:30",
+    "League": "UEFA Champions League",
+    "Matchup": "Kelty Hearts vs Clyde",
+    "Services": [
+      "Clyde TV",
+      "Kelty Hearts TV"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "21:00",
+    "End_Time": "23:30",
+    "League": "UEFA Champions League",
+    "Matchup": "Beveren vs Mechelen",
+    "Services": [
+      "DAZN Belgium",
+      "DAZN Pro League 1 HD"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "21:00",
+    "End_Time": "23:30",
+    "League": "UEFA Champions League",
+    "Matchup": "Dender vs Eupen",
+    "Services": [
+      "DAZN Belgium"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "21:00",
+    "End_Time": "23:30",
+    "League": "UEFA Champions League",
+    "Matchup": "Airdrieonians vs Ross County",
+    "Services": [
+      "Diamonds TV"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "21:00",
+    "End_Time": "23:30",
+    "League": "UEFA Champions League",
+    "Matchup": "Reading vs Leicester City",
+    "Services": [
+      "Paramount+ USA"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "21:00",
+    "End_Time": "23:30",
+    "League": "UEFA Champions League",
+    "Matchup": "Grimsby Town vs Barnet",
+    "Services": [
+      "Paramount+ USA"
     ]
   },
   {
@@ -692,6 +1274,7 @@
       "Disney+ Sverige",
       "ESPN+ USA",
       "Fast Sports",
+      "Idman TV HD",
       "LaLiga TV Bar HD",
       "LaLiga TV UK",
       "M+ LaLiga HD",
@@ -714,6 +1297,39 @@
       "TV2 Sport Premium HD",
       "ViaPlay Norge HD",
       "Ziggo Sport 2"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "21:15",
+    "End_Time": "23:45",
+    "League": "La Liga",
+    "Matchup": "Ceuta vs Eibar",
+    "Services": [
+      "DAZN España",
+      "LaLiga Hypermotion HD",
+      "LaLiga TV Bar 2"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "22:00",
+    "End_Time": "00:30",
+    "League": "UEFA Champions League",
+    "Matchup": "Zamalek vs Young Africans",
+    "Services": [
+      "beIN Sports MENA 2 HD"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "22:00",
+    "End_Time": "00:30",
+    "League": "UEFA Champions League",
+    "Matchup": "Club Africain vs MC Alger",
+    "Services": [
+      "beIN Sports MENA 5 HD",
+      "DAZN Deutsch"
     ]
   },
   {
@@ -743,6 +1359,8 @@
       "Astro Football HD",
       "beIN Sports Australia 3 HD",
       "Cytavision Sports 4 HD",
+      "Cytavision Sports PPV 4 HD",
+      "DAZN 1 Belgium",
       "DAZN 1 Italia HD",
       "DAZN Belgium",
       "DAZN Deutsch",
@@ -753,6 +1371,7 @@
       "DAZN Italia",
       "Digi Sport 3 Romania",
       "Eleven Sports 1 Polska HD",
+      "Fast Sports 2 Armenia",
       "Magenta Hellas Sport 1 HD",
       "Match 4 Hungary HD",
       "MATCH! Futbol 1 HD",
@@ -764,6 +1383,7 @@
       "Paramount+ USA",
       "Peacock Premium USA",
       "Prima Sport RO 3 HD",
+      "Q Sport League HD",
       "S Sport 2 Türkiye HD",
       "S Sport+ Streaming",
       "Sport 1 Czechia HD",
@@ -775,8 +1395,56 @@
       "TV2 Sport X Dansk HD",
       "TV4 Fotboll HD",
       "TV4 Play Sverige",
+      "TVNet Sport Azerbaijan",
       "VG+ Sport Norge",
       "Ziggo Sport 1 HD"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "23:00",
+    "End_Time": "01:30",
+    "League": "UEFA Champions League",
+    "Matchup": "Lausanne Sport vs St Gallen",
+    "Services": [
+      "Blue Sport 2 Live HDR",
+      "Blue Sport D 1 HD",
+      "Sport 1 Baltic",
+      "Sport 1 Ukraine",
+      "Veikkaus TV"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "23:00",
+    "End_Time": "01:30",
+    "League": "UEFA Champions League",
+    "Matchup": "Grasshoppers vs Luzern",
+    "Services": [
+      "Blue Sport 2 Live HD",
+      "Blue Sport 3 Live HDR",
+      "Veikkaus TV"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "23:00",
+    "End_Time": "01:30",
+    "League": "UEFA Champions League",
+    "Matchup": "Kriens vs Neuchâtel Xamax",
+    "Services": [
+      "Blue Sport 3 Live HD"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "23:15",
+    "End_Time": "01:45",
+    "League": "UEFA Champions League",
+    "Matchup": "Cercle Brugge vs Zulte Waregem",
+    "Services": [
+      "DAZN Belgium",
+      "DAZN Pro League 1 HD"
     ]
   },
   {
@@ -833,6 +1501,7 @@
       "Coupang Play OTT",
       "Cytavision Sports 3 HD",
       "Cytavision Sports 4K 1 UHD",
+      "Cytavision Sports PPV 3 HD",
       "DAZN 1 Bar Espana",
       "DAZN 1 Espana HD",
       "DAZN 1 Portugal HD",
@@ -840,7 +1509,9 @@
       "DAZN España",
       "DAZN Portugal",
       "Diema Sport 2 HD",
+      "GEM Sport 1 HD",
       "Go3 Extra Sport Baltics",
+      "Idman TV HD",
       "M+ Liga de Campeones HD",
       "Monomax Streaming",
       "Movistar Plus+ HD",
@@ -862,6 +1533,7 @@
       "Sky Sports Main Event UHD",
       "Sky Sports Premier League HD",
       "Sky UK Ultra HD 1",
+      "Sport TV Azerbaijan",
       "Spíler 1 TV Hungary HD",
       "SuperSport 3 Albania HD",
       "SuperSport Premier League HD",
@@ -892,6 +1564,7 @@
       "Canal+ Sport 6 Polska HD",
       "Cytavision Sports 4K 2 UHD",
       "Cytavision Sports 8 HD",
+      "Cytavision Sports PPV 6 HD",
       "DAZN 2 Bar Deutsch HD",
       "DAZN 2 Portugal HD",
       "DAZN Belgium",
@@ -922,6 +1595,7 @@
       "Prima Sport RO 5 HD",
       "S Sport 1 Türkiye HD",
       "S Sport+ Streaming",
+      "Setanta Sports Qazaqstan HD",
       "SportKlub 1 Slovenija HD",
       "SportKlub 6 Hrvatska",
       "Spíler 2 TV Hungary HD",
@@ -951,14 +1625,18 @@
       "Diema Sport 3 HD",
       "Digi Sport 2 Romania HD",
       "Eleven Sports 2 Polska HD",
+      "Fast Sports 1 Armenia",
       "M+ #Vamos Bar 3",
       "M+ Vamos 3 España HD",
       "Nova Sport 3 Czech HD",
       "Nova Sports Prime Cyprus HD",
       "Nova Sports Prime Hellas HD",
+      "Okko Futbol HD",
+      "Okko Prime Sport HD",
       "OneFootball",
       "Orange Fútbol 3 HD",
       "Play Sports 2 Belgium",
+      "Premier Sports 5 Mongolia HD",
       "Prima Sport RO 2 HD",
       "S Sport+ Streaming",
       "Setanta Sports 2 Eurasia HD",
@@ -969,6 +1647,7 @@
       "Sky Sport Bundesliga HD",
       "Sky Sport Bundesliga UHD",
       "Sky Sports Football HD",
+      "Sport TV 2 Azerbaijan",
       "Sport TV1 Slovenija",
       "SportKlub 1 Hrvatska HD",
       "Tring Sport 3 HD",
@@ -983,6 +1662,96 @@
       "ViaPlay Suomi HD",
       "ViaPlay Sverige HD",
       "ViaPlay Ísland HD"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "23:30",
+    "End_Time": "02:00",
+    "League": "UEFA Champions League",
+    "Matchup": "Worthing vs Gateshead",
+    "Services": [
+      "DAZN Great Britain",
+      "DAZN Ireland"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "23:30",
+    "End_Time": "02:00",
+    "League": "UEFA Champions League",
+    "Matchup": "Forest Green Rovers vs Scunthorpe United",
+    "Services": [
+      "DAZN Great Britain",
+      "DAZN Ireland"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "23:30",
+    "End_Time": "02:00",
+    "League": "UEFA Champions League",
+    "Matchup": "Altrincham vs Boreham Wood",
+    "Services": [
+      "DAZN Great Britain",
+      "DAZN Ireland"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Start_Time": "23:30",
+    "End_Time": "02:00",
+    "League": "La Liga",
+    "Matchup": "Burgos vs Girona",
+    "Services": [
+      "DAZN España",
+      "LaLiga Hypermotion HD",
+      "LaLiga TV Bar 2"
+    ]
+  },
+  {
+    "Date": "2026-12-20",
+    "Start_Time": "01:00",
+    "End_Time": "03:30",
+    "League": "UEFA Champions League",
+    "Matchup": "Nahdat Berkane vs Simba",
+    "Services": [
+      "beIN Sports France 9 HD max",
+      "beIN Sports MENA 2 HD",
+      "SuperSport Africa HD"
+    ]
+  },
+  {
+    "Date": "2026-12-20",
+    "Start_Time": "01:00",
+    "End_Time": "03:30",
+    "League": "UEFA Champions League",
+    "Matchup": "Maghreb Fès vs Horoya",
+    "Services": [
+      "beIN Sports MENA 5 HD",
+      "DAZN Deutsch"
+    ]
+  },
+  {
+    "Date": "2026-12-20",
+    "Start_Time": "01:30",
+    "End_Time": "04:00",
+    "League": "UEFA Champions League",
+    "Matchup": "Basel vs Zürich",
+    "Services": [
+      "Arena Premium 1 BiH HD",
+      "Arena Premium 5 Srbija HD",
+      "Blue Sport 1 Live UHD",
+      "Blue Sport 4 Live HDR",
+      "Blue Sport 5 Live HD",
+      "Blue Sport D 1 HD",
+      "PLAY RSI",
+      "PLAY RTS Sport",
+      "PLAY SRF",
+      "SportKlub 6 Slovenija",
+      "SportKlub 8 Hrvatska",
+      "SRF Info Schweiz HD",
+      "Veikkaus TV"
     ]
   },
   {
@@ -1012,8 +1781,13 @@
       "Arena Sport 1 Hrvatska HD",
       "Arena Sport 1 Slovenija HD",
       "Astro Football HD",
+      "BBC iPlayer",
+      "BBC Sport",
+      "BBC Sport Website",
       "beIN Sports Australia 3 HD",
       "Cytavision Sports 4 HD",
+      "Cytavision Sports PPV 4 HD",
+      "DAZN 2 Belgium",
       "DAZN Belgium",
       "DAZN Deutsch",
       "DAZN España",
@@ -1023,6 +1797,7 @@
       "DAZN Italia",
       "Digi Sport 2 Romania HD",
       "Eleven Sports 1 Polska HD",
+      "Fast Sports 1 Armenia",
       "Magenta Hellas Sport 1 HD",
       "MATCH! Futbol 1 HD",
       "MAX Sport 3 Bulgaria HD",
@@ -1032,6 +1807,7 @@
       "Paramount+ USA",
       "Peacock Premium USA",
       "Prima Sport RO 2 HD",
+      "QazSport HD",
       "S Sport 2 Türkiye HD",
       "S Sport+ Streaming",
       "Sky Sport 251 Italia HD",
@@ -1047,8 +1823,45 @@
       "TV2 Sport X Dansk HD",
       "TV4 Fotboll HD",
       "TV4 Play Sverige",
+      "TVNet Sport Azerbaijan",
       "VG+ Sport Norge",
       "Ziggo Sport 2"
+    ]
+  },
+  {
+    "Date": "2026-12-20",
+    "Start_Time": "01:45",
+    "End_Time": "04:15",
+    "League": "UEFA Champions League",
+    "Matchup": "Tamworth vs Hartlepool United",
+    "Services": [
+      "DAZN Great Britain",
+      "DAZN Ireland"
+    ]
+  },
+  {
+    "Date": "2026-12-20",
+    "Start_Time": "01:45",
+    "End_Time": "04:15",
+    "League": "UEFA Champions League",
+    "Matchup": "Lommel vs RAAL La Louvière",
+    "Services": [
+      "DAZN Belgium",
+      "DAZN Pro League 2 HD"
+    ]
+  },
+  {
+    "Date": "2026-12-20",
+    "Start_Time": "01:45",
+    "End_Time": "04:15",
+    "League": "UEFA Champions League",
+    "Matchup": "Sporting Charleroi vs Racing Genk",
+    "Services": [
+      "DAZN Belgium",
+      "DAZN France",
+      "DAZN Great Britain",
+      "DAZN Ireland",
+      "DAZN Pro League 1 HD"
     ]
   },
   {
@@ -1069,6 +1882,8 @@
       "Canal+ Sport 6 Polska HD",
       "Cytavision Sports 4K 2 UHD",
       "Cytavision Sports 8 HD",
+      "Cytavision Sports PPV 6 HD",
+      "DAZN 1 Belgium",
       "DAZN 1 Italia HD",
       "DAZN 1 Portugal HD",
       "DAZN 2 Bar Deutsch HD",
@@ -1086,6 +1901,8 @@
       "Disney+ UK",
       "ESPN+ USA",
       "Fast Sports",
+      "GEM Sport 1 HD",
+      "Idman TV HD",
       "LaLiga TV Bar 4",
       "LaLiga TV Bar HD",
       "M+ LaLiga HD",
@@ -1100,6 +1917,7 @@
       "S Sport 1 Türkiye HD",
       "S Sport+ Streaming",
       "Setanta Sports 1 Eurasia HD",
+      "Sport TV Azerbaijan",
       "SportKlub 1 Hrvatska HD",
       "SportKlub 1 Slovenija HD",
       "Spíler 2 TV Hungary HD",
@@ -1110,6 +1928,24 @@
       "TV2 Sport 1 Norge HD",
       "ViaPlay Norge HD",
       "Ziggo Sport 1 HD"
+    ]
+  },
+  {
+    "Date": "2026-12-20",
+    "Start_Time": "02:00",
+    "End_Time": "04:30",
+    "League": "La Liga",
+    "Matchup": "Almería vs Real Valladolid",
+    "Services": [
+      "beIN Sports MENA 6 HD",
+      "DAZN España",
+      "LaLiga Hypermotion HD",
+      "LaLiga TV Bar 2",
+      "Megogo Futbol 4",
+      "Megogo Sport Ukraine HD",
+      "Orange Fútbol 2 HD",
+      "Premier Sports GB Player HD",
+      "Prima Sport RO PPV 2"
     ]
   },
   {
@@ -1141,6 +1977,7 @@
       "Disney+ Suomi",
       "Disney+ Sverige",
       "ESPN+ USA",
+      "Fast Sports 1 Armenia",
       "Fast Sports",
       "LaLiga TV Bar HD",
       "Magenta Hellas Sport 3 League",
@@ -1218,7 +2055,9 @@
       "DAZN España",
       "DAZN Portugal",
       "Diema Sport 2 HD",
+      "Fast Sports 2 Armenia",
       "Go3 Extra Sport Baltics",
+      "Idman TV HD",
       "Monomax Streaming",
       "NBC Universo USA",
       "Nova Sports Premier League HD",
@@ -1269,6 +2108,7 @@
       "Canal+ Sport 5 Czech HD",
       "Coupang Play OTT",
       "Cytavision Sports 5 HD",
+      "Cytavision Sports PPV 5 HD",
       "DAZN 2 Bar Espana",
       "DAZN 2 Espana HD",
       "DAZN Canada",
@@ -1318,6 +2158,7 @@
       "Canal+ Sport 1 Polska HD",
       "Canal+ Sport 6 Polska HD",
       "Cytavision Sports 8 HD",
+      "DAZN 1 Belgium",
       "DAZN Belgium",
       "DAZN Deutsch",
       "DAZN France",
@@ -1330,6 +2171,7 @@
       "Disney+ Suomi",
       "Disney+ Sverige",
       "ESPN+ USA",
+      "Fast Sports 1 Armenia",
       "Fast Sports",
       "LaLiga TV Bar HD",
       "M+ LaLiga HD",
@@ -1347,6 +2189,7 @@
       "Prima Sport RO 2 HD",
       "S Sport 1 Türkiye HD",
       "S Sport+ Streaming",
+      "Sport TV 2 Azerbaijan",
       "SportKlub 1 Hrvatska HD",
       "Spíler 2 TV Hungary HD",
       "SuperSport 2 Albania HD",
@@ -1401,6 +2244,7 @@
       "Canal+ Sport Cesko HD",
       "Coupang Play OTT",
       "Cytavision Sports 3 HD",
+      "Cytavision Sports PPV 3 HD",
       "DAZN 1 Bar Espana",
       "DAZN 1 Espana HD",
       "DAZN Canada",
@@ -1408,6 +2252,7 @@
       "DAZN Portugal",
       "Diema Sport 2 HD",
       "Go3 Extra Sport Baltics",
+      "Idman TV HD",
       "Monomax Streaming",
       "NBA TV USA HD",
       "NBC Sports Network",
@@ -1427,6 +2272,7 @@
       "Sky Sports Main Event UHD",
       "Sky Sports Premier League HD",
       "Sky UK Ultra HD 1",
+      "Sport TV Azerbaijan",
       "Spíler 1 TV Hungary HD",
       "SuperSport 3 Albania HD",
       "SuperSport Grandstand HD",
@@ -1515,6 +2361,7 @@
       "Disney+ Suomi",
       "Disney+ Sverige",
       "ESPN+ USA",
+      "Fast Sports 1 Armenia",
       "Fast Sports",
       "LaLiga TV Bar HD",
       "M+ LaLiga 3 HD",
@@ -1565,7 +2412,9 @@
       "Astro Football HD",
       "beIN Sports Australia 3 HD",
       "Cytavision Sports 4 HD",
+      "Cytavision Sports PPV 4 HD",
       "DAZN 1 Italia HD",
+      "DAZN 2 Belgium",
       "DAZN Belgium",
       "DAZN Deutsch",
       "DAZN España",
@@ -1575,6 +2424,7 @@
       "DAZN Italia",
       "Digi Sport 3 Romania",
       "Eleven Sports 1 Polska HD",
+      "Fast Sports 1 Armenia",
       "HBO Max",
       "Magenta Hellas Sport 1 HD",
       "Match 4 Hungary HD",
@@ -1587,6 +2437,7 @@
       "Peacock Premium USA",
       "Polsat Sport 2 HD",
       "Prima Sport RO 3 HD",
+      "QazSport HD",
       "S Sport+ Streaming",
       "Sport 1 Czechia HD",
       "Sport TV4 Portugal HD",
@@ -1599,6 +2450,7 @@
       "TV2 Sport X Dansk HD",
       "TV4 Fotboll HD",
       "TV4 Play Sverige",
+      "TVNet Sport Azerbaijan",
       "VG+ Sport Norge",
       "Ziggo Sport 2"
     ]
@@ -1621,6 +2473,8 @@
       "Canal+ Sport 6 Polska HD",
       "Cytavision Sports 4K 2 UHD",
       "Cytavision Sports 8 HD",
+      "Cytavision Sports PPV 6 HD",
+      "DAZN 1 Belgium",
       "DAZN Belgium",
       "DAZN Deutsch",
       "DAZN España",
@@ -1635,7 +2489,10 @@
       "Disney+ Suomi",
       "Disney+ Sverige",
       "ESPN+ USA",
+      "Fast Sports 2 Armenia",
       "Fast Sports",
+      "GEM Sport 1 HD",
+      "Idman TV HD",
       "LaLiga TV Bar HD",
       "Magenta Hellas Sport 3 League",
       "MATCH! Futbol 2 HD",
@@ -1650,6 +2507,7 @@
       "S Sport 1 Türkiye HD",
       "S Sport+ Streaming",
       "Setanta Sports 2 Eurasia HD",
+      "Sport TV Azerbaijan",
       "SportKlub 1 Hrvatska HD",
       "Spíler 2 TV Hungary HD",
       "SuperSport 2 Albania HD",
