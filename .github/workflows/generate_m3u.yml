@@ -1,8 +1,7 @@
 name: Generate Live M3U & Posters
 
 on:
-  schedule:
-    - cron: "*/15 * * * *"
+
   workflow_dispatch:
 
 permissions:
