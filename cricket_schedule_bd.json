@@ -1,18 +1,6 @@
 [
   {
     "Date": "2026-12-18",
-    "Start_Time": "06:00",
-    "End_Time": "14:30",
-    "League": "Test Match Cricket",
-    "Matchup": "Australia vs New Zealand",
-    "Services": [
-      "TNT Sports",
-      "HBO Max",
-      "TNT Sports 1"
-    ]
-  },
-  {
-    "Date": "2026-12-18",
     "Start_Time": "09:30",
     "End_Time": "18:00",
     "League": "One Day International",
@@ -28,7 +16,7 @@
     "Services": [
       "Sky Sports Cricket",
       "Sky Sports Main Event",
-      "Sky Sports",
+      "Sky Sports Ultra HDR",
       "South Africa",
       "England",
       "EUROSPORT INDIA"
@@ -41,7 +29,7 @@
     "League": "Big Bash League",
     "Matchup": "Melbourne Stars vs Adelaide Strikers",
     "Services": [
-      "Sky Sports"
+      "Sky Sports+"
     ]
   },
   {
@@ -71,9 +59,10 @@
     "Start_Time": "20:00",
     "End_Time": "00:30",
     "League": "International League T20",
-    "Matchup": "TBA vs TBA",
+    "Matchup": "Gulf Giants vs Dubai Capitals",
     "Services": [
-      "TBA",
+      "Gulf Giants",
+      "Dubai Capitals",
       "UNITE8 SPORTS 1"
     ]
   },
@@ -113,7 +102,7 @@
     "Services": [
       "Sky Sports Cricket",
       "Sky Sports Main Event",
-      "Sky Sports",
+      "Sky Sports Ultra HDR",
       "South Africa",
       "England",
       "EUROSPORT INDIA"
@@ -126,7 +115,7 @@
     "League": "Big Bash League",
     "Matchup": "Sydney Thunder vs Sydney Sixers",
     "Services": [
-      "Sky Sports",
+      "Sky Sports+",
       "Sydney Thunder",
       "Sydney Sixers",
       "EUROSPORT INDIA"
@@ -160,7 +149,7 @@
     "Matchup": "South Africa Women vs India Women",
     "Services": [
       "Sky Sports Cricket",
-      "Sky Sports"
+      "Sky Sports Mix"
     ]
   },
   {
@@ -209,7 +198,7 @@
     "Services": [
       "Sky Sports Cricket",
       "Sky Sports Main Event",
-      "Sky Sports"
+      "Sky Sports Ultra HDR"
     ]
   },
   {
@@ -219,7 +208,7 @@
     "League": "Big Bash League",
     "Matchup": "Perth Scorchers vs Hobart Hurricanes",
     "Services": [
-      "Sky Sports",
+      "Sky Sports+",
       "Perth Scorchers",
       "Hobart Hurricanes",
       "EUROSPORT INDIA"
@@ -325,7 +314,7 @@
     "Services": [
       "Sky Sports Cricket",
       "Sky Sports Main Event",
-      "Sky Sports"
+      "Sky Sports Ultra HDR"
     ]
   },
   {
@@ -347,7 +336,7 @@
     "Services": [
       "Sky Sports Cricket",
       "Sky Sports Main Event",
-      "Sky Sports",
+      "Sky Sports Ultra HDR",
       "Sydney Sixers",
       "Melbourne Renegades",
       "EUROSPORT INDIA"
@@ -361,7 +350,7 @@
     "Matchup": "South Africa Women vs India Women",
     "Services": [
       "Sky Sports Cricket",
-      "Sky Sports"
+      "Sky Sports Mix"
     ]
   },
   {
@@ -404,7 +393,7 @@
     "Services": [
       "Sky Sports Cricket",
       "Sky Sports Main Event",
-      "Sky Sports"
+      "Sky Sports Ultra HDR"
     ]
   },
   {
@@ -416,7 +405,7 @@
     "Services": [
       "Sky Sports Cricket",
       "Sky Sports Main Event",
-      "Sky Sports"
+      "Sky Sports Ultra HDR"
     ]
   },
   {
