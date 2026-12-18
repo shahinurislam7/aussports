@@ -1,33 +1,14 @@
 [
   {
     "Date": "2026-12-18",
-    "Start_Time": "13:45",
-    "End_Time": "18:15",
-    "League": "Big Bash League",
-    "Matchup": "Melbourne Stars vs Adelaide Strikers",
-    "Services": [
-      "Sky Sports+"
-    ]
-  },
-  {
-    "Date": "2026-12-18",
-    "Start_Time": "20:00",
-    "End_Time": "00:30",
-    "League": "International League T20",
-    "Matchup": "TBC vs TBC",
-    "Services": [
-      "TNT Sports",
-      "HBO Max",
-      "TNT Sports 3"
-    ]
-  },
-  {
-    "Date": "2026-12-18",
     "Start_Time": "20:00",
     "End_Time": "00:30",
     "League": "International League T20",
     "Matchup": "Gulf Giants vs Dubai Capitals",
     "Services": [
+      "TNT Sports",
+      "HBO Max",
+      "TNT Sports 3",
       "Gulf Giants",
       "Dubai Capitals",
       "UNITE8 SPORTS 1"
@@ -197,7 +178,7 @@
     "Start_Time": "20:00",
     "End_Time": "00:30",
     "League": "International League T20",
-    "Matchup": "TBC vs TBC",
+    "Matchup": "Abu Dhabi Knight Riders vs TBC",
     "Services": [
       "TNT Sports",
       "HBO Max",
