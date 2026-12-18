@@ -1,40 +1,5 @@
 [
   {
-    "Date": "2026-12-17",
-    "Start_Time": "23:30",
-    "End_Time": "08:00",
-    "League": "One Day International",
-    "Matchup": "West Indies Women vs Pakistan Women",
-    "Services": []
-  },
-  {
-    "Date": "2026-12-18",
-    "Start_Time": "03:30",
-    "End_Time": "12:00",
-    "League": "One Day International",
-    "Matchup": "New Zealand Women vs Bangladesh Women",
-    "Services": [
-      "TNT Sports",
-      "HBO Max",
-      "TNT Sports 3",
-      "TNT Sports 10"
-    ]
-  },
-  {
-    "Date": "2026-12-18",
-    "Start_Time": "03:30",
-    "End_Time": "12:00",
-    "League": "Women's ODI",
-    "Matchup": "New Zealand vs Bangladesh",
-    "Services": [
-      "New Zealand",
-      "Bangladesh",
-      "SONY LIV SONY TEN 5",
-      "SONY LIV",
-      "SONY TEN 5"
-    ]
-  },
-  {
     "Date": "2026-12-18",
     "Start_Time": "06:00",
     "End_Time": "14:30",
@@ -419,6 +384,30 @@
       "Sky Sports Cricket",
       "Sky Sports Main Event",
       "Sky Sports"
+    ]
+  },
+  {
+    "Date": "2026-12-24",
+    "Start_Time": "13:45",
+    "End_Time": "18:15",
+    "League": "Big Bash League",
+    "Matchup": "Melbourne Renegades vs Hobart Hurricanes",
+    "Services": [
+      "Sky Sports Cricket",
+      "Sky Sports Main Event",
+      "Sky Sports"
+    ]
+  },
+  {
+    "Date": "2026-12-24",
+    "Start_Time": "19:00",
+    "End_Time": "23:30",
+    "League": "Twenty20 International",
+    "Matchup": "India vs Sri Lanka",
+    "Services": [
+      "TNT Sports",
+      "HBO Max",
+      "TNT Sports 1"
     ]
   }
 ]
