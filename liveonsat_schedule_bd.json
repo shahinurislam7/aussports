@@ -4,20 +4,6 @@
     "Start_Time": "20:30",
     "End_Time": "23:00",
     "League": "Bundesliga",
-    "Matchup": "Bayer Leverkusen - Eintracht Frankfurt",
-    "Services": [
-      "Peacock ES",
-      "Telemundo",
-      "Fandango",
-      "DAZN Canada",
-      "OneSoccer"
-    ]
-  },
-  {
-    "Date": "2026-12-19",
-    "Start_Time": "20:30",
-    "End_Time": "23:00",
-    "League": "Bundesliga",
     "Matchup": "Bayer Leverkusen vs Eintracht Frankfurt",
     "Services": [
       "Arena 4 Hungary HD",
@@ -62,43 +48,6 @@
       "ViaPlay Suomi HD",
       "ViaPlay Sverige HD",
       "ViaPlay Ísland HD"
-    ]
-  },
-  {
-    "Date": "2026-12-19",
-    "Start_Time": "21:00",
-    "End_Time": "23:30",
-    "League": "Premier League",
-    "Matchup": "AFC Bournemouth - Coventry City",
-    "Services": [
-      "Peacock",
-      "NBCSN Extra",
-      "DAZN Canada"
-    ]
-  },
-  {
-    "Date": "2026-12-19",
-    "Start_Time": "21:00",
-    "End_Time": "23:30",
-    "League": "Premier League",
-    "Matchup": "Leeds United - Fulham",
-    "Services": [
-      "Sling TV",
-      "NBC Universo",
-      "USA Network",
-      "DAZN Canada"
-    ]
-  },
-  {
-    "Date": "2026-12-19",
-    "Start_Time": "21:00",
-    "End_Time": "23:30",
-    "League": "Premier League",
-    "Matchup": "Manchester City - Hull City",
-    "Services": [
-      "Peacock",
-      "NBCS Network",
-      "DAZN Canada"
     ]
   },
   {
