@@ -35,6 +35,7 @@
       "Canal+ Foot HD",
       "Canal+ France HD",
       "Canal+ Live 5 France HD",
+      "Canal+ Sport 3 Afrique HD",
       "Canal+ Sport Cesko HD",
       "Coupang Play OTT",
       "Cytavision Sports 3 HD",
@@ -54,6 +55,7 @@
       "Monomax Streaming",
       "NBC Universo USA",
       "Nova Sports Premier League HD",
+      "Persiana Sport HD",
       "Play Sports 1 Belgium",
       "Premier League+",
       "Premier Sports 2 Mongolia HD",
@@ -136,25 +138,16 @@
       "SportKlub 6 Hrvatska",
       "Sporty TV Africa HD",
       "Spíler 2 TV Hungary HD",
+      "ST Sports Life",
+      "ST Sports Premium HD",
       "SuperSport 2 Albania HD",
       "SuperSport LaLiga HD",
+      "SuperSport MáXimo 3A HD",
       "TSN Malta 4 HD",
       "TV2 Play Norge",
       "TV2 Sport Premium HD",
       "ViaPlay Norge HD",
       "Ziggo Sport 2"
-    ]
-  },
-  {
-    "Date": "2026-12-19",
-    "Start_Time": "19:00",
-    "End_Time": "21:30",
-    "League": "La Liga",
-    "Matchup": "Sabadell vs Las Palmas",
-    "Services": [
-      "DAZN España",
-      "LaLiga Hypermotion HD",
-      "LaLiga TV Bar 2"
     ]
   },
   {
@@ -184,6 +177,7 @@
       "Azam Sports 3 HD",
       "beIN Sports 3 HD",
       "beIN Sports France 9 HD max",
+      "Canal+ Sport 1 Afrique HD",
       "DAZN 3 Portugal HD",
       "DAZN Portugal",
       "Diema Sport 3 HD",
@@ -208,6 +202,7 @@
       "Sky Sport Top Event HD",
       "Sport TV1 Slovenija",
       "SportKlub 1 Hrvatska HD",
+      "ST World Football HD",
       "Tring Sport 3 HD",
       "TV2 Play Norge",
       "V Sport 1 Norge HD",
@@ -291,6 +286,7 @@
       "NBC Universo USA",
       "Nova Sport Bulgaria HD",
       "Nova Sports 4 Hellas HD",
+      "Persiana Sports 2 HD",
       "Premier League+",
       "Premier Sports 3 Mongolia HD",
       "Setanta Sports 2 Eurasia HD",
@@ -339,6 +335,7 @@
       "Canal+ Extra 1 Polska HD",
       "Canal+ Foot HD",
       "Canal+ Live 6 France HD",
+      "Canal+ Sport 4 Afrique HD",
       "Canal+ Sport Cesko HD",
       "Coupang Play OTT",
       "CRTV Sports Cameroon",
@@ -353,6 +350,7 @@
       "Diema Sport 2 HD",
       "Fast Sports TV Armenia",
       "Go3 Extra Sport Baltics",
+      "IRIB Varzesh HD",
       "La Nouvelle Chaîne Ivorienne",
       "Monomax Streaming",
       "NBC Sports Network",
@@ -361,6 +359,7 @@
       "One Africa TV",
       "ORTB Benin",
       "Peacock Premium USA",
+      "Persiana Sport HD",
       "Play Sports 1 Belgium",
       "Premier League+",
       "Premier Sports 1 Ireland HD",
@@ -378,6 +377,7 @@
       "Spíler 1 TV Hungary HD",
       "SuperSport 3 Albania HD",
       "SuperSport Africa HD",
+      "SuperSport MáXimo 2A HD",
       "SuperSport Premier League HD",
       "SÝN Sport 2 Ísland HD",
       "TSN Malta 2 HD",
@@ -433,6 +433,7 @@
       "NBC Sports Network",
       "Nova Sports Start Hellas HD",
       "Peacock Premium USA",
+      "Persiana Sports 3 HD",
       "Play Sports 2 Belgium",
       "Premier League+",
       "Premier Sports 1 Mongolia HD",
@@ -502,25 +503,15 @@
       "SportKlub 1 Slovenija HD",
       "SportKlub 6 Hrvatska",
       "Spíler 2 TV Hungary HD",
+      "ST Sports Life",
       "SuperSport 2 Albania HD",
       "SuperSport LaLiga HD",
+      "SuperSport MáXimo 3A HD",
       "TSN Malta 4 HD",
       "TV2 Play Norge",
       "TV2 Sport Premium HD",
       "ViaPlay Norge HD",
       "Ziggo Sport 2"
-    ]
-  },
-  {
-    "Date": "2026-12-19",
-    "Start_Time": "21:15",
-    "End_Time": "23:45",
-    "League": "La Liga",
-    "Matchup": "Ceuta vs Eibar",
-    "Services": [
-      "DAZN España",
-      "LaLiga Hypermotion HD",
-      "LaLiga TV Bar 2"
     ]
   },
   {
@@ -576,6 +567,7 @@
       "MTV Urheilu 1 Suomi HD",
       "Paramount+ USA",
       "Peacock Premium USA",
+      "Persiana Sports 2 HD",
       "Prima Sport RO 3 HD",
       "Q Sport League HD",
       "S Sport 2 Türkiye HD",
@@ -646,6 +638,7 @@
       "Canal+ Extra 1 Polska HD",
       "Canal+ Foot HD",
       "Canal+ Live 5 France HD",
+      "Canal+ Sport 3 Afrique HD",
       "Canal+ Sport Cesko HD",
       "Coupang Play OTT",
       "Cytavision Sports 3 HD",
@@ -671,6 +664,7 @@
       "Nova Sports Premier League HD",
       "NOW Sports HK 1 4K",
       "Peacock Premium USA",
+      "Persiana Sport HD",
       "Play Sports 1 Belgium",
       "Premier League+",
       "Premier Sports 2 Mongolia HD",
@@ -759,8 +753,10 @@
       "SportKlub 1 Slovenija HD",
       "SportKlub 6 Hrvatska",
       "Spíler 2 TV Hungary HD",
+      "ST Sports Premium HD",
       "SuperSport 2 Albania HD",
       "SuperSport LaLiga HD",
+      "SuperSport MáXimo 3A HD",
       "TSN Malta 4 HD",
       "TV2 Play Norge",
       "TV2 Sport Premium HD",
@@ -780,6 +776,8 @@
       "Arena Premium 4 Srbija HD",
       "beIN Sports 3 HD",
       "beIN Sports France 2 HD",
+      "Canal+ Sport 4 Afrique HD",
+      "CRTV Sports Cameroon",
       "DAZN 3 Portugal HD",
       "DAZN Portugal",
       "Diema Sport 3 HD",
@@ -795,6 +793,7 @@
       "Okko Prime Sport HD",
       "OneFootball",
       "Orange Fútbol 3 HD",
+      "Persiana Sports 3 HD",
       "Play Sports 2 Belgium",
       "Premier Sports 5 Mongolia HD",
       "Prima Sport RO 2 HD",
@@ -812,6 +811,7 @@
       "Sport TV1 Slovenija",
       "SportKlub 1 Hrvatska HD",
       "Sporty TV Africa HD",
+      "ST World Football HD",
       "Tring Sport 3 HD",
       "TSN Malta 5 HD",
       "TV2 Play Norge",
@@ -824,18 +824,6 @@
       "ViaPlay Suomi HD",
       "ViaPlay Sverige HD",
       "ViaPlay Ísland HD"
-    ]
-  },
-  {
-    "Date": "2026-12-19",
-    "Start_Time": "23:30",
-    "End_Time": "02:00",
-    "League": "La Liga",
-    "Matchup": "Burgos vs Girona",
-    "Services": [
-      "DAZN España",
-      "LaLiga Hypermotion HD",
-      "LaLiga TV Bar 2"
     ]
   },
   {
@@ -894,6 +882,7 @@
       "MTV Urheilu 1 Suomi HD",
       "Paramount+ USA",
       "Peacock Premium USA",
+      "Persiana Sports 2 HD",
       "Prima Sport RO 2 HD",
       "QazSport HD",
       "S Sport 2 Türkiye HD",
@@ -907,6 +896,7 @@
       "Sport TV3 Portugal HD",
       "SuperSport Football HD",
       "SuperSport MáXimo 1 HD",
+      "SuperSport MáXimo 360",
       "Tring Sport 1 HD",
       "TSN Malta 3 HD",
       "TV2 Play Danmark",
@@ -934,6 +924,7 @@
       "beIN Sports MENA English 1 HD",
       "beIN Sports MENA French 2 HD",
       "Belarus 5 HD",
+      "Canal+ Sport 4 Afrique HD",
       "Canal+ Sport 6 Polska HD",
       "Cytavision Sports 4K 2 UHD",
       "Cytavision Sports 8 HD",
@@ -959,6 +950,7 @@
       "Fast Sports TV Armenia",
       "GEM Sport 1 HD",
       "Idman TV HD",
+      "IRIB Varzesh HD",
       "LaLiga TV Bar 4",
       "LaLiga TV Bar HD",
       "M+ LaLiga HD",
@@ -971,6 +963,7 @@
       "New World Sport 3 Togo",
       "New World Sport 5 Togo",
       "Nova Sport 4 Czech HD",
+      "Persiana Sport HD",
       "Prima Sport RO 1 HD",
       "S Sport 1 Türkiye HD",
       "S Sport+ Streaming",
@@ -979,31 +972,16 @@
       "SportKlub 1 Hrvatska HD",
       "SportKlub 1 Slovenija HD",
       "Spíler 2 TV Hungary HD",
+      "ST Sports Premium HD",
       "SuperSport 2 Albania HD",
       "SuperSport LaLiga HD",
+      "SuperSport MáXimo 3A HD",
       "TSN Malta 4 HD",
       "TV2 Play Norge",
       "TV2 Sport 1 Norge HD",
       "ViaPlay Norge HD",
-      "Ziggo Sport 1 HD"
-    ]
-  },
-  {
-    "Date": "2026-12-20",
-    "Start_Time": "02:00",
-    "End_Time": "04:30",
-    "League": "La Liga",
-    "Matchup": "Almería vs Real Valladolid",
-    "Services": [
-      "beIN Sports MENA 6 HD",
-      "DAZN España",
-      "LaLiga Hypermotion HD",
-      "LaLiga TV Bar 2",
-      "Megogo Futbol 4",
-      "Megogo Sport Ukraine HD",
-      "Orange Fútbol 2 HD",
-      "Premier Sports GB Player HD",
-      "Prima Sport RO PPV 2"
+      "Ziggo Sport 1 HD",
+      "Zor TV Uzbekistan"
     ]
   },
   {
@@ -1060,22 +1038,6 @@
       "TV2 Sport Premium HD",
       "ViaPlay Norge HD",
       "Ziggo Sport 1 HD"
-    ]
-  },
-  {
-    "Date": "2026-12-20",
-    "Start_Time": "19:00",
-    "End_Time": "21:30",
-    "League": "La Liga",
-    "Matchup": "Albacete vs Mallorca",
-    "Services": [
-      "beIN Sports 2 HD",
-      "DAZN España",
-      "IB3 Baleares",
-      "LaLiga Hypermotion HD",
-      "LaLiga TV Bar 2",
-      "Megogo Futbol 7",
-      "Prima Sport RO PPV 4"
     ]
   },
   {
@@ -1238,6 +1200,7 @@
       "beIN Sports MENA English 2 HD",
       "Belarus 5 HD",
       "Canal+ Sport 1 Polska HD",
+      "Canal+ Sport 5 Afrique",
       "Canal+ Sport 6 Polska HD",
       "Cytavision Sports 8 HD",
       "DAZN 1 Belgium",
@@ -1286,19 +1249,6 @@
   },
   {
     "Date": "2026-12-20",
-    "Start_Time": "21:15",
-    "End_Time": "23:45",
-    "League": "La Liga",
-    "Matchup": "Tenerife vs Real Oviedo",
-    "Services": [
-      "DAZN España",
-      "LaLiga Hypermotion HD",
-      "LaLiga TV Bar 2",
-      "Orange Fútbol 2 HD"
-    ]
-  },
-  {
-    "Date": "2026-12-20",
     "Start_Time": "22:30",
     "End_Time": "01:00",
     "League": "Premier League",
@@ -1338,6 +1288,7 @@
       "Canal+ France HD",
       "Canal+ France UHD HDR",
       "Canal+ Live 1 France HD",
+      "Canal+ Sport 3 Afrique HD",
       "Canal+ Sport Cesko HD",
       "Coupang Play OTT",
       "Cytavision Sports 3 HD",
@@ -1492,32 +1443,6 @@
     ]
   },
   {
-    "Date": "2026-12-20",
-    "Start_Time": "23:30",
-    "End_Time": "02:00",
-    "League": "La Liga",
-    "Matchup": "Sporting Gijón vs Leganés",
-    "Services": [
-      "DAZN España",
-      "LaLiga Hypermotion HD",
-      "LaLiga TV Bar 3",
-      "Megogo Futbol 5",
-      "Prima Sport RO PPV 4"
-    ]
-  },
-  {
-    "Date": "2026-12-20",
-    "Start_Time": "23:30",
-    "End_Time": "02:00",
-    "League": "La Liga",
-    "Matchup": "Andorra vs Cádiz",
-    "Services": [
-      "DAZN España",
-      "LaLiga Hypermotion 2",
-      "LaLiga TV Bar 4"
-    ]
-  },
-  {
     "Date": "2026-12-21",
     "Start_Time": "01:45",
     "End_Time": "04:15",
@@ -1607,6 +1532,7 @@
       "beIN Sports MENA English 1 HD",
       "beIN Sports MENA French 2 HD",
       "Belarus 5 HD",
+      "Canal+ Sport 1 Afrique HD",
       "Canal+ Sport 6 Polska HD",
       "Cytavision Sports 4K 2 UHD",
       "Cytavision Sports 8 HD",
@@ -1656,27 +1582,8 @@
       "TV2 Play Norge",
       "TV2 Sport 1 Norge HD",
       "ViaPlay Norge HD",
-      "Ziggo Sport 1 HD"
-    ]
-  },
-  {
-    "Date": "2026-12-21",
-    "Start_Time": "02:00",
-    "End_Time": "04:30",
-    "League": "La Liga",
-    "Matchup": "Castellón vs Granada",
-    "Services": [
-      "beIN Sports 2 HD",
-      "beIN Sports MENA 4 HD",
-      "DAZN España",
-      "LaLiga Hypermotion 2",
-      "LaLiga Hypermotion HD",
-      "LaLiga TV Bar 2",
-      "Megogo Futbol 4",
-      "Nova Sport 3 Czech HD",
-      "Orange Fútbol 2 HD",
-      "Prima Sport RO PPV 1",
-      "S Sport+ Streaming"
+      "Ziggo Sport 1 HD",
+      "Zor TV Uzbekistan"
     ]
   },
   {
