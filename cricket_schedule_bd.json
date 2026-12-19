@@ -363,5 +363,16 @@
       "HBO Max",
       "TNT Sports 1"
     ]
+  },
+  {
+    "Date": "2026-12-26",
+    "Start_Time": "05:00",
+    "End_Time": "13:30",
+    "League": "Test Match Cricket",
+    "Matchup": "Australia vs New Zealand",
+    "Services": [
+      "TNT Sports",
+      "HBO Max"
+    ]
   }
 ]
