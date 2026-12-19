@@ -1,18 +1,6 @@
 [
   {
     "Date": "2026-12-19",
-    "Start_Time": "06:00",
-    "End_Time": "14:30",
-    "League": "Test Match Cricket",
-    "Matchup": "Australia vs New Zealand",
-    "Services": [
-      "TNT Sports",
-      "HBO Max",
-      "TNT Sports 1"
-    ]
-  },
-  {
-    "Date": "2026-12-19",
     "Start_Time": "13:30",
     "End_Time": "22:00",
     "League": "Test Match Cricket",
@@ -287,6 +275,20 @@
     "Services": [
       "Sky Sports Cricket",
       "Sky Sports Mix"
+    ]
+  },
+  {
+    "Date": "2026-12-22",
+    "Start_Time": "17:30",
+    "End_Time": "02:00",
+    "League": "Women's ODI",
+    "Matchup": "South Africa vs India",
+    "Services": [
+      "South Africa",
+      "India",
+      "JIOHOTSTAR STAR SPORTS 2",
+      "JioHotstar",
+      "STAR SPORTS 2"
     ]
   },
   {
