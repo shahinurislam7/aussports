@@ -18,10 +18,7 @@
     "League": "Big Bash League",
     "Matchup": "Sydney Thunder vs Sydney Sixers",
     "Services": [
-      "Sky Sports+",
-      "Sydney Thunder",
-      "Sydney Sixers",
-      "EUROSPORT INDIA"
+      "Sky Sports+"
     ]
   },
   {
@@ -33,15 +30,7 @@
     "Services": [
       "TNT Sports",
       "HBO Max",
-      "TNT Sports 3",
-      "India",
-      "Sri Lanka",
-      "JioHotstar",
-      "STAR SPORTS 2",
-      "STAR SPORTS 2 HINDI",
-      "TATA PLAY 4K",
-      "STAR SPORTS 2 TAMIL",
-      "SHOW MORE"
+      "TNT Sports 3"
     ]
   },
   {
@@ -352,7 +341,10 @@
     "Services": [
       "Sky Sports Cricket",
       "Sky Sports Main Event",
-      "Sky Sports Ultra HDR"
+      "Sky Sports Ultra HDR",
+      "Melbourne Renegades",
+      "Hobart Hurricanes",
+      "EUROSPORT INDIA"
     ]
   },
   {
@@ -375,7 +367,8 @@
     "Matchup": "Australia vs New Zealand",
     "Services": [
       "TNT Sports",
-      "HBO Max"
+      "HBO Max",
+      "TNT Sports 1"
     ]
   }
 ]
