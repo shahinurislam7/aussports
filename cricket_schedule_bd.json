@@ -1,18 +1,6 @@
 [
   {
     "Date": "2026-12-19",
-    "Start_Time": "13:30",
-    "End_Time": "22:00",
-    "League": "Test Match Cricket",
-    "Matchup": "South Africa vs England",
-    "Services": [
-      "Sky Sports Cricket",
-      "Sky Sports Main Event",
-      "Sky Sports Ultra HDR"
-    ]
-  },
-  {
-    "Date": "2026-12-19",
     "Start_Time": "13:45",
     "End_Time": "18:15",
     "League": "Big Bash League",
@@ -42,20 +30,6 @@
     "Services": [
       "Sky Sports Cricket",
       "Sky Sports Mix"
-    ]
-  },
-  {
-    "Date": "2026-12-19",
-    "Start_Time": "17:30",
-    "End_Time": "02:00",
-    "League": "Women's ODI",
-    "Matchup": "South Africa vs India",
-    "Services": [
-      "South Africa",
-      "India",
-      "JIOHOTSTAR STAR SPORTS 1",
-      "JioHotstar",
-      "STAR SPORTS 1"
     ]
   },
   {
