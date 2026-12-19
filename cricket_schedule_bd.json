@@ -13,18 +13,6 @@
   },
   {
     "Date": "2026-12-19",
-    "Start_Time": "08:45",
-    "End_Time": "13:15",
-    "League": "Vijay Hazare Trophy",
-    "Matchup": "Puducherry vs Uttar Pradesh",
-    "Services": [
-      "Puducherry",
-      "Uttar Pradesh",
-      "STAR SPORTS KHEL"
-    ]
-  },
-  {
-    "Date": "2026-12-19",
     "Start_Time": "13:30",
     "End_Time": "22:00",
     "League": "Test Match Cricket",
@@ -310,7 +298,14 @@
     "Services": [
       "TNT Sports",
       "HBO Max",
-      "TNT Sports 1"
+      "TNT Sports 1",
+      "India",
+      "Sri Lanka",
+      "JioHotstar",
+      "STAR SPORTS 1",
+      "STAR SP. 1 HINDI",
+      "Star Sports 1 Hindi",
+      "TATA PLAY 4K"
     ]
   },
   {
@@ -335,6 +330,18 @@
       "Sky Sports Cricket",
       "Sky Sports Main Event",
       "Sky Sports Ultra HDR"
+    ]
+  },
+  {
+    "Date": "2026-12-23",
+    "Start_Time": "13:45",
+    "End_Time": "18:15",
+    "League": "Big Bash League",
+    "Matchup": "Adelaide Strikers vs Sydney Thunder",
+    "Services": [
+      "Adelaide Strikers",
+      "Sydney Thunder",
+      "EUROSPORT INDIA"
     ]
   },
   {
