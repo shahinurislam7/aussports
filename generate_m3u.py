@@ -45,6 +45,7 @@ FOOTBALL_ICON_FOLDERS = [
     "AFC Champions League Elite",
     "English Championship",
     "football",
+    "MLS",
 ]
 CRICKET_ICON_FOLDER = "Cricket"
 
