@@ -1,6 +1,19 @@
 [
   {
     "Date": "2026-12-19",
+    "Start_Time": "08:00",
+    "End_Time": "10:30",
+    "League": "MLS",
+    "Matchup": "Vancouver Whitecaps vs New England Revolution",
+    "Services": [
+      "Apple TV",
+      "MLS Season Pass",
+      "TSN Canada 1 HD",
+      "Veikkaus TV"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
     "Start_Time": "18:30",
     "End_Time": "21:00",
     "League": "Premier League",
