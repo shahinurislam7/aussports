@@ -1,18 +1,6 @@
 [
   {
     "Date": "2026-12-20",
-    "Start_Time": "06:00",
-    "End_Time": "14:30",
-    "League": "Test Match Cricket",
-    "Matchup": "Australia vs New Zealand",
-    "Services": [
-      "TNT Sports",
-      "HBO Max",
-      "TNT Sports 1"
-    ]
-  },
-  {
-    "Date": "2026-12-20",
     "Start_Time": "09:30",
     "End_Time": "18:00",
     "League": "One Day International",
@@ -68,17 +56,6 @@
       "TNT Sports",
       "HBO Max",
       "TNT Sports 4"
-    ]
-  },
-  {
-    "Date": "2026-12-20",
-    "Start_Time": "20:00",
-    "End_Time": "00:30",
-    "League": "International League T20",
-    "Matchup": "TBA vs TBA",
-    "Services": [
-      "TBA",
-      "UNITE8 SPORTS 1"
     ]
   },
   {
