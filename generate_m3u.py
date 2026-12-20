@@ -8,7 +8,6 @@ Output: live_matches.m3u, cleaned generated_logos/ & cleaned raw_upcoming_links/
 import json
 import math
 import os
-import random
 import re
 from datetime import datetime, timedelta
 from io import BytesIO
@@ -139,8 +138,9 @@ def normalize_channel_key(name: str) -> str:
     return re.sub(r"\s+", " ", (name or "")).strip().lower()
 
 
-def generate_9digit_code() -> str:
-    return str(random.randint(100_000_000, 999_999_999))
+def format_bd_date_tag(dt: datetime) -> str:
+    """Returns Bangladesh date formatted as MM_DD_YYYY (e.g., 12_20_2026)."""
+    return dt.astimezone(BANGLADESH_TZ).strftime("%m_%d_%Y")
 
 
 def load_text(local_path: str, url: str) -> str:
@@ -562,11 +562,10 @@ def create_match_poster(
     status: str,
     start_dt: datetime,
     poster_key: str,
-    rand_code: str | None = None,
+    date_tag: str,
 ) -> tuple[str, str, str]:
     os.makedirs(GENERATED_LOGOS_DIR, exist_ok=True)
-    code = rand_code or generate_9digit_code()
-    out_filename = f"{poster_key}_{code}.png"
+    out_filename = f"{poster_key}_{date_tag}.png"
     out_path = os.path.join(GENERATED_LOGOS_DIR, out_filename)
 
     try:
@@ -666,22 +665,22 @@ def create_match_poster(
         draw_centered_text(draw, BRANDING_TEXT.upper(), CARD_W // 2, CARD_H - 42, FONT_BRAND, (240, 245, 255, 200))
 
         card.convert("RGB").save(out_path, format="PNG", optimize=True)
-        return out_filename, f"{GITHUB_RAW_BASE}/{GENERATED_LOGOS_DIR}/{out_filename}", code
+        return out_filename, f"{GITHUB_RAW_BASE}/{GENERATED_LOGOS_DIR}/{out_filename}", date_tag
     except Exception as e:
         print(f"⚠️ Poster render failed for {poster_key}: {e}")
         fallback_url = find_existing_fallback_poster(poster_key)
         if fallback_url:
-            return "", fallback_url, code
-        return out_filename, f"{GITHUB_RAW_BASE}/{GENERATED_LOGOS_DIR}/{out_filename}", code
+            return "", fallback_url, date_tag
+        return out_filename, f"{GITHUB_RAW_BASE}/{GENERATED_LOGOS_DIR}/{out_filename}", date_tag
 
 
-def create_upcoming_variant_m3u(match_slug: str, rand_code: str) -> tuple[str, str]:
+def create_upcoming_variant_m3u(match_slug: str, date_tag: str) -> tuple[str, str]:
     """
-    Creates raw_upcoming_links/<match_slug>_upcoming_<rand_code>.m3u8 pointing
+    Creates raw_upcoming_links/<match_slug>_upcoming_<date_tag>.m3u8 pointing
     to UPCOMING_SOON_STREAM_URL, and returns (filename, raw_url).
     """
     os.makedirs(RAW_UPCOMING_LINKS_DIR, exist_ok=True)
-    out_filename = f"{match_slug}_upcoming_{rand_code}.m3u8"
+    out_filename = f"{match_slug}_upcoming_{date_tag}.m3u8"
     out_path = os.path.join(RAW_UPCOMING_LINKS_DIR, out_filename)
 
     content = "\n".join(
@@ -737,6 +736,7 @@ def process_sport_schedule(
     entries = []
     matched_count = 0
     upcoming_cutoff = now_bd + timedelta(hours=UPCOMING_WINDOW_HOURS)
+    bd_date_tag = format_bd_date_tag(now_bd)
 
     for item in schedule:
         start_dt, end_dt = parse_window_bd(
@@ -759,13 +759,12 @@ def process_sport_schedule(
         home_team, away_team = split_teams(matchup)
         match_slug = re.sub(r"[^a-z0-9]+", "_", matchup.lower()).strip("_") or "match"
         poster_base_slug = re.sub(r"[^a-z0-9]+", "_", f"{sport}_{matchup}".lower()).strip("_")
-        rand_code = generate_9digit_code()
 
         if start_dt <= now_bd <= end_dt:
             matched_count += 1
             poster_key = f"{poster_base_slug}_live"
             out_filename, logo_url, _ = create_match_poster(
-                home_team, away_team, league, sport, "LIVE", start_dt, poster_key, rand_code
+                home_team, away_team, league, sport, "LIVE", start_dt, poster_key, bd_date_tag
             )
             if out_filename:
                 active_poster_files.add(out_filename)
@@ -785,12 +784,12 @@ def process_sport_schedule(
             matched_count += 1
             poster_key = f"{poster_base_slug}_upcoming"
             out_filename, logo_url, _ = create_match_poster(
-                home_team, away_team, league, sport, "UPCOMING", start_dt, poster_key, rand_code
+                home_team, away_team, league, sport, "UPCOMING", start_dt, poster_key, bd_date_tag
             )
             if out_filename:
                 active_poster_files.add(out_filename)
 
-            variant_filename, variant_url = create_upcoming_variant_m3u(match_slug, rand_code)
+            variant_filename, variant_url = create_upcoming_variant_m3u(match_slug, bd_date_tag)
             active_upcoming_m3u_files.add(variant_filename)
 
             group_title = (
