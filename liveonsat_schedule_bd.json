@@ -1,7 +1,7 @@
 [
   {
     "Date": "2026-12-20",
-    "Start_Time": "19:00",
+    "Start_Time": "18:30",
     "End_Time": "21:30",
     "League": "La Liga",
     "Matchup": "Rayo Vallecano vs Málaga",
@@ -62,7 +62,7 @@
   },
   {
     "Date": "2026-12-20",
-    "Start_Time": "19:00",
+    "Start_Time": "18:30",
     "End_Time": "21:30",
     "League": "La Liga",
     "Matchup": "Albacete vs Mallorca",
@@ -79,7 +79,7 @@
   },
   {
     "Date": "2026-12-20",
-    "Start_Time": "20:00",
+    "Start_Time": "19:30",
     "End_Time": "22:30",
     "League": "Premier League",
     "Matchup": "Brighton & Hove Albion - Ipswich Town",
@@ -92,7 +92,7 @@
   },
   {
     "Date": "2026-12-20",
-    "Start_Time": "20:00",
+    "Start_Time": "19:30",
     "End_Time": "22:30",
     "League": "Premier League",
     "Matchup": "Nottingham Forest - Everton",
@@ -104,7 +104,7 @@
   },
   {
     "Date": "2026-12-20",
-    "Start_Time": "20:00",
+    "Start_Time": "19:30",
     "End_Time": "22:30",
     "League": "Premier League",
     "Matchup": "Brighton vs Ipswich Town",
@@ -168,7 +168,7 @@
   },
   {
     "Date": "2026-12-20",
-    "Start_Time": "20:00",
+    "Start_Time": "19:30",
     "End_Time": "22:30",
     "League": "Premier League",
     "Matchup": "Nottingham Forest vs Everton",
@@ -228,7 +228,7 @@
   },
   {
     "Date": "2026-12-20",
-    "Start_Time": "21:15",
+    "Start_Time": "20:45",
     "End_Time": "23:45",
     "League": "La Liga",
     "Matchup": "Celta Vigo vs Atletico Madrid",
@@ -298,7 +298,7 @@
   },
   {
     "Date": "2026-12-20",
-    "Start_Time": "21:15",
+    "Start_Time": "20:45",
     "End_Time": "23:45",
     "League": "La Liga",
     "Matchup": "Tenerife vs Real Oviedo",
@@ -311,7 +311,7 @@
   },
   {
     "Date": "2026-12-20",
-    "Start_Time": "22:30",
+    "Start_Time": "22:00",
     "End_Time": "01:00",
     "League": "Premier League",
     "Matchup": "Arsenal FC - Manchester United",
@@ -326,7 +326,7 @@
   },
   {
     "Date": "2026-12-20",
-    "Start_Time": "22:30",
+    "Start_Time": "22:00",
     "End_Time": "01:00",
     "League": "Premier League",
     "Matchup": "Arsenal vs Manchester United",
@@ -418,7 +418,7 @@
   },
   {
     "Date": "2026-12-20",
-    "Start_Time": "23:30",
+    "Start_Time": "23:00",
     "End_Time": "02:00",
     "League": "La Liga",
     "Matchup": "Alavés vs Elche",
@@ -472,7 +472,7 @@
   },
   {
     "Date": "2026-12-20",
-    "Start_Time": "23:30",
+    "Start_Time": "23:00",
     "End_Time": "02:00",
     "League": "La Liga",
     "Matchup": "Getafe vs Levante",
@@ -521,7 +521,7 @@
   },
   {
     "Date": "2026-12-20",
-    "Start_Time": "23:30",
+    "Start_Time": "23:00",
     "End_Time": "02:00",
     "League": "La Liga",
     "Matchup": "Sporting Gijón vs Leganés",
@@ -535,7 +535,7 @@
   },
   {
     "Date": "2026-12-20",
-    "Start_Time": "23:30",
+    "Start_Time": "23:00",
     "End_Time": "02:00",
     "League": "La Liga",
     "Matchup": "Andorra vs Cádiz",
@@ -547,7 +547,7 @@
   },
   {
     "Date": "2026-12-21",
-    "Start_Time": "01:45",
+    "Start_Time": "01:15",
     "End_Time": "04:15",
     "League": "Serie A",
     "Matchup": "Atalanta - Napoli",
@@ -561,7 +561,7 @@
   },
   {
     "Date": "2026-12-21",
-    "Start_Time": "01:45",
+    "Start_Time": "01:15",
     "End_Time": "04:15",
     "League": "Serie A",
     "Matchup": "Atalanta vs Napoli",
@@ -630,7 +630,7 @@
   },
   {
     "Date": "2026-12-21",
-    "Start_Time": "02:00",
+    "Start_Time": "01:30",
     "End_Time": "04:30",
     "League": "La Liga",
     "Matchup": "Deportivo A Coruña vs Real Madrid",
@@ -711,7 +711,7 @@
   },
   {
     "Date": "2026-12-21",
-    "Start_Time": "02:00",
+    "Start_Time": "01:30",
     "End_Time": "04:30",
     "League": "La Liga",
     "Matchup": "Castellón vs Granada",
@@ -731,7 +731,7 @@
   },
   {
     "Date": "2026-12-22",
-    "Start_Time": "02:00",
+    "Start_Time": "01:30",
     "End_Time": "04:30",
     "League": "Premier League",
     "Matchup": "Chelsea - Aston Villa",
@@ -744,7 +744,7 @@
   },
   {
     "Date": "2026-12-22",
-    "Start_Time": "02:00",
+    "Start_Time": "01:30",
     "End_Time": "04:30",
     "League": "Premier League",
     "Matchup": "Chelsea vs Aston Villa",
@@ -821,7 +821,7 @@
   },
   {
     "Date": "2026-12-22",
-    "Start_Time": "02:00",
+    "Start_Time": "01:30",
     "End_Time": "04:30",
     "League": "La Liga",
     "Matchup": "Athletic Bilbao vs Real Betis",
