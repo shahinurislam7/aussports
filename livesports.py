@@ -20,6 +20,7 @@ WITA_TZ = pytz.timezone("Asia/Makassar")     # GMT+8 (Page default render timezo
 
 TIME_RANGE_HOURS_BEFORE = 4
 TIME_RANGE_HOURS_AFTER = 72
+START_LEAD_MINUTES = 30  # Shift Start_Time earlier by 30 mins; keep End_Time unchanged
 OUTPUT_FILE = "liveonsat_schedule_bd.json"
 
 # Custom channel(s) to assign whenever Inter Miami plays
@@ -121,6 +122,9 @@ def is_within_time_range(dt: datetime, ref: datetime) -> bool:
     start = ref - timedelta(hours=TIME_RANGE_HOURS_BEFORE)
     end = ref + timedelta(hours=TIME_RANGE_HOURS_AFTER)
     return start <= dt <= end
+
+def shift_start_time_earlier(dt: datetime, minutes: int = START_LEAD_MINUTES) -> datetime:
+    return dt - timedelta(minutes=minutes)
 
 def is_youth_or_women(matchup: str, league: str) -> bool:
     combined = f"{matchup} {league}".lower()
@@ -434,10 +438,11 @@ async def scrape_league(league_name: str, cfg: dict, ref_bd_time: datetime):
                     continue
 
                 services = apply_custom_channels(norm_matchup, raw.get('channels', []))
+                adjusted_start_dt = shift_start_time_earlier(bd_start_dt, START_LEAD_MINUTES)
 
                 games.append({
-                    "Date": bd_start_dt.strftime("%Y-%m-%d"),
-                    "Start_Time": bd_start_dt.strftime("%H:%M"),
+                    "Date": adjusted_start_dt.strftime("%Y-%m-%d"),
+                    "Start_Time": adjusted_start_dt.strftime("%H:%M"),
                     "End_Time": bd_end_dt.strftime("%H:%M"),
                     "League": league_display,
                     "Matchup": norm_matchup,
@@ -486,9 +491,10 @@ def parse_footonsat_items(items, ref_bd_time):
                     norm_matchup = normalize_matchup(raw_match)
                     if is_match_allowed(league, norm_matchup):
                         services = apply_custom_channels(norm_matchup, channels_list)
+                        adjusted_start = shift_start_time_earlier(dt_bd, START_LEAD_MINUTES)
                         matches.append({
-                            "Date": dt_bd.strftime("%Y-%m-%d"),
-                            "Start_Time": dt_bd.strftime("%H:%M"),
+                            "Date": adjusted_start.strftime("%Y-%m-%d"),
+                            "Start_Time": adjusted_start.strftime("%H:%M"),
                             "End_Time": dt_end.strftime("%H:%M"),
                             "League": league,
                             "Matchup": norm_matchup,
