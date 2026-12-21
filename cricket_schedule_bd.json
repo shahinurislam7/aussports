@@ -8,17 +8,23 @@
     "Services": [
       "TNT Sports",
       "HBO Max",
-      "TNT Sports 1",
-      "Australia",
-      "New Zealand",
-      "EUROSPORT INDIA",
+      "TNT Sports 1"
+    ]
+  },
+  {
+    "Date": "2026-12-21",
+    "Start_Time": "08:45",
+    "End_Time": "13:15",
+    "League": "Vijay Hazare Trophy",
+    "Matchup": "Karnataka vs Kerala",
+    "Services": [
       "Karnataka",
       "Kerala",
       "STAR SPORTS KHEL",
-      "South Africa",
-      "England",
       "Sydney Sixers",
       "Melbourne Renegades",
+      "EUROSPORT INDIA",
+      "South Africa",
       "India",
       "JIOHOTSTAR STAR SPORTS 2",
       "JioHotstar",
@@ -36,18 +42,6 @@
   },
   {
     "Date": "2026-12-21",
-    "Start_Time": "08:45",
-    "End_Time": "13:15",
-    "League": "Vijay Hazare Trophy",
-    "Matchup": "Karnataka vs Kerala",
-    "Services": [
-      "Karnataka",
-      "Kerala",
-      "STAR SPORTS KHEL"
-    ]
-  },
-  {
-    "Date": "2026-12-21",
     "Start_Time": "13:30",
     "End_Time": "22:00",
     "League": "Test Match Cricket",
@@ -55,10 +49,7 @@
     "Services": [
       "Sky Sports Cricket",
       "Sky Sports Main Event",
-      "Sky Sports Ultra HDR",
-      "South Africa",
-      "England",
-      "EUROSPORT INDIA"
+      "Sky Sports Ultra HDR"
     ]
   },
   {
