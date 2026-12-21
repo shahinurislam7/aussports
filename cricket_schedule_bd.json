@@ -1,37 +1,16 @@
 [
   {
-    "Date": "2026-12-20",
-    "Start_Time": "23:30",
-    "End_Time": "08:00",
-    "League": "One Day International",
-    "Matchup": "West Indies Women vs Pakistan Women",
-    "Services": []
-  },
-  {
     "Date": "2026-12-21",
-    "Start_Time": "03:30",
-    "End_Time": "12:00",
-    "League": "One Day International",
-    "Matchup": "New Zealand Women vs Bangladesh Women",
+    "Start_Time": "06:00",
+    "End_Time": "14:30",
+    "League": "Test Match Cricket",
+    "Matchup": "Australia vs New Zealand",
     "Services": [
       "TNT Sports",
       "HBO Max",
-      "TNT Sports 3"
-    ]
-  },
-  {
-    "Date": "2026-12-21",
-    "Start_Time": "03:30",
-    "End_Time": "12:00",
-    "League": "Women's ODI",
-    "Matchup": "New Zealand vs Bangladesh",
-    "Services": [
-      "New Zealand",
-      "Bangladesh",
-      "SONY LIV SONY TEN 5",
-      "SONY LIV",
-      "SONY TEN 5",
+      "TNT Sports 1",
       "Australia",
+      "New Zealand",
       "EUROSPORT INDIA",
       "Karnataka",
       "Kerala",
@@ -53,21 +32,6 @@
       "Sydney Thunder",
       "Hobart Hurricanes",
       "JIOHOTSTAR STAR SPORTS 1 TATA PLAY 4K"
-    ]
-  },
-  {
-    "Date": "2026-12-21",
-    "Start_Time": "06:00",
-    "End_Time": "14:30",
-    "League": "Test Match Cricket",
-    "Matchup": "Australia vs New Zealand",
-    "Services": [
-      "TNT Sports",
-      "HBO Max",
-      "TNT Sports 1",
-      "Australia",
-      "New Zealand",
-      "EUROSPORT INDIA"
     ]
   },
   {
@@ -296,6 +260,52 @@
   },
   {
     "Date": "2026-12-27",
+    "Start_Time": "05:00",
+    "End_Time": "13:30",
+    "League": "Test Match Cricket",
+    "Matchup": "Australia vs New Zealand",
+    "Services": [
+      "TNT Sports",
+      "HBO Max",
+      "TNT Sports 1"
+    ]
+  },
+  {
+    "Date": "2026-12-27",
+    "Start_Time": "13:30",
+    "End_Time": "22:00",
+    "League": "Test Match Cricket",
+    "Matchup": "South Africa vs England",
+    "Services": [
+      "Sky Sports Cricket",
+      "Sky Sports Main Event",
+      "Sky Sports Ultra HDR"
+    ]
+  },
+  {
+    "Date": "2026-12-27",
+    "Start_Time": "13:45",
+    "End_Time": "18:15",
+    "League": "Big Bash League",
+    "Matchup": "Sydney Thunder vs Melbourne Renegades",
+    "Services": [
+      "Sky Sports+"
+    ]
+  },
+  {
+    "Date": "2026-12-27",
+    "Start_Time": "19:00",
+    "End_Time": "23:30",
+    "League": "Twenty20 International",
+    "Matchup": "India vs Sri Lanka",
+    "Services": [
+      "TNT Sports",
+      "HBO Max",
+      "TNT Sports 2"
+    ]
+  },
+  {
+    "Date": "2026-12-28",
     "Start_Time": "05:00",
     "End_Time": "13:30",
     "League": "Test Match Cricket",
