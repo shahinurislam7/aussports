@@ -69,7 +69,7 @@ ALLOWED_LEAGUES = {
     "Premier League", "Serie A", "La Liga", "Bundesliga", "Ligue 1",
     "UEFA Champions League", "FIFA World Cup", "UEFA Nations League",
     "International Friendlies", "FA Cup", "Carabao Cup", "Brazilian Série A",
-    "MLS", "English Championship"
+    "MLS", "English Championship", "Saudi Pro League"
 }
 
 PREMIER_LEAGUE_TEAMS = {
@@ -298,6 +298,7 @@ LEAGUES_CONFIG = {
     "Carabao Cup": {"url": "https://www.livesportsontv.com/league/league-cup", "teams": None, "custom_filter": "premier_league_only"},
     "MLS": {"url": "https://www.livesportsontv.com/league/mls", "teams": None},
     "Copa do Brasil": {"url": "https://www.livesportsontv.com/league/copa-do-brasil", "teams": {"palmeiras", "santos"}},
+    "Saudi Pro League": {"url": "https://www.livesportsontv.com/league/pro-league", "teams": None},
 }
 
 EXTRACT_JS = r"""
