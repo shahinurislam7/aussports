@@ -718,13 +718,34 @@ def parse_window_bd(date_str: str, start_time_str: str, end_time_str: str):
         return None, None
 
 
-def split_teams(matchup: str):
-    if re.search(r"\s+vs\s+", matchup or "", flags=re.IGNORECASE):
-        parts = re.split(r"\s+vs\s+", matchup, maxsplit=1, flags=re.IGNORECASE)
+def split_teams(matchup: str) -> tuple[str, str]:
+    raw = re.sub(r"\s+", " ", (matchup or "").strip())
+    if not raw:
+        return "Match", ""
+
+    # 1. Explicit "vs" / "v" separator
+    if re.search(r"\s+(?:vs\.?|v)\s+", raw, flags=re.IGNORECASE):
+        parts = re.split(r"\s+(?:vs\.?|v)\s+", raw, maxsplit=1, flags=re.IGNORECASE)
         return parts[0].strip(), parts[1].strip()
-    return (matchup or "Match").strip(), ""
 
+    # 2. Hyphen/dash separator (" - ", " – ", " — ")
+    if re.search(r"\s+[-–—]\s+", raw):
+        parts = re.split(r"\s+[-–—]\s+", raw, maxsplit=1)
+        return parts[0].strip(), parts[1].strip()
 
+    return raw, ""
+
+def canonical_match_key(sport: str, date_str: str, start_time_str: str, league: str, matchup: str) -> tuple:
+    home, away = split_teams(matchup)
+    teams_key = tuple(sorted([clean_team_name(home), clean_team_name(away)])) if away else (clean_team_name(home),)
+    return (
+        sport.lower(),
+        (date_str or "").strip(),
+        (start_time_str or "").strip(),
+        normalize_channel_key(league),
+        teams_key,
+    )
+    
 def process_sport_schedule(
     schedule: list,
     sport: str,
@@ -738,7 +759,35 @@ def process_sport_schedule(
     upcoming_cutoff = now_bd + timedelta(hours=UPCOMING_WINDOW_HOURS)
     bd_date_tag = format_bd_date_tag(now_bd)
 
-    for item in schedule:
+    # Merge duplicate entries that only differ by separator ("vs" vs "-") or casing
+    merged_schedule: dict[tuple, dict] = {}
+    for item in schedule or []:
+        matchup = re.sub(r"\s+", " ", (item.get("Matchup") or "Live Match").strip())
+        league = (item.get("League") or sport.title()).strip()
+        date_str = (item.get("Date") or "").strip()
+        start_time_str = (item.get("Start_Time") or "").strip()
+        services = list(item.get("Services") or [])
+
+        key = canonical_match_key(sport, date_str, start_time_str, league, matchup)
+        if key not in merged_schedule:
+            merged_schedule[key] = {
+                **item,
+                "Matchup": matchup,
+                "Services": list(dict.fromkeys(services)),
+            }
+        else:
+            existing = merged_schedule[key]["Services"]
+            seen_svc = {normalize_channel_key(s) for s in existing}
+            for svc in services:
+                norm_s = normalize_channel_key(svc)
+                if norm_s and norm_s not in seen_svc:
+                    seen_svc.add(norm_s)
+                    existing.append(svc)
+            # Prefer explicit "vs" matchup label if one exists
+            if " vs " not in merged_schedule[key]["Matchup"].lower() and " vs " in matchup.lower():
+                merged_schedule[key]["Matchup"] = matchup
+
+    for item in merged_schedule.values():
         start_dt, end_dt = parse_window_bd(
             item.get("Date", ""),
             item.get("Start_Time", ""),
@@ -757,8 +806,9 @@ def process_sport_schedule(
             continue
 
         home_team, away_team = split_teams(matchup)
-        match_slug = re.sub(r"[^a-z0-9]+", "_", matchup.lower()).strip("_") or "match"
-        poster_base_slug = re.sub(r"[^a-z0-9]+", "_", f"{sport}_{matchup}".lower()).strip("_")
+        canonical_matchup = f"{home_team} vs {away_team}" if away_team else home_team
+        match_slug = re.sub(r"[^a-z0-9]+", "_", canonical_matchup.lower()).strip("_") or "match"
+        poster_base_slug = re.sub(r"[^a-z0-9]+", "_", f"{sport}_{canonical_matchup}".lower()).strip("_")
 
         if start_dt <= now_bd <= end_dt:
             matched_count += 1
@@ -772,7 +822,7 @@ def process_sport_schedule(
 
             total_streams = len(available_streams)
             for idx, (_stream_name, stream_spec) in enumerate(available_streams, 1):
-                display_name = f"{matchup} - Stream {idx}" if total_streams > 1 else matchup
+                display_name = f"{canonical_matchup} - Stream {idx}" if total_streams > 1 else canonical_matchup
                 lines = [
                     f'#EXTINF:-1 tvg-name="{display_name}" tvg-logo="{logo_url}" '
                     f'group-title="{group_title}", {display_name}'
@@ -796,7 +846,7 @@ def process_sport_schedule(
                 GROUP_UPCOMING_CRICKET if sport == "cricket" else GROUP_UPCOMING_FOOTBALL
             )
 
-            display_name = f"{matchup} ({league}) - Starts {start_hm} BST"
+            display_name = f"{canonical_matchup} ({league}) - Starts {start_hm} BST"
             lines = [
                 f'#EXTINF:-1 tvg-name="{display_name}" tvg-logo="{logo_url}" '
                 f'group-title="{group_title}", {display_name}'
@@ -807,7 +857,6 @@ def process_sport_schedule(
             entries.append("\n".join(lines))
 
     return entries, matched_count
-
 
 def cleanup_expired_files(active_poster_files: set, active_upcoming_m3u_files: set):
     """Deletes old posters and upcoming variant M3Us ONLY after new files & M3U are written."""
