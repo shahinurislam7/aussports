@@ -13,35 +13,6 @@
   },
   {
     "Date": "2026-12-21",
-    "Start_Time": "08:45",
-    "End_Time": "13:15",
-    "League": "Vijay Hazare Trophy",
-    "Matchup": "Karnataka vs Kerala",
-    "Services": [
-      "Karnataka",
-      "Kerala",
-      "STAR SPORTS KHEL",
-      "Sydney Sixers",
-      "Melbourne Renegades",
-      "EUROSPORT INDIA",
-      "South Africa",
-      "India",
-      "JIOHOTSTAR STAR SPORTS 2",
-      "JioHotstar",
-      "STAR SPORTS 2",
-      "Sri Lanka",
-      "STAR SPORTS 1",
-      "STAR SP. 1 HINDI",
-      "Star Sports 1 Hindi",
-      "TATA PLAY 4K",
-      "Adelaide Strikers",
-      "Sydney Thunder",
-      "Hobart Hurricanes",
-      "JIOHOTSTAR STAR SPORTS 1 TATA PLAY 4K"
-    ]
-  },
-  {
-    "Date": "2026-12-21",
     "Start_Time": "13:30",
     "End_Time": "22:00",
     "League": "Test Match Cricket",
@@ -74,7 +45,21 @@
       "Sky Sports Ultra HDR",
       "Sydney Sixers",
       "Melbourne Renegades",
-      "EUROSPORT INDIA"
+      "EUROSPORT INDIA",
+      "South Africa",
+      "India",
+      "JIOHOTSTAR STAR SPORTS 2",
+      "JioHotstar",
+      "STAR SPORTS 2",
+      "Sri Lanka",
+      "STAR SPORTS 1",
+      "STAR SP. 1 HINDI",
+      "Star Sports 1 Hindi",
+      "TATA PLAY 4K",
+      "Adelaide Strikers",
+      "Sydney Thunder",
+      "Hobart Hurricanes",
+      "JIOHOTSTAR STAR SPORTS 1 TATA PLAY 4K"
     ]
   },
   {
