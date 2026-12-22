@@ -277,7 +277,10 @@
     "Services": [
       "TNT Sports",
       "HBO Max",
-      "TNT Sports 1"
+      "TNT Sports 1",
+      "Australia",
+      "New Zealand",
+      "EUROSPORT INDIA"
     ]
   },
   {
@@ -299,7 +302,10 @@
     "League": "Big Bash League",
     "Matchup": "Sydney Thunder vs Melbourne Renegades",
     "Services": [
-      "Sky Sports+"
+      "Sky Sports+",
+      "Sydney Thunder",
+      "Melbourne Renegades",
+      "EUROSPORT INDIA"
     ]
   },
   {
