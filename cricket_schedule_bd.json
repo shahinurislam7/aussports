@@ -1,19 +1,6 @@
 [
   {
     "Date": "2026-12-22",
-    "Start_Time": "17:30",
-    "End_Time": "02:00",
-    "League": "One Day International",
-    "Matchup": "South Africa Women vs India Women",
-    "Services": [
-      "Sky Sports Cricket",
-      "Sky Sports Main Event",
-      "Sky Sports Ultra HDR",
-      "Sky Sports Mix"
-    ]
-  },
-  {
-    "Date": "2026-12-22",
     "Start_Time": "19:00",
     "End_Time": "23:30",
     "League": "Twenty20 International",
@@ -22,17 +9,6 @@
       "TNT Sports",
       "HBO Max",
       "TNT Sports 1"
-    ]
-  },
-  {
-    "Date": "2026-12-22",
-    "Start_Time": "20:00",
-    "End_Time": "00:30",
-    "League": "Indian Street Premier League",
-    "Matchup": "Delhi Superheros vs Tiigers of Kolkata",
-    "Services": [
-      "Delhi Superheros - Tiigers of Kolkata",
-      "STAR SPORTS KHEL"
     ]
   },
   {
