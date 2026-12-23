@@ -95,6 +95,7 @@ ALLOWED_TEAMS_PER_LEAGUE = {
     "MLS": None,
     "English Championship": {"sheffield united"},
     "Saudi Pro League": None,
+    "Saudi Super Cup": None,
 }
 
 # ==================== HELPER FUNCTIONS ====================
@@ -181,6 +182,8 @@ def normalize_league(league: str) -> str:
         return "International Friendlies"
     if "saudi pro league" in league_lower or "pro league" in league_lower:
         return "Saudi Pro League"
+    if "super cup" in league_lower or "saudi" in league_lower:
+        return "Saudi Super Cup"
     return league.strip()
 
 # ==================== TEAM NAME MAPPING ====================
