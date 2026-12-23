@@ -1,104 +1,6 @@
 [
   {
     "Date": "2026-12-23",
-    "Start_Time": "17:30",
-    "End_Time": "20:30",
-    "League": "Saudi Super Cup",
-    "Matchup": "Sivasspor vs Samsunspor",
-    "Services": [
-      "A Spor Türkiye HD",
-      "Sport+ Qazaqstan",
-      "Sportdigital FUSSBALL HD",
-      "SportKlub 2 Hrvatska",
-      "SportKlub 2 Slovenija"
-    ]
-  },
-  {
-    "Date": "2026-12-23",
-    "Start_Time": "18:00",
-    "End_Time": "21:00",
-    "League": "Saudi Super Cup",
-    "Matchup": "Partizan Tirana vs Elbasani",
-    "Services": [
-      "FIFA+",
-      "FIFA+ on DAZN",
-      "RTSH Tani"
-    ]
-  },
-  {
-    "Date": "2026-12-23",
-    "Start_Time": "18:00",
-    "End_Time": "21:00",
-    "League": "Saudi Super Cup",
-    "Matchup": "Laçi vs Skënderbeu",
-    "Services": [
-      "FIFA+",
-      "FIFA+ on DAZN",
-      "RTSH Tani"
-    ]
-  },
-  {
-    "Date": "2026-12-23",
-    "Start_Time": "18:30",
-    "End_Time": "21:30",
-    "League": "Saudi Super Cup",
-    "Matchup": "Aris Thessaloniki vs Niki Volou",
-    "Services": [
-      "Cytavision Sports 8 HD",
-      "Cytavision Sports PPV 5 HD",
-      "Sport FM TV 1"
-    ]
-  },
-  {
-    "Date": "2026-12-23",
-    "Start_Time": "18:30",
-    "End_Time": "21:30",
-    "League": "Saudi Super Cup",
-    "Matchup": "Erzurumspor vs Antalyaspor",
-    "Services": [
-      "A Haber HD",
-      "SportKlub 1 Hrvatska HD",
-      "SportKlub 1 Slovenija HD"
-    ]
-  },
-  {
-    "Date": "2026-12-23",
-    "Start_Time": "19:30",
-    "End_Time": "22:30",
-    "League": "Saudi Super Cup",
-    "Matchup": "Fatih Karagümrük vs Caykur Rizespor",
-    "Services": [
-      "A Spor Türkiye HD",
-      "Sport+ Qazaqstan",
-      "SportKlub 5 Slovenija"
-    ]
-  },
-  {
-    "Date": "2026-12-23",
-    "Start_Time": "20:30",
-    "End_Time": "23:30",
-    "League": "Saudi Super Cup",
-    "Matchup": "Kifisia vs Kalamata",
-    "Services": [
-      "Cytavision Sports 4 HD",
-      "Cytavision Sports PPV 2 HD",
-      "Sport FM TV 3"
-    ]
-  },
-  {
-    "Date": "2026-12-23",
-    "Start_Time": "20:30",
-    "End_Time": "23:30",
-    "League": "Saudi Super Cup",
-    "Matchup": "OFI Crete vs Asteras Tripolis",
-    "Services": [
-      "Cytavision Sports 5 HD",
-      "Cytavision Sports PPV 3 HD",
-      "Sport FM TV 2"
-    ]
-  },
-  {
-    "Date": "2026-12-23",
     "Start_Time": "21:05",
     "End_Time": "00:05",
     "League": "Saudi Pro League",
@@ -148,99 +50,6 @@
     ]
   },
   {
-    "Date": "2026-12-23",
-    "Start_Time": "21:30",
-    "End_Time": "00:30",
-    "League": "Saudi Super Cup",
-    "Matchup": "Alanyaspor vs 1461 Trabzon",
-    "Services": [
-      "A Spor Türkiye HD"
-    ]
-  },
-  {
-    "Date": "2026-12-23",
-    "Start_Time": "22:30",
-    "End_Time": "01:30",
-    "League": "Saudi Super Cup",
-    "Matchup": "PAOK Thessaloniki vs AEL Larissa",
-    "Services": [
-      "Arena Sport 2 Srbija HD",
-      "Arena Sport 7 BiH HD",
-      "Cytavision Sports 8 HD",
-      "Cytavision Sports PPV 5 HD",
-      "Sport FM TV 1"
-    ]
-  },
-  {
-    "Date": "2026-12-23",
-    "Start_Time": "23:00",
-    "End_Time": "02:00",
-    "League": "Saudi Super Cup",
-    "Matchup": "Vllaznia Shkodër vs Vora",
-    "Services": [
-      "FIFA+",
-      "FIFA+ on DAZN",
-      "RTSH Tani"
-    ]
-  },
-  {
-    "Date": "2026-12-23",
-    "Start_Time": "23:00",
-    "End_Time": "02:00",
-    "League": "Saudi Super Cup",
-    "Matchup": "Galatasaray vs Musspor",
-    "Services": [
-      "Arena Sport 1x2 Srbija",
-      "Arena Sport 2 BiH HD",
-      "Arena Sport 5 BiH HD",
-      "ATV Türkiye HD",
-      "MAX Sport 3 Bulgaria HD",
-      "Okko Futbol HD",
-      "Sport TV Azerbaijan",
-      "Sport+ Qazaqstan",
-      "Sportdigital FUSSBALL 2",
-      "SportKlub 5 Hrvatska"
-    ]
-  },
-  {
-    "Date": "2026-12-24",
-    "Start_Time": "15:30",
-    "End_Time": "18:30",
-    "League": "Saudi Super Cup",
-    "Matchup": "Gaziantep vs Balikesirspor",
-    "Services": [
-      "A Spor Türkiye HD",
-      "SportKlub 1 Hrvatska HD",
-      "SportKlub 1 Slovenija HD"
-    ]
-  },
-  {
-    "Date": "2026-12-24",
-    "Start_Time": "17:30",
-    "End_Time": "20:30",
-    "League": "Saudi Super Cup",
-    "Matchup": "Keçiörengücü vs Kocaelispor",
-    "Services": [
-      "A Spor Türkiye HD",
-      "SportKlub 2 Slovenija",
-      "SportKlub 3 Hrvatska"
-    ]
-  },
-  {
-    "Date": "2026-12-24",
-    "Start_Time": "19:30",
-    "End_Time": "22:30",
-    "League": "Saudi Super Cup",
-    "Matchup": "Göztepe vs Corum FK",
-    "Services": [
-      "A Haber HD",
-      "MAX Sport 3 Bulgaria HD",
-      "Sport+ Qazaqstan",
-      "SportKlub 1 Hrvatska HD",
-      "SportKlub 1 Slovenija HD"
-    ]
-  },
-  {
     "Date": "2026-12-24",
     "Start_Time": "21:05",
     "End_Time": "00:05",
@@ -248,67 +57,6 @@
     "Matchup": "Sharjah vs Al Ain",
     "Services": [
       "Thriller TV+"
-    ]
-  },
-  {
-    "Date": "2026-12-24",
-    "Start_Time": "21:30",
-    "End_Time": "00:30",
-    "League": "Saudi Super Cup",
-    "Matchup": "Trabzonspor vs Sebatspor",
-    "Services": [
-      "A Spor Türkiye HD",
-      "Arena M3 Premium MKD HD",
-      "Arena Premium 3 Srbija HD",
-      "DAZN Deutsch",
-      "Okko Prime Sport HD",
-      "Sportdigital FUSSBALL HD",
-      "SportKlub 2 Hrvatska",
-      "SportKlub 2 Slovenija",
-      "TVNet Sport Azerbaijan"
-    ]
-  },
-  {
-    "Date": "2026-12-24",
-    "Start_Time": "23:00",
-    "End_Time": "02:00",
-    "League": "Saudi Super Cup",
-    "Matchup": "Teuta vs Egnatia",
-    "Services": [
-      "FIFA+",
-      "FIFA+ on DAZN",
-      "RTSH Tani"
-    ]
-  },
-  {
-    "Date": "2026-12-24",
-    "Start_Time": "23:00",
-    "End_Time": "02:00",
-    "League": "Saudi Super Cup",
-    "Matchup": "Dinamo City vs KF Tirana",
-    "Services": [
-      "FIFA+",
-      "FIFA+ on DAZN",
-      "RTSH Tani"
-    ]
-  },
-  {
-    "Date": "2026-12-24",
-    "Start_Time": "23:00",
-    "End_Time": "02:00",
-    "League": "Saudi Super Cup",
-    "Matchup": "Besiktas vs Eskisehirspor",
-    "Services": [
-      "A Haber HD",
-      "Arena M2 Premium MKD HD",
-      "Arena Premium 2 Srbija HD",
-      "Arena Sport 3 BiH HD",
-      "Okko Futbol HD",
-      "Sport TV Azerbaijan",
-      "Sport+ Qazaqstan",
-      "Sportdigital FUSSBALL 2",
-      "SportKlub 1 Hrvatska HD",
-      "SportKlub 1 Slovenija HD"
     ]
   },
   {
@@ -388,6 +136,214 @@
       "ViaPlay Nederland HD",
       "ViaPlay Norge HD",
       "ViaPlay Suomi HD",
+      "ViaPlay TV Nederland HD",
+      "VOYO Pro TV Romania"
+    ]
+  },
+  {
+    "Date": "2026-12-26",
+    "Start_Time": "20:30",
+    "End_Time": "23:30",
+    "League": "Premier League",
+    "Matchup": "Fulham - Brighton & Hove Albion",
+    "Services": [
+      "Peacock",
+      "NBCSN Extra",
+      "DAZN Canada"
+    ]
+  },
+  {
+    "Date": "2026-12-26",
+    "Start_Time": "20:30",
+    "End_Time": "23:30",
+    "League": "Premier League",
+    "Matchup": "Ipswich Town - Brentford",
+    "Services": [
+      "Peacock",
+      "NBCSN Extra",
+      "DAZN Canada"
+    ]
+  },
+  {
+    "Date": "2026-12-26",
+    "Start_Time": "20:30",
+    "End_Time": "23:30",
+    "League": "Premier League",
+    "Matchup": "Tottenham Hotspur - AFC Bournemouth",
+    "Services": [
+      "Peacock",
+      "NBCS Network",
+      "DAZN Canada"
+    ]
+  },
+  {
+    "Date": "2026-12-26",
+    "Start_Time": "20:30",
+    "End_Time": "23:30",
+    "League": "Premier League",
+    "Matchup": "Ipswich Town vs Brentford",
+    "Services": [
+      "Arena 4 Hungary HD",
+      "Arena Premium 3 BiH HD",
+      "Arena Premium 5 Srbija HD",
+      "Arena Sport 3 Hrvatska HD",
+      "Arena Sport 4 Slovenija HD",
+      "beIN Connect MENA",
+      "beIN Connect Türkiye",
+      "beIN Sports MENA 4 HD",
+      "Canal+ Extra 6 Polska HD",
+      "Canal+ Live 4 France HD",
+      "Canal+ Sport 8 Czech HD",
+      "Coupang Play OTT",
+      "Cytavision Sports 6 HD",
+      "Cytavision Sports PPV 6 HD",
+      "DAZN 3 Espana HD",
+      "DAZN 4 Portugal HD",
+      "DAZN Canada",
+      "DAZN España",
+      "DAZN Portugal",
+      "Fubo Sports USA",
+      "Go3 Extra Sport Baltics",
+      "Monomax Streaming",
+      "NBC Sports Network",
+      "Nova Sport Bulgaria HD",
+      "Nova Sports 2 Hellas HD",
+      "Peacock Premium USA",
+      "Premier League+",
+      "Sky Sport 4 NZ HD",
+      "SuperSport 5 Albania HD",
+      "SuperSport Football HD",
+      "SÝN Sport 4 Ísland HD",
+      "TSN Malta 5 HD",
+      "TV3 Sport Dansk HD",
+      "V Sport Extra Sverige HD",
+      "V Sport Premier League 3 HD",
+      "ViaPlay Danmark HD",
+      "ViaPlay Nederland HD",
+      "ViaPlay Norge HD",
+      "ViaPlay Suomi HD",
+      "ViaPlay Sverige HD",
+      "ViaPlay TV Nederland HD",
+      "VOYO Pro TV Romania"
+    ]
+  },
+  {
+    "Date": "2026-12-26",
+    "Start_Time": "20:30",
+    "End_Time": "23:30",
+    "League": "Premier League",
+    "Matchup": "Tottenham Hotspur vs Bournemouth",
+    "Services": [
+      "Arena Premium 1 BiH HD",
+      "Arena Premium 4 Srbija HD",
+      "Arena Sport 1 Hrvatska HD",
+      "Arena Sport 1 Slovenija HD",
+      "beIN Connect MENA",
+      "beIN Connect Türkiye",
+      "beIN Sports MENA 1 HD",
+      "beIN Sports MENA English 1 HD",
+      "Canal+ Cesko HD",
+      "Canal+ Extra 1 Polska HD",
+      "Canal+ Foot HD",
+      "Canal+ Live 1 France HD",
+      "Canal+ Sport Cesko HD",
+      "Coupang Play OTT",
+      "Cytavision Sports 3 HD",
+      "Cytavision Sports PPV 3 HD",
+      "DAZN 1 Portugal HD",
+      "DAZN 2 Bar Espana",
+      "DAZN 2 Espana HD",
+      "DAZN Canada",
+      "DAZN España",
+      "DAZN Portugal",
+      "Diema Sport 2 HD",
+      "Fubo Sports USA",
+      "Go3 Extra Sport Baltics",
+      "Monomax Streaming",
+      "NBC Sports Network",
+      "Nova Sports Prime Hellas HD",
+      "Peacock Premium USA",
+      "Play Sports 1 Belgium",
+      "Premier League+",
+      "Premier Sports 1 Ireland HD",
+      "Setanta Sports 1 Eurasia HD",
+      "Setanta Sports+ Ukraine HD",
+      "Sky Sport 1 Deutsch HD",
+      "Sky Sport 3 NZ HD",
+      "Sky Sport Calcio HD",
+      "Spíler 1 TV Hungary HD",
+      "SuperSport 2 Albania HD",
+      "SuperSport MáXimo 2A HD",
+      "SuperSport OTT 4",
+      "SuperSport Premier League HD",
+      "SuperSport Swahili HD",
+      "SÝN Sport 2 Ísland HD",
+      "TSN Malta 6 HD",
+      "TV3 MAX Dansk HD",
+      "V Sport Premier League HD",
+      "V Sport Premium HD",
+      "ViaPlay 2 Urheilu HD",
+      "ViaPlay Danmark HD",
+      "ViaPlay Nederland HD",
+      "ViaPlay Norge HD",
+      "ViaPlay Suomi HD",
+      "ViaPlay Sverige HD",
+      "ViaPlay TV Nederland HD",
+      "VOYO Pro TV Romania"
+    ]
+  },
+  {
+    "Date": "2026-12-26",
+    "Start_Time": "20:30",
+    "End_Time": "23:30",
+    "League": "Premier League",
+    "Matchup": "Fulham vs Brighton",
+    "Services": [
+      "Arena Premium 1 Slovenija",
+      "Arena Premium 1 Srbija HD",
+      "Arena Premium 2 BiH HD",
+      "Arena Sport 2 Hrvatska HD",
+      "beIN Connect MENA",
+      "beIN Connect Türkiye",
+      "beIN Sports MENA 2 HD",
+      "Canal+ Extra 3 Polska HD",
+      "Canal+ Live 3 France HD",
+      "Canal+ Sport 7 Czech HD",
+      "Coupang Play OTT",
+      "Cytavision Sports 4 HD",
+      "Cytavision Sports PPV 4 HD",
+      "DAZN 1 Bar Espana",
+      "DAZN 1 Espana HD",
+      "DAZN 2 Portugal HD",
+      "DAZN Canada",
+      "DAZN España",
+      "DAZN Portugal",
+      "Diema Sport 3 HD",
+      "Fubo Sports USA",
+      "Go3 Extra Sport Baltics",
+      "Match 4 Hungary HD",
+      "Monomax Streaming",
+      "NBC Sports Network",
+      "Peacock Premium USA",
+      "Play Sports 2 Belgium",
+      "Premier League+",
+      "Setanta Sports 2 Eurasia HD",
+      "Setanta Sports Ukraine HD",
+      "Sky Sport 5 NZ HD",
+      "Sky Sport MIX Deutsch HD",
+      "SuperSport 3 Albania HD",
+      "SuperSport Africa HD",
+      "SuperSport MáXimo 360",
+      "SÝN Sport 5 Ísland HD",
+      "TSN Malta 4 HD",
+      "V Sport 1 Sverige HD",
+      "V Sport Premier League 2 HD",
+      "ViaPlay 1 Urheilu HD",
+      "ViaPlay Danmark HD",
+      "ViaPlay Nederland HD",
+      "ViaPlay Norge HD",
+      "ViaPlay Suomi HD",
+      "ViaPlay Sverige HD",
       "ViaPlay TV Nederland HD",
       "VOYO Pro TV Romania"
     ]
