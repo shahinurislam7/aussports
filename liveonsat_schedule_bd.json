@@ -1,19 +1,6 @@
 [
   {
     "Date": "2026-12-23",
-    "Start_Time": "15:30",
-    "End_Time": "18:30",
-    "League": "Saudi Super Cup",
-    "Matchup": "Bandirmaspor vs Gençlerbirligi",
-    "Services": [
-      "A Spor Türkiye HD",
-      "Sportdigital FUSSBALL HD",
-      "SportKlub 1 Hrvatska HD",
-      "SportKlub 1 Slovenija HD"
-    ]
-  },
-  {
-    "Date": "2026-12-23",
     "Start_Time": "17:30",
     "End_Time": "20:30",
     "League": "Saudi Super Cup",
@@ -148,6 +135,7 @@
       "Setanta Sports 2 Baltic",
       "Setanta Sports 2 Eurasia HD",
       "Setanta Sports Premium HD",
+      "Solh TV",
       "Sport TV1 Portugal HD",
       "Sportdigital FUSSBALL HD",
       "SportKlub 2 Hrvatska",
@@ -353,9 +341,13 @@
       "beIN Sports Türkiye 3 HD",
       "Canal+ Extra 1 Polska HD",
       "Canal+ France HD",
+      "Canal+ France UHD HDR",
+      "Canal+ Live 1 France HD",
       "Canal+ Sport 3 Afrique HD",
       "Canal+ Sport Cesko HD",
       "Coupang Play OTT",
+      "Cytavision Sports 3 HD",
+      "Cytavision Sports PPV 3 HD",
       "DAZN 1 Bar Espana",
       "DAZN 1 Espana HD",
       "DAZN 1 Portugal HD",
