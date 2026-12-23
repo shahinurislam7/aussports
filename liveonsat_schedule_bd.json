@@ -8,5 +8,15 @@
     "Services": [
       "Thriller TV+"
     ]
+  },
+  {
+    "Date": "2026-12-24",
+    "Start_Time": "21:05",
+    "End_Time": "00:05",
+    "League": "Saudi Pro League",
+    "Matchup": "Sharjah vs Al Ain",
+    "Services": [
+      "Thriller TV+"
+    ]
   }
 ]
