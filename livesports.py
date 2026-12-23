@@ -92,10 +92,10 @@ ALLOWED_TEAMS_PER_LEAGUE = {
     "UEFA Nations League": None,
     "Brazilian Série A": None,
     "International Friendlies": None,
-    "MLS": None,
+    "MLS": {"inter miami", "los angeles fc"},
     "English Championship": {"sheffield united"},
     "Saudi Pro League": None,
-    "Saudi Super Cup": None,
+    "Saudi Super Cup": {"al nassr"},
 }
 
 # ==================== HELPER FUNCTIONS ====================
