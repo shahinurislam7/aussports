@@ -58,7 +58,7 @@ LEAGUE_ICON_FOLDERS = [
 
 # Map league names (lowercase) -> list of icon filenames (with or without .png)
 LEAGUE_DEFAULT_LOGOS: dict[str, list[str]] = {
-  "saudi super cup": "saudi-super-cup.png",
+  "saudi super cup": ["saudi-super-cup.png"],
 }
 
 # Card canvas & logo styling
