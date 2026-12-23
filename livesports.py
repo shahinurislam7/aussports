@@ -69,7 +69,7 @@ ALLOWED_LEAGUES = {
     "Premier League", "Serie A", "La Liga", "Bundesliga", "Ligue 1",
     "UEFA Champions League", "FIFA World Cup", "UEFA Nations League",
     "International Friendlies", "FA Cup", "Carabao Cup", "Brazilian Série A",
-    "MLS", "English Championship", "Saudi Pro League"
+    "MLS", "English Championship", "Saudi Pro League", "Saudi Super Cup"
 }
 
 PREMIER_LEAGUE_TEAMS = {
@@ -182,7 +182,7 @@ def normalize_league(league: str) -> str:
         return "International Friendlies"
     if "saudi pro league" in league_lower or "pro league" in league_lower:
         return "Saudi Pro League"
-    if "saudi super cup" in league_lower or "super cup" in league_lower:
+    if "super" in league_lower or "saudi" in league_lower or "cup" in league_lower:
         return "Saudi Super Cup"
     return league.strip()
 
