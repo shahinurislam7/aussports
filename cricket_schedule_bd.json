@@ -72,9 +72,10 @@
       "TNT Sports 1",
       "India",
       "Sri Lanka",
-      "JIOHOTSTAR STAR SPORTS 1 TATA PLAY 4K",
       "JioHotstar",
       "STAR SPORTS 1",
+      "STAR SP. 1 HINDI",
+      "Star Sports 1 Hindi",
       "TATA PLAY 4K"
     ]
   },
@@ -153,9 +154,10 @@
     "Services": [
       "South Africa",
       "India",
-      "JIOHOTSTAR STAR SPORTS 1 TATA PLAY 4K",
       "JioHotstar",
       "STAR SPORTS 1",
+      "STAR SP. 1 HINDI",
+      "Star Sports 1 Hindi",
       "TATA PLAY 4K"
     ]
   },
@@ -176,6 +178,34 @@
   },
   {
     "Date": "2026-12-27",
+    "Start_Time": "05:00",
+    "End_Time": "09:30",
+    "League": "Women's Super Smash",
+    "Matchup": "Auckland Women vs Northern Districts Women",
+    "Services": [
+      "Auckland Women",
+      "Northern Districts Women",
+      "SONY LIV SONY TEN 1",
+      "SONY LIV",
+      "SONY TEN 1"
+    ]
+  },
+  {
+    "Date": "2026-12-27",
+    "Start_Time": "08:45",
+    "End_Time": "13:15",
+    "League": "Super Smash",
+    "Matchup": "Auckland vs Northern Districts",
+    "Services": [
+      "Auckland",
+      "Northern Districts",
+      "SONY LIV SONY TEN 1",
+      "SONY LIV",
+      "SONY TEN 1"
+    ]
+  },
+  {
+    "Date": "2026-12-27",
     "Start_Time": "13:30",
     "End_Time": "22:00",
     "League": "Test Match Cricket",
@@ -183,7 +213,10 @@
     "Services": [
       "Sky Sports Cricket",
       "Sky Sports Main Event",
-      "Sky Sports Ultra HDR"
+      "Sky Sports Ultra HDR",
+      "South Africa",
+      "England",
+      "EUROSPORT INDIA"
     ]
   },
   {
