@@ -182,7 +182,7 @@ def normalize_league(league: str) -> str:
         return "International Friendlies"
     if "saudi pro league" in league_lower or "pro league" in league_lower:
         return "Saudi Pro League"
-    if "super cup" in league_lower or "saudi" in league_lower:
+    if "saudi super cup" in league_lower or "super cup" in league_lower:
         return "Saudi Super Cup"
     return league.strip()
 
