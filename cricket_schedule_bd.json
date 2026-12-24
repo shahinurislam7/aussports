@@ -16,6 +16,17 @@
   },
   {
     "Date": "2026-12-24",
+    "Start_Time": "17:30",
+    "End_Time": "22:00",
+    "League": "Indian Street Premier League",
+    "Matchup": "Majhi Mumbai vs Chennai Singams",
+    "Services": [
+      "Majhi Mumbai - Chennai Singams",
+      "STAR SPORTS KHEL"
+    ]
+  },
+  {
+    "Date": "2026-12-24",
     "Start_Time": "19:00",
     "End_Time": "23:30",
     "League": "Twenty20 International",
@@ -31,6 +42,17 @@
       "STAR SP. 1 HINDI",
       "Star Sports 1 Hindi",
       "TATA PLAY 4K"
+    ]
+  },
+  {
+    "Date": "2026-12-24",
+    "Start_Time": "20:00",
+    "End_Time": "00:30",
+    "League": "Indian Street Premier League",
+    "Matchup": "Bengaluru Strikers vs Tiigers of Kolkata",
+    "Services": [
+      "Bengaluru Strikers - Tiigers of Kolkata",
+      "STAR SPORTS KHEL"
     ]
   },
   {
@@ -275,6 +297,18 @@
     "Services": [
       "Sky Sports Cricket",
       "Sky Sports Mix"
+    ]
+  },
+  {
+    "Date": "2026-12-29",
+    "Start_Time": "21:30",
+    "End_Time": "02:00",
+    "League": "Women's T20 International",
+    "Matchup": "South Africa vs India",
+    "Services": [
+      "South Africa",
+      "India",
+      "TATA PLAY 4K"
     ]
   },
   {
