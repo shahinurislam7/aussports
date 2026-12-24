@@ -10,6 +10,26 @@
     ]
   },
   {
+    "Date": "2026-12-25",
+    "Start_Time": "18:20",
+    "End_Time": "21:20",
+    "League": "Saudi Pro League",
+    "Matchup": "Al Jazira vs Al Dhafra",
+    "Services": [
+      "Thriller TV+"
+    ]
+  },
+  {
+    "Date": "2026-12-25",
+    "Start_Time": "21:05",
+    "End_Time": "00:05",
+    "League": "Saudi Pro League",
+    "Matchup": "Shabab Al Ahli vs Al Wahda",
+    "Services": [
+      "Thriller TV+"
+    ]
+  },
+  {
     "Date": "2026-12-26",
     "Start_Time": "18:00",
     "End_Time": "21:00",
@@ -55,6 +75,7 @@
       "Diema Sport 2 HD",
       "Go3 Extra Sport Baltics",
       "HBO Max",
+      "Hub Premier 1 HD",
       "Monomax Streaming",
       "NBC Universo USA",
       "Nova Sports Premier League HD",
@@ -154,6 +175,7 @@
       "DAZN Portugal",
       "Fubo Sports USA",
       "Go3 Extra Sport Baltics",
+      "Hub Premier 3 HD",
       "Monomax Streaming",
       "NBC Sports Network",
       "Nova Sport Bulgaria HD",
@@ -206,6 +228,7 @@
       "Diema Sport 3 HD",
       "Fubo Sports USA",
       "Go3 Extra Sport Baltics",
+      "Hub Premier 2 HD",
       "Match 4 Hungary HD",
       "Monomax Streaming",
       "NBC Sports Network",
@@ -265,6 +288,8 @@
       "Diema Sport 2 HD",
       "Fubo Sports USA",
       "Go3 Extra Sport Baltics",
+      "Hub Premier 1 HD",
+      "Hub Premier 5 HD",
       "Monomax Streaming",
       "NBC Sports Network",
       "Nova Sports Prime Hellas HD",
@@ -347,11 +372,12 @@
       "Diema Sport 2 HD",
       "Fubo Sports USA",
       "Go3 Extra Sport Baltics",
+      "Hub Premier 1 HD",
       "Monomax Streaming",
-      "NBA TV USA HD",
       "NBC Sports Network",
       "NBC USA HD",
       "Nova Sports Premier League HD",
+      "NOW Sports HK 1 4K",
       "Peacock Premium USA",
       "Play Sports 1 Belgium",
       "Premier League+",
@@ -438,6 +464,7 @@
       "Diema Sport 2 HD",
       "Fubo Sports USA",
       "Go3 Extra Sport Baltics",
+      "Hub Premier 1 HD",
       "M+ Liga de Campeones HD",
       "Monomax Streaming",
       "Movistar Plus+ HD",
