@@ -182,6 +182,18 @@
   },
   {
     "Date": "2026-12-27",
+    "Start_Time": "08:45",
+    "End_Time": "13:15",
+    "League": "Vijay Hazare Trophy",
+    "Matchup": "Puducherry vs Assam",
+    "Services": [
+      "Puducherry",
+      "Assam",
+      "STAR SPORTS KHEL"
+    ]
+  },
+  {
+    "Date": "2026-12-27",
     "Start_Time": "13:30",
     "End_Time": "22:00",
     "League": "Test Match Cricket",
@@ -217,7 +229,14 @@
     "Services": [
       "TNT Sports",
       "HBO Max",
-      "TNT Sports 2"
+      "TNT Sports 2",
+      "India",
+      "Sri Lanka",
+      "JioHotstar",
+      "STAR SPORTS 1",
+      "STAR SP. 1 HINDI",
+      "Star Sports 1 Hindi",
+      "TATA PLAY 4K"
     ]
   },
   {
