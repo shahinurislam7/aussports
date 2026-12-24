@@ -8,10 +8,7 @@
     "Services": [
       "Sky Sports Cricket",
       "Sky Sports Main Event",
-      "Sky Sports Ultra HDR",
-      "Melbourne Renegades",
-      "Hobart Hurricanes",
-      "EUROSPORT INDIA"
+      "Sky Sports Ultra HDR"
     ]
   },
   {
@@ -304,7 +301,10 @@
     "League": "Big Bash League",
     "Matchup": "Hobart Hurricanes vs Melbourne Stars",
     "Services": [
-      "Sky Sports+"
+      "Sky Sports+",
+      "Hobart Hurricanes",
+      "Melbourne Stars",
+      "EUROSPORT INDIA"
     ]
   },
   {
@@ -327,6 +327,9 @@
     "Services": [
       "South Africa",
       "India",
+      "JIOHOTSTAR STAR SPORTS 1 TATA PLAY 4K",
+      "JioHotstar",
+      "STAR SPORTS 1",
       "TATA PLAY 4K"
     ]
   },
