@@ -1,18 +1,6 @@
 [
   {
     "Date": "2026-12-24",
-    "Start_Time": "13:45",
-    "End_Time": "18:15",
-    "League": "Big Bash League",
-    "Matchup": "Melbourne Renegades vs Hobart Hurricanes",
-    "Services": [
-      "Sky Sports Cricket",
-      "Sky Sports Main Event",
-      "Sky Sports Ultra HDR"
-    ]
-  },
-  {
-    "Date": "2026-12-24",
     "Start_Time": "19:00",
     "End_Time": "23:30",
     "League": "Twenty20 International",
@@ -20,14 +8,7 @@
     "Services": [
       "TNT Sports",
       "HBO Max",
-      "TNT Sports 1",
-      "India",
-      "Sri Lanka",
-      "JioHotstar",
-      "STAR SPORTS 1",
-      "STAR SP. 1 HINDI",
-      "Star Sports 1 Hindi",
-      "TATA PLAY 4K"
+      "TNT Sports 1"
     ]
   },
   {
