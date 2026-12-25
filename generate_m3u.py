@@ -81,7 +81,7 @@ GROUP_UPCOMING_FOOTBALL = "FOOTBALL||🔜UPCOMING EVENT"
 GROUP_UPCOMING_CRICKET = "CRICKET||🔜UPCOMING EVENT"
 
 # Upcoming window (in hours) & per-match variant playlist generator
-UPCOMING_WINDOW_HOURS = 24
+UPCOMING_WINDOW_HOURS = 12
 UPCOMING_SOON_STREAM_URL = (
     "https://raw.githubusercontent.com/sani3122/zyphovy/refs/heads/main/stream-here/playlist-1.m3u8"
 )
