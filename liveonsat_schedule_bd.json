@@ -1,5 +1,25 @@
 [
   {
+    "Date": "2026-12-25",
+    "Start_Time": "18:20",
+    "End_Time": "21:20",
+    "League": "Saudi Pro League",
+    "Matchup": "Al Jazira vs Al Dhafra",
+    "Services": [
+      "Thriller TV+"
+    ]
+  },
+  {
+    "Date": "2026-12-25",
+    "Start_Time": "21:05",
+    "End_Time": "00:05",
+    "League": "Saudi Pro League",
+    "Matchup": "Shabab Al Ahli vs Al Wahda",
+    "Services": [
+      "Thriller TV+"
+    ]
+  },
+  {
     "Date": "2026-12-26",
     "Start_Time": "18:00",
     "End_Time": "21:00",
@@ -79,6 +99,69 @@
       "ViaPlay Suomi HD",
       "ViaPlay TV Nederland HD",
       "VOYO Pro TV Romania"
+    ]
+  },
+  {
+    "Date": "2026-12-26",
+    "Start_Time": "18:00",
+    "End_Time": "21:00",
+    "League": "English Championship",
+    "Matchup": "Sheffield United vs Middlesbrough",
+    "Services": [
+      "Arena Premium 3 Srbija HD",
+      "Arena Sport 1 BiH HD",
+      "Arena Sport 2 Hrvatska HD",
+      "beIN Sports Australia 3 HD",
+      "beIN Sports France 4 HD max",
+      "beIN Sports MENA 2 HD",
+      "beIN Sports MENA English 2 HD",
+      "Como TV",
+      "Diema Sport 3 HD",
+      "Magenta Hellas Sport 1 HD",
+      "Match 4 Hungary HD",
+      "Nova Sport 4 Czech HD",
+      "Paramount+ USA",
+      "Setanta Sports 2 Eurasia HD",
+      "Setanta Sports+ Ukraine HD",
+      "Sky Go UK",
+      "Sky Sports Football HD",
+      "Sky Sports Main Event HD",
+      "Sky Sports Main Event UHD",
+      "Sky UK Ultra HD 1",
+      "Sport TV1 Portugal HD",
+      "SuperSport 3 Albania HD",
+      "SuperSport Kickoff HD",
+      "SuperSport MáXimo 360",
+      "TSN Malta 1 HD",
+      "TV2 Play Norge",
+      "TV3 MAX Dansk HD",
+      "TVP Sport Polska HD",
+      "V Sport 1 Norge HD",
+      "ViaPlay 1 Urheilu HD",
+      "ViaPlay Danmark HD",
+      "ViaPlay Nederland HD",
+      "ViaPlay Norge HD",
+      "ViaPlay Sport Sverige HD",
+      "ViaPlay Suomi HD",
+      "ViaPlay Sverige HD",
+      "Viaplay TV Suomi HD",
+      "ViaPlay Ísland HD"
+    ]
+  },
+  {
+    "Date": "2026-12-26",
+    "Start_Time": "18:00",
+    "End_Time": "21:00",
+    "League": "Saudi Pro League",
+    "Matchup": "Club Brugge vs Sporting Charleroi",
+    "Services": [
+      "DAZN Belgium",
+      "DAZN Deutsch",
+      "DAZN France",
+      "DAZN Great Britain",
+      "DAZN Ireland",
+      "DAZN Norge",
+      "DAZN Pro League 1 HD"
     ]
   },
   {
@@ -297,6 +380,28 @@
   },
   {
     "Date": "2026-12-26",
+    "Start_Time": "20:30",
+    "End_Time": "23:30",
+    "League": "Saudi Pro League",
+    "Matchup": "Kortrijk vs Cercle Brugge",
+    "Services": [
+      "DAZN Belgium",
+      "DAZN Pro League 1 HD"
+    ]
+  },
+  {
+    "Date": "2026-12-26",
+    "Start_Time": "22:45",
+    "End_Time": "01:45",
+    "League": "Saudi Pro League",
+    "Matchup": "Leuven vs Westerlo",
+    "Services": [
+      "DAZN Belgium",
+      "DAZN Pro League 1 HD"
+    ]
+  },
+  {
+    "Date": "2026-12-26",
     "Start_Time": "23:00",
     "End_Time": "02:00",
     "League": "Premier League",
@@ -386,6 +491,28 @@
       "ViaPlay Sverige HD",
       "ViaPlay TV Nederland HD",
       "VOYO Pro TV Romania"
+    ]
+  },
+  {
+    "Date": "2026-12-27",
+    "Start_Time": "01:15",
+    "End_Time": "04:15",
+    "League": "Saudi Pro League",
+    "Matchup": "Standard Liège vs Union St Gilloise",
+    "Services": [
+      "DAZN Belgium",
+      "DAZN Pro League 1 HD"
+    ]
+  },
+  {
+    "Date": "2026-12-27",
+    "Start_Time": "01:15",
+    "End_Time": "04:15",
+    "League": "Saudi Pro League",
+    "Matchup": "RAAL La Louvière vs Beveren",
+    "Services": [
+      "DAZN Belgium",
+      "DAZN Pro League 2 HD"
     ]
   },
   {
