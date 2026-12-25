@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Live Cricket Scraper (WherestheMatch + TVSports.in + Team Whitelist)
+Live Cricket Scraper (WherestheMatch + TVSports.in + Team & League Whitelist)
 Sources:
   1. https://www.wheresthematch.com/live-cricket-on-tv/ (Europe/London -> Asia/Dhaka)
   2. https://www.tvsports.in/sport/cricket (Asia/Dhaka)
@@ -24,7 +24,9 @@ ENABLE_TVSPORTS_IN = True
 UK_TZ = pytz.timezone("Europe/London")
 BANGLADESH_TZ = pytz.timezone("Asia/Dhaka")
 
+# Leave empty [] to allow ALL teams / leagues
 ALLOWED_TEAMS = []
+ALLOWED_LEAGUES = []  # e.g. ["Big Bash League", "IPL", "T20 World Cup", "Asia Cup"]
 
 TIME_RANGE_HOURS_BEFORE = 6
 TIME_RANGE_HOURS_AFTER = 2160
@@ -65,6 +67,17 @@ def is_team_allowed(matchup: str) -> bool:
             if team == allowed or re.search(rf"\b{re.escape(allowed)}\b", team):
                 return True
     return False
+
+
+def is_league_allowed(league: str) -> bool:
+    if not ALLOWED_LEAGUES:
+        return True
+    allowed_lower = [l.strip().lower() for l in ALLOWED_LEAGUES if l.strip()]
+    if not allowed_lower:
+        return True
+
+    league_low = clean_space(league).lower()
+    return any(allowed in league_low for allowed in allowed_lower)
 
 
 def get_duration_hours(league: str) -> int:
@@ -176,12 +189,15 @@ def add_record_to_map(
     ref_bd_now: datetime,
 ):
     norm_matchup = normalize_matchup(matchup)
+    clean_league = clean_space(league) or "Cricket"
+
     if not norm_matchup or not is_team_allowed(norm_matchup):
+        return
+    if not is_league_allowed(clean_league):
         return
     if not is_within_range(bd_kickoff_dt, ref_bd_now):
         return
 
-    clean_league = clean_space(league) or "Cricket"
     duration_hours = get_duration_hours(clean_league)
 
     bd_start_dt = bd_kickoff_dt - timedelta(minutes=PRE_MATCH_EARLY_MINUTES)
@@ -478,6 +494,8 @@ async def scrape_cricket_all():
     print(f"🕒 BD Now: {ref_bd_now.strftime('%Y-%m-%d %H:%M:%S')} | UK Now: {ref_uk_now.strftime('%Y-%m-%d %H:%M:%S')}")
     if ALLOWED_TEAMS:
         print(f"🎯 Allowed Teams Filter: {', '.join(ALLOWED_TEAMS)}")
+    if ALLOWED_LEAGUES:
+        print(f"🏆 Allowed Leagues Filter: {', '.join(ALLOWED_LEAGUES)}")
 
     wheresthematch_items = []
     tvsports_items = []
@@ -574,4 +592,4 @@ async def scrape_cricket_all():
 
 
 if __name__ == "__main__":
-    asyncio.run(scrape_cricket_all()) 
+    asyncio.run(scrape_cricket_all())
