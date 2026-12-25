@@ -26,7 +26,12 @@ BANGLADESH_TZ = pytz.timezone("Asia/Dhaka")
 
 # Leave empty [] to allow ALL teams / leagues
 ALLOWED_TEAMS = []
-ALLOWED_LEAGUES = []  # e.g. ["Big Bash League", "IPL", "T20 World Cup", "Asia Cup"]
+ALLOWED_LEAGUES = [
+  "Twenty20 International",
+  "Women's T20",
+  "Test Match Cricket",
+  "Big Bash League",
+]  # e.g. ["Big Bash League", "IPL", "T20 World Cup", "Asia Cup"]
 
 TIME_RANGE_HOURS_BEFORE = 6
 TIME_RANGE_HOURS_AFTER = 2160
