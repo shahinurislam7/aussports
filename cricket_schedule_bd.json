@@ -324,5 +324,17 @@
       "Sky Sports Cricket",
       "Sky Sports Mix"
     ]
+  },
+  {
+    "Date": "2026-12-31",
+    "Start_Time": "13:45",
+    "End_Time": "18:15",
+    "League": "Big Bash League",
+    "Matchup": "Adelaide Strikers vs Melbourne Stars",
+    "Services": [
+      "Sky Sports Cricket",
+      "Sky Sports Main Event",
+      "Sky Sports Ultra HDR"
+    ]
   }
 ]
