@@ -1,39 +1,13 @@
 [
   {
     "Date": "2026-12-26",
-    "Start_Time": "12:35",
-    "End_Time": "17:05",
-    "League": "Big Bash League",
-    "Matchup": "Sydney Sixers vs Brisbane Heat",
-    "Services": [
-      "Sky Sports Mix",
-      "Sky Sports+"
-    ]
-  },
-  {
-    "Date": "2026-12-26",
-    "Start_Time": "13:30",
-    "End_Time": "22:00",
-    "League": "Test Match Cricket",
-    "Matchup": "South Africa vs England",
-    "Services": [
-      "Sky Sports Cricket",
-      "Sky Sports Main Event",
-      "Sky Sports Ultra HDR"
-    ]
-  },
-  {
-    "Date": "2026-12-26",
     "Start_Time": "15:45",
     "End_Time": "20:15",
     "League": "Big Bash League",
     "Matchup": "Perth Scorchers vs Melbourne Stars",
     "Services": [
       "Sky Sports Mix",
-      "Sky Sports+",
-      "Perth Scorchers",
-      "Melbourne Stars",
-      "EUROSPORT INDIA"
+      "Sky Sports+"
     ]
   },
   {
