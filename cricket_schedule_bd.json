@@ -1,18 +1,6 @@
 [
   {
     "Date": "2026-12-27",
-    "Start_Time": "05:00",
-    "End_Time": "13:30",
-    "League": "Test Match Cricket",
-    "Matchup": "Australia vs New Zealand",
-    "Services": [
-      "TNT Sports",
-      "HBO Max",
-      "TNT Sports 1"
-    ]
-  },
-  {
-    "Date": "2026-12-27",
     "Start_Time": "13:30",
     "End_Time": "22:00",
     "League": "Test Match Cricket",
@@ -249,6 +237,16 @@
     "Services": [
       "Sky Sports Cricket",
       "Sky Sports+"
+    ]
+  },
+  {
+    "Date": "2027-01-02",
+    "Start_Time": "13:45",
+    "End_Time": "18:15",
+    "League": "Big Bash League",
+    "Matchup": "Sydney Thunder vs Perth Scorchers",
+    "Services": [
+      "Sky Sports Cricket"
     ]
   }
 ]
