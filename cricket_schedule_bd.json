@@ -1,15 +1,5 @@
 [
   {
-    "Date": "2026-12-28",
-    "Start_Time": "13:45",
-    "End_Time": "18:15",
-    "League": "Big Bash League",
-    "Matchup": "Brisbane Heat vs Adelaide Strikers",
-    "Services": [
-      "Sky Sports+"
-    ]
-  },
-  {
     "Date": "2026-12-29",
     "Start_Time": "05:00",
     "End_Time": "13:30",
@@ -22,7 +12,7 @@
     ]
   },
   {
-    "Date": "2026-12-28",
+    "Date": "2026-12-29",
     "Start_Time": "13:30",
     "End_Time": "22:00",
     "League": "Test Match Cricket",
