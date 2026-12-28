@@ -592,5 +592,16 @@
       "ViaPlay TV Nederland HD",
       "VOYO Pro TV Romania"
     ]
+  },
+  {
+    "Date": "2026-12-31",
+    "Start_Time": "22:30",
+    "End_Time": "01:30",
+    "League": "Saudi Pro League",
+    "Matchup": "Al Ittihad - Al-Taawoun",
+    "Services": [
+      "FOX Deportes",
+      "FOX Soccer Plus"
+    ]
   }
 ]
