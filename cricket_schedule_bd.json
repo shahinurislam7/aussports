@@ -18,10 +18,7 @@
     "League": "Big Bash League",
     "Matchup": "Hobart Hurricanes vs Melbourne Stars",
     "Services": [
-      "Sky Sports+",
-      "Hobart Hurricanes",
-      "Melbourne Stars",
-      "EUROSPORT INDIA"
+      "Sky Sports+"
     ]
   },
   {
@@ -141,9 +138,10 @@
     "Services": [
       "South Africa",
       "India",
-      "JIOHOTSTAR STAR SPORTS 1 TATA PLAY 4K",
       "JioHotstar",
       "STAR SPORTS 1",
+      "STAR SP. 1 HINDI",
+      "Star Sports 1 Hindi",
       "TATA PLAY 4K"
     ]
   },
@@ -230,7 +228,10 @@
     "League": "Big Bash League",
     "Matchup": "Sydney Sixers vs Adelaide Strikers",
     "Services": [
-      "Sky Sports+"
+      "Sky Sports+",
+      "Sydney Sixers",
+      "Adelaide Strikers",
+      "EUROSPORT INDIA"
     ]
   },
   {
