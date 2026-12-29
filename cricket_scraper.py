@@ -77,6 +77,12 @@ TEAM_ALIASES = {
     "zim": "zimbabwe",
 }
 
+BAD_TEAM_TOKENS = {
+    "big bash league", "bbl", "super smash", "vijay hazare trophy",
+    "test match cricket", "cricket", "one day international", "t20",
+    "t20 international", "odi", "test", "live", "upcoming",
+}
+
 TV_NOISE_RE = re.compile(
     r"^(?:info|h2h|vs\.?|v|live|upcoming|\+\d+|tv channels.*|start time.*|"
     r"(?:jan|feb|mar|apr|may|jun|jul|aug|sep|sept|oct|nov|dec)[a-z]*\s+\d{1,2}$|"
@@ -99,6 +105,11 @@ def is_women_or_youth_cricket(matchup: str, league: str) -> bool:
     return bool(re.search(r"\b(women|women'?s|u19|under-?19|a\s+team|academy)\b", blob))
 
 
+def is_test_match(league: str, extra_text: str = "") -> bool:
+    blob = f"{league} {extra_text}".lower()
+    return bool(re.search(r"\b(test|ashes|ranji|sheffield|county)\b", blob))
+
+
 def canonical_team_token(name: str) -> str:
     s = clean_space(name).lower()
     s = re.sub(r"\b(xi|women'?s|a|u19|cricket|team)\b", "", s)
@@ -114,6 +125,17 @@ def normalize_matchup(fixture_text: str) -> str:
     text = re.sub(r"\s+v\s+", " vs ", text, flags=re.IGNORECASE)
     text = re.sub(r"\s+-\s+", " vs ", text)
     return text.strip(" -.")
+
+
+def is_valid_matchup(matchup: str) -> bool:
+    parts = [clean_space(p).lower() for p in re.split(r"\s+vs\s+", matchup or "", flags=re.IGNORECASE)]
+    if len(parts) != 2 or not parts[0] or not parts[1]:
+        return False
+    if parts[0] == parts[1]:
+        return False
+    if parts[0] in BAD_TEAM_TOKENS or parts[1] in BAD_TEAM_TOKENS:
+        return False
+    return True
 
 
 def canonical_match_key(bd_kickoff_dt: datetime, matchup: str) -> tuple:
@@ -159,6 +181,7 @@ def is_league_allowed(league: str) -> bool:
 
 def normalize_channel_name(raw: str) -> str | None:
     s = clean_space(raw)
+    s = re.sub(r"(\s*\([^)]+\))\1+", r"\1", s)
     if not s or len(s) > 55 or TV_NOISE_RE.match(s):
         return None
     if "tv channels and start time" in s.lower():
@@ -294,12 +317,50 @@ def parse_time_24h_or_12h(time_text: str):
     return None
 
 
-def is_within_range(bd_dt: datetime, ref_bd_dt: datetime) -> bool:
-    start = ref_bd_dt - timedelta(hours=TIME_RANGE_HOURS_BEFORE)
+def classify_match_window(
+    bd_kickoff_dt: datetime,
+    league: str,
+    ref_bd_now: datetime,
+    is_marked_live: bool = False,
+    is_marked_past: bool = False,
+) -> tuple[bool, datetime]:
+    """
+    Returns (keep_match, effective_bd_kickoff_dt).
+    Properly distinguishes today, tomorrow, ongoing multi-day Tests, and past matches.
+    """
+    if is_marked_past:
+        return False, bd_kickoff_dt
+
+    today_bd = ref_bd_now.date()
+    duration_hours = get_duration_hours(league)
+    bd_end_dt = bd_kickoff_dt + timedelta(hours=duration_hours)
+
+    # 1. Ongoing multi-day Test match showing an earlier start date (e.g., Dec 26 on Dec 29)
+    days_since_start = (today_bd - bd_kickoff_dt.date()).days
+    if is_test_match(league) and 0 < days_since_start <= 4:
+        if is_marked_live:
+            rolled_dt = BANGLADESH_TZ.localize(
+                datetime(
+                    today_bd.year,
+                    today_bd.month,
+                    today_bd.day,
+                    bd_kickoff_dt.hour,
+                    bd_kickoff_dt.minute,
+                )
+            )
+            return True, rolled_dt
+        return False, bd_kickoff_dt
+
+    # 2. Explicitly past match (already finished before now)
+    if not is_marked_live and bd_end_dt < ref_bd_now:
+        return False, bd_kickoff_dt
+
+    # 3. Normal today / tomorrow / upcoming window check
+    window_start = ref_bd_now - timedelta(hours=TIME_RANGE_HOURS_BEFORE)
     if TIME_RANGE_HOURS_AFTER is None:
-        return bd_dt >= start
-    end = ref_bd_dt + timedelta(hours=TIME_RANGE_HOURS_AFTER)
-    return start <= bd_dt <= end
+        return bd_kickoff_dt >= window_start, bd_kickoff_dt
+    window_end = ref_bd_now + timedelta(hours=TIME_RANGE_HOURS_AFTER)
+    return window_start <= bd_kickoff_dt <= window_end, bd_kickoff_dt
 
 
 def add_record_to_map(
@@ -311,18 +372,30 @@ def add_record_to_map(
     ref_bd_now: datetime,
     source: str,
     league_lookup: dict[tuple, str],
+    is_marked_live: bool = False,
+    is_marked_past: bool = False,
 ):
     norm_matchup = normalize_matchup(matchup)
     raw_league = clean_space(league) or "Cricket"
 
-    if not norm_matchup or is_women_or_youth_cricket(norm_matchup, raw_league):
+    if not norm_matchup or not is_valid_matchup(norm_matchup):
+        return
+    if is_women_or_youth_cricket(norm_matchup, raw_league):
         return
     if not is_team_allowed(norm_matchup):
         return
-    if not is_within_range(bd_kickoff_dt, ref_bd_now):
+
+    keep, effective_kickoff_dt = classify_match_window(
+        bd_kickoff_dt=bd_kickoff_dt,
+        league=raw_league,
+        ref_bd_now=ref_bd_now,
+        is_marked_live=is_marked_live,
+        is_marked_past=is_marked_past,
+    )
+    if not keep:
         return
 
-    match_key = canonical_match_key(bd_kickoff_dt, norm_matchup)
+    match_key = canonical_match_key(effective_kickoff_dt, norm_matchup)
     prio = SOURCE_PRIORITY.get(source, 99)
 
     if source == "wheresthematch":
@@ -333,8 +406,8 @@ def add_record_to_map(
         return
 
     duration_hours = get_duration_hours(effective_league)
-    bd_start_dt = bd_kickoff_dt - timedelta(minutes=PRE_MATCH_EARLY_MINUTES)
-    bd_end_dt = bd_kickoff_dt + timedelta(hours=duration_hours)
+    bd_start_dt = effective_kickoff_dt - timedelta(minutes=PRE_MATCH_EARLY_MINUTES)
+    bd_end_dt = effective_kickoff_dt + timedelta(hours=duration_hours)
 
     clean_services = sanitize_services(services, norm_matchup)
 
@@ -404,7 +477,15 @@ WHERESTHEMATCH_EXTRACT_JS = r"""
             }
         }
 
-        results.push({ matchup, date_raw: dateMatch[0], time_raw: timeMatch[1], league, services: channels });
+        results.push({
+            matchup,
+            date_raw: dateMatch[0],
+            time_raw: timeMatch[1],
+            league,
+            services: channels,
+            is_live: /\blive\b/i.test(text),
+            is_past: /\b(final|finished|won by|result)\b/i.test(text),
+        });
     }
     return results;
 }
@@ -447,7 +528,6 @@ TVSPORTS_EXTRACT_JS = r"""
         const services = [];
         const seen = new Set();
 
-        // Only collect explicit broadcaster chips/elements, not dates, times, titles, or team labels
         const chips = el.querySelectorAll('[class*="channel"], [class*="Channel"], [class*="broadcaster"], [class*="Broadcaster"], [class*="badge"], [class*="pill"], [class*="tag"]');
         for (const chip of chips) {
             const val = (chip.innerText || chip.getAttribute('alt') || '').replace(/\s+/g, ' ').trim();
@@ -461,7 +541,15 @@ TVSPORTS_EXTRACT_JS = r"""
                 services.push(val);
             }
         }
-        results.push({ matchup, date_raw: dateMatch ? dateMatch[0] : '', time_raw: timeMatch[0], league, services });
+        results.push({
+            matchup,
+            date_raw: dateMatch ? dateMatch[0] : '',
+            time_raw: timeMatch[0],
+            league,
+            services,
+            is_live: /\blive\b/i.test(text),
+            is_past: /\b(final|finished|won by|result)\b/i.test(text),
+        });
     }
     return results;
 }
@@ -504,17 +592,17 @@ ONTVSPORTS_EXTRACT_CARDS_JS = r"""
         if (teams.length < 2) {
             const candidates = lines.filter(l =>
                 !/^(live|upcoming|cricket|vs|h2h|info|our prediction|read why|locked before kick-off)/i.test(l) &&
-                !/\d{1,2}:\d{2}|%|in \d+[hm]|test|odi|t20|match|^\+\d+$/i.test(l) &&
+                !/\d{1,2}:\d{2}|%|in \d+[hm]|test|odi|t20|match|^\+\d+$|league|trophy|smash|tour of/i.test(l) &&
                 l.length >= 3 && l.length <= 35
             );
-            teams = candidates.slice(cricketIdx !== -1 ? 1 : 0, (cricketIdx !== -1 ? 1 : 0) + 2);
+            teams = candidates.slice(0, 2);
         }
 
         const matchup = teams.length >= 2 ? `${teams[0]} vs ${teams[1]}` : (teams[0] || '');
         const frontChannels = [];
         for (const l of lines) {
             if (/^\+\d+$/.test(l) || /^(info|h2h|vs)$/i.test(l)) continue;
-            if (/fox cricket|eurosport|supersport|sky sports|tnt sports|willow|sony|star sports/i.test(l)) {
+            if (/fox cricket|fox sports|bein sports|eurosport|supersport|sky sports|tnt sports|willow|sony|star sports/i.test(l)) {
                 frontChannels.push(l);
             }
         }
@@ -526,6 +614,8 @@ ONTVSPORTS_EXTRACT_CARDS_JS = r"""
             time_raw: timeMatch ? timeMatch[1] : '',
             league,
             front_channels: frontChannels,
+            is_live: /\bLIVE\b/.test(txt),
+            is_past: /\b(FINAL|FINISHED|RESULT|WON BY)\b/i.test(txt),
         };
     });
 }
@@ -557,7 +647,6 @@ async def scrape_ontvsports(page):
     status = resp.status if resp else None
     await page.wait_for_timeout(3000)
 
-    # Scroll once to trigger any lazy-rendered match cards
     await page.evaluate("window.scrollTo(0, document.body.scrollHeight * 0.6)")
     await page.wait_for_timeout(1000)
     await page.evaluate("window.scrollTo(0, 0)")
@@ -593,6 +682,8 @@ async def scrape_ontvsports(page):
             "time_raw": card.get("time_raw", ""),
             "league": card.get("league", "Cricket"),
             "services": merged_services,
+            "is_live": card.get("is_live", False),
+            "is_past": card.get("is_past", False),
         })
     return items
 
@@ -680,9 +771,11 @@ async def scrape_cricket_all():
             ref_bd_now,
             "wheresthematch",
             league_lookup,
+            is_marked_live=item.get("is_live", False),
+            is_marked_past=item.get("is_past", False),
         )
 
-    # Pass 2: ONTVSports (with Info modal broadcasters)
+    # Pass 2: ONTVSports (with Info modal broadcasters + ongoing Test rollover)
     for item in ontvsports_items:
         parsed_hm = parse_time_24h_or_12h(item.get("time_raw", ""))
         if not parsed_hm:
@@ -701,6 +794,8 @@ async def scrape_cricket_all():
             ref_bd_now,
             "ontvsports",
             league_lookup,
+            is_marked_live=item.get("is_live", False),
+            is_marked_past=item.get("is_past", False),
         )
 
     # Pass 3: TVSports.in
@@ -722,6 +817,8 @@ async def scrape_cricket_all():
             ref_bd_now,
             "tvsports",
             league_lookup,
+            is_marked_live=item.get("is_live", False),
+            is_marked_past=item.get("is_past", False),
         )
 
     final_list = []
