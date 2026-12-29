@@ -1,8 +1,8 @@
 [
   {
-    "Date": "2026-12-30",
-    "Start_Time": "01:00",
-    "End_Time": "04:00",
+    "Date": "2026-12-29",
+    "Start_Time": "12:00",
+    "End_Time": "15:00",
     "League": "Premier League",
     "Matchup": "Hull City - Leeds United",
     "Services": [
@@ -12,14 +12,28 @@
     ]
   },
   {
-    "Date": "2026-12-30",
-    "Start_Time": "01:00",
-    "End_Time": "04:00",
+    "Date": "2026-12-29",
+    "Start_Time": "12:00",
+    "End_Time": "15:00",
     "League": "Premier League",
     "Matchup": "Tottenham Hotspur - Brighton & Hove Albion",
     "Services": [
       "Peacock",
       "NBCSN Extra",
+      "DAZN Canada"
+    ]
+  },
+  {
+    "Date": "2026-12-29",
+    "Start_Time": "12:45",
+    "End_Time": "15:45",
+    "League": "Premier League",
+    "Matchup": "Everton - Manchester City",
+    "Services": [
+      "Sling TV",
+      "NBC Universo",
+      "TeleXitos",
+      "USA Network",
       "DAZN Canada"
     ]
   },
@@ -168,20 +182,6 @@
     "Start_Time": "01:45",
     "End_Time": "04:45",
     "League": "Premier League",
-    "Matchup": "Everton - Manchester City",
-    "Services": [
-      "Sling TV",
-      "NBC Universo",
-      "TeleXitos",
-      "USA Network",
-      "DAZN Canada"
-    ]
-  },
-  {
-    "Date": "2026-12-30",
-    "Start_Time": "01:45",
-    "End_Time": "04:45",
-    "League": "Premier League",
     "Matchup": "Everton vs Manchester City",
     "Services": [
       "Arena Cloud TV",
@@ -254,9 +254,9 @@
     ]
   },
   {
-    "Date": "2026-12-31",
-    "Start_Time": "01:00",
-    "End_Time": "04:00",
+    "Date": "2026-12-30",
+    "Start_Time": "12:00",
+    "End_Time": "15:00",
     "League": "Premier League",
     "Matchup": "Coventry City - Brentford",
     "Services": [
@@ -265,9 +265,9 @@
     ]
   },
   {
-    "Date": "2026-12-31",
-    "Start_Time": "01:00",
-    "End_Time": "04:00",
+    "Date": "2026-12-30",
+    "Start_Time": "12:00",
+    "End_Time": "15:00",
     "League": "Premier League",
     "Matchup": "Crystal Palace - AFC Bournemouth",
     "Services": [
@@ -276,9 +276,9 @@
     ]
   },
   {
-    "Date": "2026-12-31",
-    "Start_Time": "01:00",
-    "End_Time": "04:00",
+    "Date": "2026-12-30",
+    "Start_Time": "12:00",
+    "End_Time": "15:00",
     "League": "Premier League",
     "Matchup": "Fulham - Arsenal FC",
     "Services": [
@@ -287,11 +287,36 @@
     ]
   },
   {
-    "Date": "2026-12-31",
-    "Start_Time": "01:00",
-    "End_Time": "04:00",
+    "Date": "2026-12-30",
+    "Start_Time": "12:00",
+    "End_Time": "15:00",
     "League": "Premier League",
     "Matchup": "Newcastle United - Nottingham Forest",
+    "Services": [
+      "Peacock",
+      "DAZN Canada"
+    ]
+  },
+  {
+    "Date": "2026-12-30",
+    "Start_Time": "12:45",
+    "End_Time": "15:45",
+    "League": "Premier League",
+    "Matchup": "Aston Villa - Liverpool FC",
+    "Services": [
+      "Sling TV",
+      "NBC Universo",
+      "TeleXitos",
+      "USA Network",
+      "DAZN Canada"
+    ]
+  },
+  {
+    "Date": "2026-12-30",
+    "Start_Time": "12:45",
+    "End_Time": "15:45",
+    "League": "Premier League",
+    "Matchup": "Ipswich Town - Chelsea",
     "Services": [
       "Peacock",
       "DAZN Canada"
@@ -505,31 +530,6 @@
     "Start_Time": "01:45",
     "End_Time": "04:45",
     "League": "Premier League",
-    "Matchup": "Aston Villa - Liverpool FC",
-    "Services": [
-      "Sling TV",
-      "NBC Universo",
-      "TeleXitos",
-      "USA Network",
-      "DAZN Canada"
-    ]
-  },
-  {
-    "Date": "2026-12-31",
-    "Start_Time": "01:45",
-    "End_Time": "04:45",
-    "League": "Premier League",
-    "Matchup": "Ipswich Town - Chelsea",
-    "Services": [
-      "Peacock",
-      "DAZN Canada"
-    ]
-  },
-  {
-    "Date": "2026-12-31",
-    "Start_Time": "01:45",
-    "End_Time": "04:45",
-    "League": "Premier League",
     "Matchup": "Aston Villa vs Liverpool",
     "Services": [
       "Arena Cloud TV",
@@ -652,6 +652,20 @@
     "Services": [
       "FOX Deportes",
       "FOX Soccer Plus"
+    ]
+  },
+  {
+    "Date": "2027-01-01",
+    "Start_Time": "12:30",
+    "End_Time": "15:30",
+    "League": "Premier League",
+    "Matchup": "Leeds United - Everton",
+    "Services": [
+      "Sling TV",
+      "NBC Universo",
+      "TeleXitos",
+      "USA Network",
+      "DAZN Canada"
     ]
   }
 ]
