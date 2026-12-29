@@ -35,9 +35,9 @@
     "Start_Time": "13:45",
     "End_Time": "18:15",
     "League": "Big Bash League",
-    "Matchup": "Big Bash League vs Hobart Hurricanes",
+    "Matchup": "Tue, Dec 29 vs Hobart Hurricanes",
     "Services": [
-      "📺 Sky Sports (United Kingdom) (United Kingdom)"
+      "📺 Sky Sports (United Kingdom)"
     ]
   },
   {
@@ -85,9 +85,9 @@
     "Start_Time": "13:45",
     "End_Time": "18:15",
     "League": "Big Bash League",
-    "Matchup": "In 1d 6h vs Big Bash League",
+    "Matchup": "Wed, Dec 30 vs In 1d 5h",
     "Services": [
-      "📺 Sky Sports (United Kingdom) (United Kingdom)"
+      "📺 Sky Sports (United Kingdom)"
     ]
   },
   {
@@ -115,7 +115,7 @@
     "Start_Time": "13:45",
     "End_Time": "18:15",
     "League": "Big Bash League",
-    "Matchup": "In 2d 6h vs Big Bash League",
+    "Matchup": "Thu, Dec 31 vs In 2d 5h",
     "Services": [
       "Sky Sports Cricket"
     ]
@@ -164,7 +164,7 @@
     "Start_Time": "13:45",
     "End_Time": "18:15",
     "League": "Big Bash League",
-    "Matchup": "In 4d 6h vs Big Bash League",
+    "Matchup": "Sat, Jan 2 vs In 4d 5h",
     "Services": []
   },
   {
@@ -201,7 +201,7 @@
     "Start_Time": "14:00",
     "End_Time": "18:30",
     "League": "England tour of South Africa",
-    "Matchup": "In 5d 6h vs England tour of South Africa",
+    "Matchup": "Sun, Jan 3 vs In 5d 6h",
     "Services": [
       "Sky Sports Cricket"
     ]
@@ -222,7 +222,7 @@
     "Start_Time": "05:00",
     "End_Time": "09:30",
     "League": "New Zealand tour of Australia",
-    "Matchup": "In 5d 21h vs New Zealand tour of Australia",
+    "Matchup": "Mon, Jan 4 vs In 5d 21h",
     "Services": []
   },
   {
