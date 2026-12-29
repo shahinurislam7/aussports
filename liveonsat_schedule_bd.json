@@ -671,5 +671,18 @@
       "FOX Deportes",
       "FOX Soccer Plus"
     ]
+  },
+  {
+    "Date": "2027-01-01",
+    "Start_Time": "22:00",
+    "End_Time": "01:00",
+    "League": "Saudi Pro League",
+    "Matchup": "Al Nassr - Al Hilal",
+    "Services": [
+      "Sling TV",
+      "FOX Deportes",
+      "FOX Sports 2",
+      "FOX One"
+    ]
   }
 ]
