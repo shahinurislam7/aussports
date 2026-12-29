@@ -31,6 +31,9 @@ BANGLADESH_TZ = pytz.timezone("Asia/Dhaka")
 ALLOWED_TEAMS = []
 ALLOWED_LEAGUES = []
 
+# Set False if you want Women's / U19 / A-team cricket included
+EXCLUDE_WOMEN_AND_YOUTH = True
+
 TIME_RANGE_HOURS_BEFORE = 6
 TIME_RANGE_HOURS_AFTER = 2160
 PRE_MATCH_EARLY_MINUTES = 30
@@ -54,7 +57,7 @@ MONTH_MAP = {
     "aug": 8, "august": 8,
     "sep": 9, "sept": 9, "september": 9,
     "oct": 10, "october": 10,
-    "nov": 11, "november": 12 - 1,
+    "nov": 11, "november": 11,
     "dec": 12, "december": 12,
 }
 
@@ -74,9 +77,12 @@ TEAM_ALIASES = {
     "zim": "zimbabwe",
 }
 
-NOISE_CHANNEL_RE = re.compile(
-    r"^(?:info|h2h|vs|live|upcoming|\+\d+|our prediction|read why|locked before kick-off|"
-    r"draw\s*\d*%?|\d+\s*%|tv channels|start time|broadcast on|t\.?b\.?c\.?)$",
+TV_NOISE_RE = re.compile(
+    r"^(?:info|h2h|vs\.?|v|live|upcoming|\+\d+|tv channels.*|start time.*|"
+    r"(?:jan|feb|mar|apr|may|jun|jul|aug|sep|sept|oct|nov|dec)[a-z]*\s+\d{1,2}$|"
+    r"\d{1,2}\s+(?:jan|feb|mar|apr|may|jun|jul|aug|sep|sept|oct|nov|dec)[a-z]*$|"
+    r"\d{1,2}:\d{2}(?:\s*(?:am|pm))?$|our prediction.*|read why.*|locked before kick-off.*|"
+    r"draw\s*\d*%?|\d+\s*%|tv schedule|show previous events|latest sports news|t\.?b\.?c\.?)$",
     re.IGNORECASE,
 )
 
@@ -84,6 +90,13 @@ NOISE_CHANNEL_RE = re.compile(
 # ==================== HELPERS ====================
 def clean_space(text: str) -> str:
     return re.sub(r"\s+", " ", (text or "")).strip()
+
+
+def is_women_or_youth_cricket(matchup: str, league: str) -> bool:
+    if not EXCLUDE_WOMEN_AND_YOUTH:
+        return False
+    blob = f"{matchup} {league}".lower()
+    return bool(re.search(r"\b(women|women'?s|u19|under-?19|a\s+team|academy)\b", blob))
 
 
 def canonical_team_token(name: str) -> str:
@@ -105,21 +118,17 @@ def normalize_matchup(fixture_text: str) -> str:
 
 def canonical_match_key(bd_kickoff_dt: datetime, matchup: str) -> tuple:
     norm = normalize_matchup(matchup)
-    parts = [canonical_team_token(p) for p in re.split(r"\s+vs\s+", norm, flags=re.IGNORECASE) if p.strip()]
+    parts = [
+        canonical_team_token(p)
+        for p in re.split(r"\s+vs\s+", norm, flags=re.IGNORECASE)
+        if p.strip()
+    ]
     if len(parts) >= 2:
         teams_sig = tuple(sorted(parts[:2]))
     else:
         teams_sig = (canonical_team_token(norm),)
-    # Bucket kickoff within +/- 45 min so minor source time differences still merge
     bucket_minutes = int(bd_kickoff_dt.timestamp() // 60) // 45
     return (bucket_minutes, teams_sig)
-
-
-def canonical_league_key(league: str) -> str:
-    s = clean_space(league).lower()
-    s = re.sub(r"\b(tour of [a-z\s]+|\d+(?:st|nd|rd|th)\s+(?:test|odi|t20i?)|match\s*\d+)\b", "", s)
-    s = re.sub(r"[^a-z0-9]+", " ", s).strip()
-    return s
 
 
 def is_team_allowed(matchup: str) -> bool:
@@ -150,7 +159,9 @@ def is_league_allowed(league: str) -> bool:
 
 def normalize_channel_name(raw: str) -> str | None:
     s = clean_space(raw)
-    if not s or len(s) > 55 or NOISE_CHANNEL_RE.match(s):
+    if not s or len(s) > 55 or TV_NOISE_RE.match(s):
+        return None
+    if "tv channels and start time" in s.lower():
         return None
 
     low = s.lower()
@@ -173,7 +184,30 @@ def normalize_channel_name(raw: str) -> str | None:
         return "Sony Sports"
     if "star sports" in low:
         return "Star Sports"
+    if "eurosport" in low and ("india" in low or low == "eurosport india"):
+        return "Eurosport (India)"
     return s
+
+
+def sanitize_services(services: list[str], matchup: str) -> list[str]:
+    team_tokens = {
+        clean_space(t).lower()
+        for t in re.split(r"\s+(?:vs?\.?|-)\s+", matchup or "", flags=re.IGNORECASE)
+        if clean_space(t)
+    }
+    cleaned = []
+    seen = set()
+    for raw in services or []:
+        ch = normalize_channel_name(str(raw))
+        if not ch:
+            continue
+        low = ch.lower()
+        if low in team_tokens:
+            continue
+        if low not in seen:
+            seen.add(low)
+            cleaned.append(ch)
+    return cleaned
 
 
 def get_duration_hours(league: str) -> int:
@@ -281,7 +315,9 @@ def add_record_to_map(
     norm_matchup = normalize_matchup(matchup)
     raw_league = clean_space(league) or "Cricket"
 
-    if not norm_matchup or not is_team_allowed(norm_matchup):
+    if not norm_matchup or is_women_or_youth_cricket(norm_matchup, raw_league):
+        return
+    if not is_team_allowed(norm_matchup):
         return
     if not is_within_range(bd_kickoff_dt, ref_bd_now):
         return
@@ -289,7 +325,6 @@ def add_record_to_map(
     match_key = canonical_match_key(bd_kickoff_dt, norm_matchup)
     prio = SOURCE_PRIORITY.get(source, 99)
 
-    # Prefer Where's the Match league name for the same match
     if source == "wheresthematch":
         league_lookup[match_key] = raw_league
 
@@ -301,13 +336,7 @@ def add_record_to_map(
     bd_start_dt = bd_kickoff_dt - timedelta(minutes=PRE_MATCH_EARLY_MINUTES)
     bd_end_dt = bd_kickoff_dt + timedelta(hours=duration_hours)
 
-    clean_services = []
-    seen_svc = set()
-    for s in services or []:
-        norm_ch = normalize_channel_name(str(s))
-        if norm_ch and norm_ch.lower() not in seen_svc:
-            seen_svc.add(norm_ch.lower())
-            clean_services.append(norm_ch)
+    clean_services = sanitize_services(services, norm_matchup)
 
     if match_key not in unique_matches:
         unique_matches[match_key] = {
@@ -413,14 +442,23 @@ TVSPORTS_EXTRACT_JS = r"""
         }
         if (!matchup) continue;
 
+        const matchLower = matchup.toLowerCase();
+        const leagueLower = league.toLowerCase();
         const services = [];
         const seen = new Set();
-        for (const chip of el.querySelectorAll('[class*="channel"], [class*="Channel"], [class*="broadcaster"], [class*="Broadcaster"], span, a, img')) {
-            const val = chip.tagName === 'IMG' ? (chip.getAttribute('alt') || '') : (chip.innerText || '');
-            const clean = val.replace(/\s+/g, ' ').trim();
-            if (clean && clean.length <= 40 && clean !== matchup && clean !== league && !seen.has(clean.toLowerCase())) {
-                seen.add(clean.toLowerCase());
-                services.push(clean);
+
+        // Only collect explicit broadcaster chips/elements, not dates, times, titles, or team labels
+        const chips = el.querySelectorAll('[class*="channel"], [class*="Channel"], [class*="broadcaster"], [class*="Broadcaster"], [class*="badge"], [class*="pill"], [class*="tag"]');
+        for (const chip of chips) {
+            const val = (chip.innerText || chip.getAttribute('alt') || '').replace(/\s+/g, ' ').trim();
+            const low = val.toLowerCase();
+            if (
+                !val || val.length > 40 || low === matchLower || low === leagueLower ||
+                monthRe.test(val) || timeRe.test(val) || /tv channels and start time/i.test(val)
+            ) continue;
+            if (!seen.has(low)) {
+                seen.add(low);
+                services.push(val);
             }
         }
         results.push({ matchup, date_raw: dateMatch ? dateMatch[0] : '', time_raw: timeMatch[0], league, services });
@@ -431,16 +469,16 @@ TVSPORTS_EXTRACT_JS = r"""
 
 ONTVSPORTS_EXTRACT_CARDS_JS = r"""
 () => {
-    const cards = Array.from(document.querySelectorAll('div, article, section')).filter(el => {
+    const allEls = Array.from(document.querySelectorAll('div, article, section, li'));
+    const cards = allEls.filter(el => {
         const txt = (el.innerText || '').trim();
-        if (!txt || txt.length > 1400) return false;
-        const hasInfo = Array.from(el.querySelectorAll('button, a')).some(b => /^(info)$/i.test((b.innerText || '').trim()));
-        const hasDate = /\b(?:Mon|Tue|Wed|Thu|Fri|Sat|Sun),\s*[A-Za-z]{3}\s+\d{1,2}\b/i.test(txt);
+        if (!txt || txt.length > 1800) return false;
+        const hasInfo = Array.from(el.querySelectorAll('button, a')).some(b => /\binfo\b/i.test((b.innerText || '').trim()));
         const hasTime = /\b\d{1,2}:\d{2}\s*(?:AM|PM)\b/i.test(txt);
-        return hasInfo && hasDate && hasTime;
+        const hasStatusOrDate = /\b(?:LIVE|UPCOMING|(?:Mon|Tue|Wed|Thu|Fri|Sat|Sun),?\s*[A-Za-z]{3}\s+\d{1,2})\b/i.test(txt);
+        return hasInfo && hasTime && hasStatusOrDate;
     });
 
-    // Keep leaf-most cards to avoid duplicate parent wrappers
     const leafCards = cards.filter(card => !cards.some(other => other !== card && card.contains(other)));
 
     return leafCards.map((card, idx) => {
@@ -448,27 +486,25 @@ ONTVSPORTS_EXTRACT_CARDS_JS = r"""
         const txt = (card.innerText || '').trim();
         const lines = txt.split('\n').map(l => l.replace(/\s+/g, ' ').trim()).filter(Boolean);
 
-        const dateMatch = txt.match(/\b(?:Mon|Tue|Wed|Thu|Fri|Sat|Sun),\s*([A-Za-z]{3}\s+\d{1,2})\b/i);
+        const dateMatch = txt.match(/\b(?:Mon|Tue|Wed|Thu|Fri|Sat|Sun),?\s*([A-Za-z]{3}\s+\d{1,2})\b/i);
         const timeMatch = txt.match(/\b(\d{1,2}:\d{2}\s*(?:AM|PM))\b/i);
 
-        // League / tour tag usually sits right after CRICKET
         let league = 'Cricket';
         const cricketIdx = lines.findIndex(l => /^cricket$/i.test(l));
         if (cricketIdx !== -1 && cricketIdx + 1 < lines.length) {
             league = lines[cricketIdx + 1];
         }
 
-        // Extract team names from img alts or candidate lines before prediction/channels
         const teamImgs = Array.from(card.querySelectorAll('img')).filter(img => {
             const alt = (img.getAttribute('alt') || '').trim();
-            return alt && alt.length <= 35 && !/logo|tv|channel|prediction/i.test(alt);
+            return alt && alt.length <= 35 && !/logo|tv|channel|prediction|flag/i.test(alt);
         });
         let teams = teamImgs.map(img => img.getAttribute('alt').trim());
 
         if (teams.length < 2) {
             const candidates = lines.filter(l =>
                 !/^(live|upcoming|cricket|vs|h2h|info|our prediction|read why|locked before kick-off)/i.test(l) &&
-                !/\d{1,2}:\d{2}|%|in \d+[hm]|test|odi|t20|match/i.test(l) &&
+                !/\d{1,2}:\d{2}|%|in \d+[hm]|test|odi|t20|match|^\+\d+$/i.test(l) &&
                 l.length >= 3 && l.length <= 35
             );
             teams = candidates.slice(cricketIdx !== -1 ? 1 : 0, (cricketIdx !== -1 ? 1 : 0) + 2);
@@ -501,7 +537,6 @@ ONTVSPORTS_READ_MODAL_JS = r"""
     const dialogs = Array.from(document.querySelectorAll('[role="dialog"], .modal, [class*="modal" i], [class*="drawer" i], [class*="sheet" i]'));
     const target = dialogs.reverse().find(d => (d.innerText || '').trim().length > 20) || document.body;
 
-    // Extract broadcaster labels while ignoring country column values
     for (const row of target.querySelectorAll('tr, li, [class*="row" i], [class*="item" i]')) {
         const cells = Array.from(row.querySelectorAll('td, th, span, div, a, button')).filter(el => el.children.length === 0);
         if (cells.length >= 1) {
@@ -518,10 +553,20 @@ ONTVSPORTS_READ_MODAL_JS = r"""
 
 async def scrape_ontvsports(page):
     items = []
-    await page.goto(ONTVSPORTS_CRICKET_URL, wait_until="domcontentloaded", timeout=60000)
-    await page.wait_for_timeout(2500)
+    resp = await page.goto(ONTVSPORTS_CRICKET_URL, wait_until="domcontentloaded", timeout=60000)
+    status = resp.status if resp else None
+    await page.wait_for_timeout(3000)
 
+    # Scroll once to trigger any lazy-rendered match cards
+    await page.evaluate("window.scrollTo(0, document.body.scrollHeight * 0.6)")
+    await page.wait_for_timeout(1000)
+    await page.evaluate("window.scrollTo(0, 0)")
+    await page.wait_for_timeout(500)
+
+    title = await page.title()
     cards = await page.evaluate(ONTVSPORTS_EXTRACT_CARDS_JS)
+    print(f"ℹ️ ONTVSports status={status}, title={title!r}, raw_cards={len(cards)}")
+
     for card in cards:
         if not card.get("matchup"):
             continue
@@ -529,7 +574,7 @@ async def scrape_ontvsports(page):
         modal_channels = []
         try:
             btn = page.locator(f'[data-ontv-idx="{idx}"] button, [data-ontv-idx="{idx}"] a').filter(
-                has_text=re.compile(r"^info$", re.IGNORECASE)
+                has_text=re.compile(r"\binfo\b", re.IGNORECASE)
             ).first
             if await btn.count() > 0:
                 await btn.scroll_into_view_if_needed(timeout=4000)
@@ -644,7 +689,9 @@ async def scrape_cricket_all():
             continue
         bd_date = parse_month_day_date(item.get("date_raw", ""), ref_bd_now.date()) or ref_bd_now.date()
         hour, minute = parsed_hm
-        bd_kickoff_dt = BANGLADESH_TZ.localize(datetime(bd_date.year, bd_date.month, bd_date.day, hour, minute))
+        bd_kickoff_dt = BANGLADESH_TZ.localize(
+            datetime(bd_date.year, bd_date.month, bd_date.day, hour, minute)
+        )
         add_record_to_map(
             unique_matches,
             bd_kickoff_dt,
@@ -663,7 +710,9 @@ async def scrape_cricket_all():
             continue
         bd_date = parse_month_day_date(item.get("date_raw", ""), ref_bd_now.date()) or ref_bd_now.date()
         hour, minute = parsed_hm
-        bd_kickoff_dt = BANGLADESH_TZ.localize(datetime(bd_date.year, bd_date.month, bd_date.day, hour, minute))
+        bd_kickoff_dt = BANGLADESH_TZ.localize(
+            datetime(bd_date.year, bd_date.month, bd_date.day, hour, minute)
+        )
         add_record_to_map(
             unique_matches,
             bd_kickoff_dt,
