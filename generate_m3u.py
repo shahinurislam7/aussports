@@ -22,6 +22,9 @@ BANGLADESH_TZ = pytz.timezone("Asia/Dhaka")
 GITHUB_RAW_BASE = "https://raw.githubusercontent.com/sani3122/sanify/main"
 GITHUB_REFS_RAW_BASE = "https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main"
 BRANDING_TEXT = "SANIFY TV"
+TIME_LABEL_SUFFIX = "GMT+06:00"
+SHOW_CENTER_LEAGUE_CREST = True
+SHOW_SPLIT_DIVIDER_LINE = True
 
 FOOTBALL_JSON_LOCAL = "liveonsat_schedule_bd.json"
 CRICKET_JSON_LOCAL = "cricket_schedule_bd.json"
@@ -58,8 +61,11 @@ LEAGUE_ICON_FOLDERS = [
 
 # Map league names (lowercase) -> list of icon filenames (with or without .png)
 LEAGUE_DEFAULT_LOGOS: dict[str, list[str]] = {
-  "saudi super cup": ["saudi-super-cup.png"],
+    "saudi super cup": ["saudi-super-cup.png"],
 }
+
+# Leagues that should replace BOTH team logos instead of placing the crest in the center
+LEAGUE_OVERRIDE_BOTH_LOGOS: set[str] = set()
 
 # Card canvas & logo styling
 CARD_W, CARD_H = 1280, 720
@@ -412,7 +418,8 @@ def build_angled_split_background(
             base_b = b1 + (b2 - b1) * t
 
             nx = abs((x / max(1, CARD_W - 1)) - 0.5) * 2.0
-            shade = 1.0 - 0.18 * ((nx * 0.35 + ny * 0.75) ** 1.6)
+            vignette = min(1.0, ((nx * 0.55) ** 2 + (ny * 0.85) ** 2) ** 0.85)
+            shade = 1.0 - 0.36 * vignette
 
             px[x, y] = (
                 max(0, min(255, int(base_r * shade))),
@@ -423,6 +430,25 @@ def build_angled_split_background(
 
     canvas.alpha_composite(grad)
     return canvas
+
+
+def draw_diagonal_divider(card: Image.Image, angle_deg: float = SPLIT_ANGLE_DEG) -> None:
+    if not SHOW_SPLIT_DIVIDER_LINE:
+        return
+    overlay = Image.new("RGBA", (CARD_W, CARD_H), (0, 0, 0, 0))
+    draw = ImageDraw.Draw(overlay)
+
+    cx, cy = CARD_W * 0.5, CARD_H * 0.5
+    rad = math.radians(angle_deg)
+    dx = -math.sin(rad) * 900
+    dy = math.cos(rad) * 900
+
+    p1 = (cx - dx, cy - dy)
+    p2 = (cx + dx, cy + dy)
+    draw.line([p1, p2], fill=(255, 255, 255, 48), width=3)
+    draw.line([p1, p2], fill=(0, 0, 0, 85), width=1)
+
+    card.alpha_composite(overlay.filter(ImageFilter.GaussianBlur(radius=0.6)))
 
 
 def apply_logo_stroke(
@@ -529,6 +555,15 @@ def fetch_league_default_logo(league_name: str, sport: str) -> tuple[Image.Image
     return None, None
 
 
+def fetch_league_badge_logo(league_name: str, sport: str) -> Image.Image | None:
+    _, styled = fetch_league_default_logo(league_name, sport)
+    if styled is None:
+        return None
+    badge = styled.copy()
+    badge.thumbnail((84, 84), Image.Resampling.LANCZOS)
+    return badge
+
+
 def find_existing_fallback_poster(poster_key: str) -> str | None:
     if not os.path.isdir(GENERATED_LOGOS_DIR):
         return None
@@ -572,8 +607,11 @@ def create_match_poster(
     out_path = os.path.join(GENERATED_LOGOS_DIR, out_filename)
 
     try:
+        league_key = re.sub(r"\s+", " ", (league or "").strip()).lower()
+        override_both = league_key in LEAGUE_OVERRIDE_BOTH_LOGOS
+
         league_raw, league_styled = fetch_league_default_logo(league, sport)
-        if league_raw is not None and league_styled is not None:
+        if override_both and league_raw is not None and league_styled is not None:
             raw_home = raw_away = league_raw
             home_logo = away_logo = league_styled
         else:
@@ -594,6 +632,7 @@ def create_match_poster(
             right_rgb = extract_vibrant_bg_rgb(raw_home, right_fallback)
 
         card = build_angled_split_background(left_rgb, right_rgb)
+        draw_diagonal_divider(card)
         draw = ImageDraw.Draw(card)
 
         is_live = status == "LIVE"
@@ -604,19 +643,28 @@ def create_match_poster(
         draw.rounded_rectangle([40, 32, 225, 78], radius=22, fill=badge_bg)
         draw.text((60, 41), badge_text, font=FONT_BADGE, fill=badge_fg)
 
-        time_label = start_dt.strftime("%b %d, %Y %I:%M %p BST").upper()
+        time_label = start_dt.strftime(f"%b %d, %Y %I:%M %p {TIME_LABEL_SUFFIX}").upper()
         t_bbox = draw.textbbox((0, 0), time_label, font=FONT_TIME)
         t_w = t_bbox[2] - t_bbox[0]
         draw.text((CARD_W - 40 - t_w + 1, 43), time_label, font=FONT_TIME, fill=(0, 0, 0, 140))
         draw.text((CARD_W - 40 - t_w, 42), time_label, font=FONT_TIME, fill=(248, 250, 255, 245))
 
-        draw_centered_text(draw, sport.upper(), CARD_W // 2, 120, FONT_SPORT, (245, 248, 255, 235))
+        draw_centered_text(draw, sport.upper(), CARD_W // 2, 112, FONT_SPORT, (245, 248, 255, 235))
+
+        if SHOW_CENTER_LEAGUE_CREST and not override_both:
+            league_badge = fetch_league_badge_logo(league, sport)
+            if league_badge:
+                card.paste(
+                    league_badge,
+                    (CARD_W // 2 - league_badge.width // 2, 148),
+                    league_badge,
+                )
 
         if away_team:
             left_cx = int(CARD_W * 0.23)
             right_cx = int(CARD_W * 0.77)
-            slot_top = 205
-            slot_h = 235
+            slot_top = 215
+            slot_h = 225
 
             if home_logo:
                 card.paste(
@@ -650,7 +698,7 @@ def create_match_poster(
                 abbr = "".join(w[0] for w in away_team.split()[:2]).upper() or "A"
                 draw_centered_text(draw, abbr, right_cx, slot_top + 94, FONT_LEAGUE, (255, 255, 255, 255))
 
-            draw_centered_text(draw, "VS", CARD_W // 2, slot_top + 82, FONT_VS, (255, 255, 255, 255))
+            draw_centered_text(draw, "VS", CARD_W // 2, slot_top + 88, FONT_VS, (255, 255, 255, 255))
 
             draw_centered_text(draw, home_team.upper()[:22], left_cx, 495, FONT_TEAM, (255, 255, 255, 255))
             draw_centered_text(draw, away_team.upper()[:22], right_cx, 495, FONT_TEAM, (255, 255, 255, 255))
@@ -738,6 +786,7 @@ def split_teams(matchup: str) -> tuple[str, str]:
 
     return raw, ""
 
+
 def canonical_match_key(sport: str, date_str: str, start_time_str: str, league: str, matchup: str) -> tuple:
     home, away = split_teams(matchup)
     teams_key = tuple(sorted([clean_team_name(home), clean_team_name(away)])) if away else (clean_team_name(home),)
@@ -748,7 +797,8 @@ def canonical_match_key(sport: str, date_str: str, start_time_str: str, league: 
         normalize_channel_key(league),
         teams_key,
     )
-    
+
+
 def process_sport_schedule(
     schedule: list,
     sport: str,
@@ -786,7 +836,6 @@ def process_sport_schedule(
                 if norm_s and norm_s not in seen_svc:
                     seen_svc.add(norm_s)
                     existing.append(svc)
-            # Prefer explicit "vs" matchup label if one exists
             if " vs " not in merged_schedule[key]["Matchup"].lower() and " vs " in matchup.lower():
                 merged_schedule[key]["Matchup"] = matchup
 
@@ -860,6 +909,7 @@ def process_sport_schedule(
             entries.append("\n".join(lines))
 
     return entries, matched_count
+
 
 def cleanup_expired_files(active_poster_files: set, active_upcoming_m3u_files: set):
     """Deletes old posters and upcoming variant M3Us ONLY after new files & M3U are written."""
