@@ -27,11 +27,11 @@ BANGLADESH_TZ = pytz.timezone("Asia/Dhaka")
 # Leave empty [] to allow ALL teams / leagues
 ALLOWED_TEAMS = []
 ALLOWED_LEAGUES = [
-  "Twenty20 International",
-  "Women's T20",
-  "Test Match Cricket",
-  "Big Bash League",
-]  # e.g. ["Big Bash League", "IPL", "T20 World Cup", "Asia Cup"]
+    "Twenty20 International",
+    "Women's T20",
+    "Test Match Cricket",
+    "Big Bash League",
+]
 
 TIME_RANGE_HOURS_BEFORE = 6
 TIME_RANGE_HOURS_AFTER = 2160
@@ -177,8 +177,9 @@ def normalize_matchup(fixture_text: str) -> str:
     return text.strip(" -.")
 
 
-def is_within_range(bd_dt: datetime, ref_bd_dt: datetime) -> bool:
-    start = ref_bd_dt - timedelta(hours=TIME_RANGE_HOURS_BEFORE)
+def is_within_range(bd_dt: datetime, ref_bd_dt: datetime, is_test: bool = False) -> bool:
+    before_hours = 24 if is_test else TIME_RANGE_HOURS_BEFORE
+    start = ref_bd_dt - timedelta(hours=before_hours)
     if TIME_RANGE_HOURS_AFTER is None:
         return bd_dt >= start
     end = ref_bd_dt + timedelta(hours=TIME_RANGE_HOURS_AFTER)
@@ -200,11 +201,12 @@ def add_record_to_map(
         return
     if not is_league_allowed(clean_league):
         return
-    if not is_within_range(bd_kickoff_dt, ref_bd_now):
+
+    is_test = "test" in clean_league.lower() or "ashes" in clean_league.lower()
+    if not is_within_range(bd_kickoff_dt, ref_bd_now, is_test=is_test):
         return
 
     duration_hours = get_duration_hours(clean_league)
-
     bd_start_dt = bd_kickoff_dt - timedelta(minutes=PRE_MATCH_EARLY_MINUTES)
     bd_end_dt = bd_kickoff_dt + timedelta(hours=duration_hours)
 
@@ -237,6 +239,40 @@ def add_record_to_map(
             if sc.lower() not in existing:
                 existing.add(sc.lower())
                 unique_matches[dedup_key]["Services"].append(sc)
+
+
+def include_today_test_session(unique_matches: dict, ref_bd_now: datetime):
+    """
+    When a Test match's next listed BD kickoff rolls past midnight (e.g. 23:30 UK -> 05:30 BD next day),
+    keep an active today-session entry if one isn't already present for today's window.
+    """
+    today_str = ref_bd_now.strftime("%Y-%m-%d")
+    for entry in list(unique_matches.values()):
+        league_low = (entry.get("League") or "").lower()
+        if "test" not in league_low and "ashes" not in league_low:
+            continue
+        if entry["Date"] == today_str:
+            continue
+        entry_date = datetime.strptime(entry["Date"], "%Y-%m-%d").date()
+        if (entry_date - ref_bd_now.date()).days == 1:
+            start_hm = tuple(map(int, entry["Start_Time"].split(":")))
+            end_hm = tuple(map(int, entry["End_Time"].split(":")))
+            today_start = BANGLADESH_TZ.localize(
+                datetime(ref_bd_now.year, ref_bd_now.month, ref_bd_now.day, start_hm[0], start_hm[1])
+            )
+            today_end = BANGLADESH_TZ.localize(
+                datetime(ref_bd_now.year, ref_bd_now.month, ref_bd_now.day, end_hm[0], end_hm[1])
+            )
+            if today_end < today_start:
+                today_end += timedelta(days=1)
+            if today_start - timedelta(hours=2) <= ref_bd_now <= today_end:
+                key = (today_str, entry["Start_Time"], entry["Matchup"].lower())
+                if key not in unique_matches:
+                    unique_matches[key] = {
+                        **entry,
+                        "Date": today_str,
+                        "Services": list(entry["Services"]),
+                    }
 
 
 # ==================== DOM EXTRACTORS ====================
@@ -584,6 +620,8 @@ async def scrape_cricket_all():
             services=item.get("services", []),
             ref_bd_now=ref_bd_now,
         )
+
+    include_today_test_session(unique_matches, ref_bd_now)
 
     final_list = sorted(unique_matches.values(), key=lambda x: (x["Date"], x["Start_Time"]))
 
