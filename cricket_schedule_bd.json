@@ -1,14 +1,34 @@
 [
   {
     "Date": "2026-12-29",
+    "Start_Time": "08:45",
+    "End_Time": "13:15",
+    "League": "Vijay Hazare Trophy",
+    "Matchup": "Tripura vs Uttar Pradesh",
+    "Services": [
+      "Dec 29",
+      "09:15",
+      "Tripura",
+      "vs.",
+      "Uttar Pradesh",
+      "Star Sports"
+    ]
+  },
+  {
+    "Date": "2026-12-29",
     "Start_Time": "13:30",
     "End_Time": "22:00",
     "League": "Test Match Cricket",
     "Matchup": "South Africa vs England",
     "Services": [
+      "South Africa v England TV Channels and Start Time",
       "Sky Sports Cricket",
-      "Sky Sports Main Event",
-      "Sky Sports Ultra HDR"
+      "Dec 29",
+      "14:00",
+      "South Africa",
+      "vs.",
+      "England",
+      "EUROSPORT INDIA"
     ]
   },
   {
@@ -18,8 +38,10 @@
     "League": "Big Bash League",
     "Matchup": "Hobart Hurricanes vs Melbourne Stars",
     "Services": [
-      "Sky Sports+",
+      "Dec 29",
+      "14:15",
       "Hobart Hurricanes",
+      "vs.",
       "Melbourne Stars",
       "EUROSPORT INDIA"
     ]
@@ -30,10 +52,7 @@
     "End_Time": "02:00",
     "League": "Women's T20",
     "Matchup": "South Africa Women vs India Women",
-    "Services": [
-      "Sky Sports Cricket",
-      "Sky Sports Mix"
-    ]
+    "Services": []
   },
   {
     "Date": "2026-12-29",
@@ -42,12 +61,14 @@
     "League": "Women's T20 International",
     "Matchup": "South Africa vs India",
     "Services": [
+      "Dec 29",
+      "22:00",
       "South Africa",
+      "vs.",
       "India",
-      "JioHotstar",
-      "STAR SPORTS 1",
+      "JIOHOTSTAR",
+      "Star Sports",
       "STAR SP. 1 HINDI",
-      "Star Sports 1 Hindi",
       "TATA PLAY 4K"
     ]
   },
@@ -58,9 +79,41 @@
     "League": "Test Match Cricket",
     "Matchup": "Australia vs New Zealand",
     "Services": [
-      "TNT Sports",
-      "HBO Max",
-      "TNT Sports 1"
+      "Australia v New Zealand TV Channels and Start Time",
+      "TNT Sports 1",
+      "HBO Max"
+    ]
+  },
+  {
+    "Date": "2026-12-30",
+    "Start_Time": "06:30",
+    "End_Time": "11:00",
+    "League": "Women's Super Smash",
+    "Matchup": "Northern Districts Women vs Central Districts Women",
+    "Services": [
+      "Dec 30",
+      "07:00",
+      "Northern Districts Women",
+      "vs.",
+      "Central Districts Women",
+      "Sony Sports",
+      "SONY LIV"
+    ]
+  },
+  {
+    "Date": "2026-12-30",
+    "Start_Time": "10:15",
+    "End_Time": "14:45",
+    "League": "Super Smash",
+    "Matchup": "Northern Districts vs Central Districts",
+    "Services": [
+      "Dec 30",
+      "10:45",
+      "Northern Districts",
+      "vs.",
+      "Central Districts",
+      "Sony Sports",
+      "SONY LIV"
     ]
   },
   {
@@ -70,9 +123,8 @@
     "League": "Test Match Cricket",
     "Matchup": "South Africa vs England",
     "Services": [
-      "Sky Sports Cricket",
-      "Sky Sports Main Event",
-      "Sky Sports Ultra HDR"
+      "South Africa v England TV Channels and Start Time",
+      "Sky Sports Cricket"
     ]
   },
   {
@@ -81,9 +133,7 @@
     "End_Time": "18:15",
     "League": "Big Bash League",
     "Matchup": "Perth Scorchers vs Sydney",
-    "Services": [
-      "Sky Sports+"
-    ]
+    "Services": []
   },
   {
     "Date": "2026-12-30",
@@ -92,7 +142,10 @@
     "League": "Big Bash League",
     "Matchup": "Perth Scorchers vs Sydney Thunder",
     "Services": [
+      "Dec 30",
+      "14:15",
       "Perth Scorchers",
+      "vs.",
       "Sydney Thunder",
       "EUROSPORT INDIA"
     ]
@@ -103,10 +156,7 @@
     "End_Time": "02:00",
     "League": "Women's T20",
     "Matchup": "South Africa Women vs India Women",
-    "Services": [
-      "Sky Sports Cricket",
-      "Sky Sports Mix"
-    ]
+    "Services": []
   },
   {
     "Date": "2026-12-30",
@@ -115,11 +165,13 @@
     "League": "Women's T20 International",
     "Matchup": "South Africa vs India",
     "Services": [
+      "Dec 30",
+      "22:00",
       "South Africa",
+      "vs.",
       "India",
-      "JIOHOTSTAR STAR SPORTS 1 TATA PLAY 4K",
-      "JioHotstar",
-      "STAR SPORTS 1",
+      "Star Sports",
+      "JIOHOTSTAR",
       "TATA PLAY 4K"
     ]
   },
@@ -130,10 +182,10 @@
     "League": "Big Bash League",
     "Matchup": "Adelaide Strikers vs Melbourne Stars",
     "Services": [
-      "Sky Sports Cricket",
-      "Sky Sports Main Event",
-      "Sky Sports Ultra HDR",
+      "Dec 31",
+      "14:15",
       "Adelaide Strikers",
+      "vs.",
       "Melbourne Stars",
       "EUROSPORT INDIA"
     ]
@@ -145,8 +197,10 @@
     "League": "Big Bash League",
     "Matchup": "Melbourne Renegades vs Sydney Sixers",
     "Services": [
-      "Sky Sports Cricket",
+      "Jan 01",
+      "11:00",
       "Melbourne Renegades",
+      "vs.",
       "Sydney Sixers",
       "EUROSPORT INDIA"
     ]
@@ -157,9 +211,38 @@
     "End_Time": "18:15",
     "League": "Big Bash League",
     "Matchup": "Brisbane Heat vs Hobart Hurricanes",
+    "Services": []
+  },
+  {
+    "Date": "2027-01-02",
+    "Start_Time": "05:00",
+    "End_Time": "09:30",
+    "League": "Women's Super Smash",
+    "Matchup": "Wellington Women vs Otago Women",
     "Services": [
-      "Sky Sports Cricket",
-      "Sky Sports+"
+      "Jan 02",
+      "05:30",
+      "Wellington Women",
+      "vs.",
+      "Otago Women",
+      "Sony Sports",
+      "SONY LIV"
+    ]
+  },
+  {
+    "Date": "2027-01-02",
+    "Start_Time": "08:45",
+    "End_Time": "13:15",
+    "League": "Super Smash",
+    "Matchup": "Wellington vs Otago",
+    "Services": [
+      "Jan 02",
+      "09:15",
+      "Wellington",
+      "vs.",
+      "Otago",
+      "Sony Sports",
+      "SONY LIV"
     ]
   },
   {
@@ -169,8 +252,10 @@
     "League": "Big Bash League",
     "Matchup": "Sydney Thunder vs Perth Scorchers",
     "Services": [
-      "Sky Sports Cricket",
+      "Jan 02",
+      "14:15",
       "Sydney Thunder",
+      "vs.",
       "Perth Scorchers",
       "EUROSPORT INDIA"
     ]
@@ -181,9 +266,7 @@
     "End_Time": "18:15",
     "League": "Big Bash League",
     "Matchup": "Sydney Sixers vs Adelaide Strikers",
-    "Services": [
-      "Sky Sports+"
-    ]
+    "Services": []
   },
   {
     "Date": "2027-01-03",
@@ -192,9 +275,20 @@
     "League": "Test Match Cricket",
     "Matchup": "South Africa vs England",
     "Services": [
-      "Sky Sports Cricket",
-      "Sky Sports Main Event",
-      "Sky Sports Ultra HDR"
+      "South Africa v England TV Channels and Start Time",
+      "Sky Sports Cricket"
+    ]
+  },
+  {
+    "Date": "2027-01-03",
+    "Start_Time": "14:00",
+    "End_Time": "22:30",
+    "League": "One Day International",
+    "Matchup": "India vs Zimbabwe",
+    "Services": [
+      "India v Zimbabwe TV Channels and Start Time",
+      "TNT Sports 2",
+      "HBO Max"
     ]
   },
   {
@@ -204,9 +298,9 @@
     "League": "Test Match Cricket",
     "Matchup": "Australia vs New Zealand",
     "Services": [
-      "TNT Sports",
-      "HBO Max",
-      "TNT Sports 1"
+      "Australia v New Zealand TV Channels and Start Time",
+      "TNT Sports 1",
+      "HBO Max"
     ]
   },
   {
@@ -215,9 +309,7 @@
     "End_Time": "17:05",
     "League": "Big Bash League",
     "Matchup": "Melbourne Stars vs Melbourne Renegades",
-    "Services": [
-      "Sky Sports+"
-    ]
+    "Services": []
   },
   {
     "Date": "2027-01-04",
@@ -226,9 +318,8 @@
     "League": "Test Match Cricket",
     "Matchup": "South Africa vs England",
     "Services": [
-      "Sky Sports Cricket",
-      "Sky Sports Main Event",
-      "Sky Sports Ultra HDR"
+      "South Africa v England TV Channels and Start Time",
+      "Sky Sports Cricket"
     ]
   },
   {
@@ -237,9 +328,7 @@
     "End_Time": "20:15",
     "League": "Big Bash League",
     "Matchup": "Perth Scorchers vs Brisbane Heat",
-    "Services": [
-      "Sky Sports+"
-    ]
+    "Services": []
   },
   {
     "Date": "2027-01-05",
@@ -248,9 +337,9 @@
     "League": "Test Match Cricket",
     "Matchup": "Australia vs New Zealand",
     "Services": [
-      "TNT Sports",
-      "HBO Max",
-      "TNT Sports 1"
+      "Australia v New Zealand TV Channels and Start Time",
+      "TNT Sports 1",
+      "HBO Max"
     ]
   }
 ]
