@@ -4,30 +4,6 @@
     "Start_Time": "01:00",
     "End_Time": "04:00",
     "League": "Premier League",
-    "Matchup": "Hull City - Leeds United",
-    "Services": [
-      "Peacock",
-      "NBCSN Extra",
-      "DAZN Canada"
-    ]
-  },
-  {
-    "Date": "2026-12-30",
-    "Start_Time": "01:00",
-    "End_Time": "04:00",
-    "League": "Premier League",
-    "Matchup": "Tottenham Hotspur - Brighton & Hove Albion",
-    "Services": [
-      "Peacock",
-      "NBCSN Extra",
-      "DAZN Canada"
-    ]
-  },
-  {
-    "Date": "2026-12-30",
-    "Start_Time": "01:00",
-    "End_Time": "04:00",
-    "League": "Premier League",
     "Matchup": "Tottenham Hotspur vs Brighton",
     "Services": [
       "Arena Cloud TV",
@@ -277,6 +253,7 @@
     "Matchup": "Crystal Palace - AFC Bournemouth",
     "Services": [
       "Peacock",
+      "NBCSN Extra",
       "DAZN Canada"
     ]
   },
@@ -288,6 +265,7 @@
     "Matchup": "Fulham - Arsenal FC",
     "Services": [
       "Peacock",
+      "NBCSN Extra",
       "DAZN Canada"
     ]
   },
@@ -299,6 +277,7 @@
     "Matchup": "Newcastle United - Nottingham Forest",
     "Services": [
       "Peacock",
+      "NBCSN Extra",
       "DAZN Canada"
     ]
   },
@@ -534,6 +513,7 @@
     "Matchup": "Ipswich Town - Chelsea",
     "Services": [
       "Peacock",
+      "NBCSN Extra",
       "DAZN Canada"
     ]
   },
