@@ -31,6 +31,7 @@ ALLOWED_LEAGUES = [
     "Women's T20",
     "Test Match Cricket",
     "Big Bash League",
+    "One Day International",
 ]
 
 TIME_RANGE_HOURS_BEFORE = 6
