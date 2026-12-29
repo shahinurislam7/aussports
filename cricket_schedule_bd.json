@@ -53,6 +53,14 @@
   },
   {
     "Date": "2026-12-30",
+    "Start_Time": "04:30",
+    "End_Time": "09:00",
+    "League": "Women's T20 Super Smash",
+    "Matchup": "Canterbury Magicians vs Auckland Hearts",
+    "Services": []
+  },
+  {
+    "Date": "2026-12-30",
     "Start_Time": "05:00",
     "End_Time": "13:30",
     "League": "Test Match Cricket",
@@ -62,6 +70,22 @@
       "HBO Max",
       "TNT Sports 1"
     ]
+  },
+  {
+    "Date": "2026-12-30",
+    "Start_Time": "05:00",
+    "End_Time": "09:30",
+    "League": "Women's T20 Super Smash",
+    "Matchup": "Otago Sparks vs Wellington Blaze",
+    "Services": []
+  },
+  {
+    "Date": "2026-12-30",
+    "Start_Time": "06:30",
+    "End_Time": "11:00",
+    "League": "Women's T20 Super Smash",
+    "Matchup": "Northern Brave Women vs Central Hinds",
+    "Services": []
   },
   {
     "Date": "2026-12-30",
@@ -164,6 +188,30 @@
   },
   {
     "Date": "2027-01-02",
+    "Start_Time": "04:30",
+    "End_Time": "09:00",
+    "League": "Women's T20 Super Smash",
+    "Matchup": "Central Hinds vs Canterbury Magicians",
+    "Services": []
+  },
+  {
+    "Date": "2027-01-02",
+    "Start_Time": "04:30",
+    "End_Time": "09:00",
+    "League": "Women's T20 Super Smash",
+    "Matchup": "Northern Brave Women vs Auckland Hearts",
+    "Services": []
+  },
+  {
+    "Date": "2027-01-02",
+    "Start_Time": "05:00",
+    "End_Time": "09:30",
+    "League": "Women's T20 Super Smash",
+    "Matchup": "Wellington Blaze vs Otago Sparks",
+    "Services": []
+  },
+  {
+    "Date": "2027-01-02",
     "Start_Time": "13:45",
     "End_Time": "18:15",
     "League": "Big Bash League",
@@ -211,6 +259,14 @@
   },
   {
     "Date": "2027-01-04",
+    "Start_Time": "03:30",
+    "End_Time": "08:00",
+    "League": "Women's T20 Super Smash",
+    "Matchup": "Wellington Blaze vs Northern Brave Women",
+    "Services": []
+  },
+  {
+    "Date": "2027-01-04",
     "Start_Time": "05:00",
     "End_Time": "13:30",
     "League": "Test Match Cricket",
@@ -220,6 +276,22 @@
       "HBO Max",
       "TNT Sports 1"
     ]
+  },
+  {
+    "Date": "2027-01-04",
+    "Start_Time": "05:10",
+    "End_Time": "09:40",
+    "League": "Women's T20 Super Smash",
+    "Matchup": "Auckland Hearts vs Central Hinds",
+    "Services": []
+  },
+  {
+    "Date": "2027-01-04",
+    "Start_Time": "06:30",
+    "End_Time": "11:00",
+    "League": "Women's T20 Super Smash",
+    "Matchup": "Canterbury Magicians vs Otago Sparks",
+    "Services": []
   },
   {
     "Date": "2027-01-04",
