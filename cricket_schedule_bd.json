@@ -1,6 +1,22 @@
 [
   {
     "Date": "2026-12-30",
+    "Start_Time": "08:50",
+    "End_Time": "13:20",
+    "League": "Super Smash T20 League",
+    "Matchup": "Otago Volts vs Wellington Firebirds",
+    "Services": []
+  },
+  {
+    "Date": "2026-12-30",
+    "Start_Time": "10:15",
+    "End_Time": "14:45",
+    "League": "Super Smash T20 League",
+    "Matchup": "Northern Brave vs Central Stags",
+    "Services": []
+  },
+  {
+    "Date": "2026-12-30",
     "Start_Time": "13:30",
     "End_Time": "22:00",
     "League": "Test Match Cricket",
@@ -146,6 +162,58 @@
   },
   {
     "Date": "2027-01-02",
+    "Start_Time": "05:00",
+    "End_Time": "09:30",
+    "League": "Women's Super Smash",
+    "Matchup": "Wellington Women vs Otago Women",
+    "Services": [
+      "Wellington Women",
+      "Otago Women",
+      "SONY LIV SONY TEN 1",
+      "SONY LIV",
+      "SONY TEN 1"
+    ]
+  },
+  {
+    "Date": "2027-01-02",
+    "Start_Time": "08:15",
+    "End_Time": "12:45",
+    "League": "Super Smash T20 League",
+    "Matchup": "Central Stags vs Canterbury Kings",
+    "Services": []
+  },
+  {
+    "Date": "2027-01-02",
+    "Start_Time": "08:15",
+    "End_Time": "12:45",
+    "League": "Super Smash T20 League",
+    "Matchup": "Northern Brave vs Auckland Aces",
+    "Services": []
+  },
+  {
+    "Date": "2027-01-02",
+    "Start_Time": "08:45",
+    "End_Time": "13:15",
+    "League": "Super Smash T20 League",
+    "Matchup": "Wellington Firebirds vs Otago Volts",
+    "Services": []
+  },
+  {
+    "Date": "2027-01-02",
+    "Start_Time": "08:45",
+    "End_Time": "13:15",
+    "League": "Super Smash",
+    "Matchup": "Wellington vs Otago",
+    "Services": [
+      "Wellington",
+      "Otago",
+      "SONY LIV SONY TEN 1",
+      "SONY LIV",
+      "SONY TEN 1"
+    ]
+  },
+  {
+    "Date": "2027-01-02",
     "Start_Time": "13:45",
     "End_Time": "18:15",
     "League": "Big Bash League",
@@ -183,6 +251,18 @@
     ]
   },
   {
+    "Date": "2027-01-03",
+    "Start_Time": "14:00",
+    "End_Time": "22:30",
+    "League": "One Day International",
+    "Matchup": "India vs Zimbabwe",
+    "Services": [
+      "TNT Sports",
+      "HBO Max",
+      "TNT Sports 2"
+    ]
+  },
+  {
     "Date": "2027-01-04",
     "Start_Time": "03:30",
     "End_Time": "08:00",
@@ -216,6 +296,30 @@
     "End_Time": "11:00",
     "League": "Women's T20 Super Smash",
     "Matchup": "Canterbury Magicians vs Otago Sparks",
+    "Services": []
+  },
+  {
+    "Date": "2027-01-04",
+    "Start_Time": "07:30",
+    "End_Time": "12:00",
+    "League": "Super Smash T20 League",
+    "Matchup": "Wellington Firebirds vs Northern Brave",
+    "Services": []
+  },
+  {
+    "Date": "2027-01-04",
+    "Start_Time": "08:55",
+    "End_Time": "13:25",
+    "League": "Super Smash T20 League",
+    "Matchup": "Auckland Aces vs Central Stags",
+    "Services": []
+  },
+  {
+    "Date": "2027-01-04",
+    "Start_Time": "10:15",
+    "End_Time": "14:45",
+    "League": "Super Smash T20 League",
+    "Matchup": "Canterbury Kings vs Otago Volts",
     "Services": []
   },
   {
