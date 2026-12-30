@@ -1,26 +1,6 @@
 [
   {
     "Date": "2026-12-30",
-    "Start_Time": "05:00",
-    "End_Time": "13:30",
-    "League": "Test Match Cricket",
-    "Matchup": "Australia vs New Zealand",
-    "Services": [
-      "TNT Sports",
-      "HBO Max",
-      "TNT Sports 1"
-    ]
-  },
-  {
-    "Date": "2026-12-30",
-    "Start_Time": "06:30",
-    "End_Time": "11:00",
-    "League": "Women's T20 Super Smash",
-    "Matchup": "Northern Brave Women vs Central Hinds",
-    "Services": []
-  },
-  {
-    "Date": "2026-12-30",
     "Start_Time": "13:30",
     "End_Time": "22:00",
     "League": "Test Match Cricket",
@@ -50,7 +30,27 @@
     "Services": [
       "Perth Scorchers",
       "Sydney Thunder",
-      "EUROSPORT INDIA"
+      "EUROSPORT INDIA",
+      "South Africa",
+      "India",
+      "JioHotstar",
+      "STAR SPORTS 1",
+      "DD SPORTS",
+      "STAR SP. 1 HINDI",
+      "Star Sports 1 Hindi",
+      "TATA PLAY 4K",
+      "Adelaide Strikers",
+      "Melbourne Stars",
+      "Melbourne Renegades",
+      "Sydney Sixers",
+      "Wellington Women",
+      "Otago Women",
+      "SONY LIV SONY TEN 1",
+      "SONY LIV",
+      "SONY TEN 1",
+      "Wellington",
+      "Otago",
+      "Brisbane Heat"
     ]
   },
   {
@@ -247,6 +247,9 @@
     "League": "Big Bash League",
     "Matchup": "Perth Scorchers vs Brisbane Heat",
     "Services": [
+      "Perth Scorchers",
+      "Brisbane Heat",
+      "EUROSPORT INDIA",
       "Sky Sports+"
     ]
   },
