@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Live Cricket Scraper (WherestheMatch + TVSports.in + Team & League Whitelist)
+Live Cricket Scraper (WherestheMatch + TVSports.in + Stateful JSON Persistence)
 Sources:
   1. https://www.wheresthematch.com/live-cricket-on-tv/ (Europe/London -> Asia/Dhaka)
   2. https://www.tvsports.in/sport/cricket (Asia/Dhaka)
@@ -31,7 +31,6 @@ ALLOWED_LEAGUES = [
     "Women's T20",
     "Test Match Cricket",
     "Big Bash League",
-    "One Day International",
 ]
 
 TIME_RANGE_HOURS_BEFORE = 6
@@ -187,6 +186,49 @@ def is_within_range(bd_dt: datetime, ref_bd_dt: datetime, is_test: bool = False)
     return start <= bd_dt <= end
 
 
+def match_identity_key(matchup: str, date_str: str) -> tuple:
+    return (normalize_matchup(matchup).lower(), (date_str or "").strip())
+
+
+def parse_end_dt_bd(date_str: str, start_time_str: str, end_time_str: str):
+    try:
+        start_dt = BANGLADESH_TZ.localize(
+            datetime.strptime(f"{date_str} {start_time_str}", "%Y-%m-%d %H:%M")
+        )
+        end_dt = BANGLADESH_TZ.localize(
+            datetime.strptime(f"{date_str} {end_time_str}", "%Y-%m-%d %H:%M")
+        )
+        if end_dt <= start_dt:
+            end_dt += timedelta(days=1)
+        return start_dt, end_dt
+    except Exception:
+        return None, None
+
+
+def load_existing_schedule(path: str) -> list[dict]:
+    try:
+        with open(path, "r", encoding="utf-8") as f:
+            data = json.load(f)
+            if isinstance(data, list):
+                return [x for x in data if isinstance(x, dict)]
+    except FileNotFoundError:
+        pass
+    except Exception as e:
+        print(f"⚠️ Could not load existing {path}: {e}")
+    return []
+
+
+def merge_services(old_services: list[str], new_services: list[str]) -> list[str]:
+    merged = []
+    seen = set()
+    for s in (new_services or []) + (old_services or []):
+        sc = clean_space(str(s))
+        if sc and sc.lower() not in seen:
+            seen.add(sc.lower())
+            merged.append(sc)
+    return merged
+
+
 def add_record_to_map(
     unique_matches: dict,
     bd_kickoff_dt: datetime,
@@ -217,13 +259,7 @@ def add_record_to_map(
         norm_matchup.lower(),
     )
 
-    clean_services = []
-    seen_svc = set()
-    for s in services or []:
-        sc = clean_space(str(s))
-        if sc and sc.lower() not in seen_svc:
-            seen_svc.add(sc.lower())
-            clean_services.append(sc)
+    clean_services = merge_services([], services)
 
     if dedup_key not in unique_matches:
         unique_matches[dedup_key] = {
@@ -235,18 +271,13 @@ def add_record_to_map(
             "Services": clean_services,
         }
     else:
-        existing = {x.lower() for x in unique_matches[dedup_key]["Services"]}
-        for sc in clean_services:
-            if sc.lower() not in existing:
-                existing.add(sc.lower())
-                unique_matches[dedup_key]["Services"].append(sc)
+        unique_matches[dedup_key]["Services"] = merge_services(
+            unique_matches[dedup_key]["Services"],
+            clean_services,
+        )
 
 
 def include_today_test_session(unique_matches: dict, ref_bd_now: datetime):
-    """
-    When a Test match's next listed BD kickoff rolls past midnight (e.g. 23:30 UK -> 05:30 BD next day),
-    keep an active today-session entry if one isn't already present for today's window.
-    """
     today_str = ref_bd_now.strftime("%Y-%m-%d")
     for entry in list(unique_matches.values()):
         league_low = (entry.get("League") or "").lower()
@@ -274,6 +305,97 @@ def include_today_test_session(unique_matches: dict, ref_bd_now: datetime):
                         "Date": today_str,
                         "Services": list(entry["Services"]),
                     }
+
+
+def apply_persistence_rules(
+    existing_items: list[dict],
+    scraped_items: list[dict],
+    ref_bd_now: datetime,
+) -> list[dict]:
+    """
+    - Keeps existing matches untouched until End_Time (BD) even if missing from website.
+    - Updates Services when website changes/adds channels (keeps old Services if live & empty).
+    - After End_Time: removes if missing from website; keeps if still present on website.
+    """
+    scraped_by_id: dict[tuple, dict] = {}
+    scraped_by_matchup: dict[str, dict] = {}
+    for item in scraped_items:
+        m_norm = normalize_matchup(item.get("Matchup", "")).lower()
+        d_str = (item.get("Date") or "").strip()
+        if m_norm:
+            scraped_by_id[(m_norm, d_str)] = item
+            scraped_by_matchup.setdefault(m_norm, item)
+
+    result_by_id: dict[tuple, dict] = {}
+
+    for old in existing_items:
+        m_norm = normalize_matchup(old.get("Matchup", "")).lower()
+        d_str = (old.get("Date") or "").strip()
+        if not m_norm or not is_league_allowed(old.get("League", "")):
+            continue
+
+        start_dt, end_dt = parse_end_dt_bd(
+            d_str,
+            old.get("Start_Time", ""),
+            old.get("End_Time", ""),
+        )
+        is_ongoing = bool(start_dt and end_dt and start_dt <= ref_bd_now <= end_dt)
+        is_finished = bool(end_dt and ref_bd_now > end_dt)
+
+        web_match = scraped_by_id.get((m_norm, d_str))
+        if web_match is None and is_ongoing:
+            web_match = scraped_by_matchup.get(m_norm)
+
+        old_services = merge_services([], old.get("Services") or [])
+
+        if web_match is not None:
+            web_services = merge_services([], web_match.get("Services") or [])
+            if is_ongoing:
+                # Match is live: lock Date/Start_Time/End_Time/League/Matchup, update Services
+                updated_services = web_services if web_services else old_services
+                updated = {
+                    **old,
+                    "Services": updated_services,
+                }
+            elif not is_finished:
+                # Upcoming: keep locked timing if already entered, refresh Services if changed
+                updated = {
+                    **old,
+                    "Services": web_services if web_services else old_services,
+                }
+            else:
+                # Past End_Time, still listed on website -> keep & sync Services
+                updated = {
+                    **old,
+                    "Services": web_services if web_services else old_services,
+                }
+            result_by_id[(m_norm, d_str)] = updated
+        else:
+            # Not present on website right now
+            if not is_finished:
+                # Before End_Time (including live match) -> keep untouched
+                result_by_id[(m_norm, d_str)] = {
+                    **old,
+                    "Services": old_services,
+                }
+            # After End_Time and NOT on website -> drop it
+
+    # Add brand-new matches from website
+    for item in scraped_items:
+        m_norm = normalize_matchup(item.get("Matchup", "")).lower()
+        d_str = (item.get("Date") or "").strip()
+        key = (m_norm, d_str)
+        if key not in result_by_id:
+            result_by_id[key] = {
+                "Date": d_str,
+                "Start_Time": item.get("Start_Time", ""),
+                "End_Time": item.get("End_Time", ""),
+                "League": item.get("League", "Cricket"),
+                "Matchup": normalize_matchup(item.get("Matchup", "")),
+                "Services": merge_services([], item.get("Services") or []),
+            }
+
+    return sorted(result_by_id.values(), key=lambda x: (x["Date"], x["Start_Time"]))
 
 
 # ==================== DOM EXTRACTORS ====================
@@ -624,7 +746,9 @@ async def scrape_cricket_all():
 
     include_today_test_session(unique_matches, ref_bd_now)
 
-    final_list = sorted(unique_matches.values(), key=lambda x: (x["Date"], x["Start_Time"]))
+    scraped_list = sorted(unique_matches.values(), key=lambda x: (x["Date"], x["Start_Time"]))
+    existing_list = load_existing_schedule(OUTPUT_FILE)
+    final_list = apply_persistence_rules(existing_list, scraped_list, ref_bd_now)
 
     with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
         json.dump(final_list, f, indent=2, ensure_ascii=False)
@@ -636,4 +760,4 @@ async def scrape_cricket_all():
 
 
 if __name__ == "__main__":
-    asyncio.run(scrape_cricket_all())
+    asyncio.run(scrape_cricket_all()) 
