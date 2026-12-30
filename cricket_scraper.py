@@ -31,8 +31,6 @@ ALLOWED_LEAGUES = [
     "Women's T20",
     "Test Match Cricket",
     "Big Bash League",
-    "Super Smash",
-    "Women's Super Smash",
     "One Day International",
 ]
 
