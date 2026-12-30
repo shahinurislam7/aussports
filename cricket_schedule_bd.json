@@ -88,12 +88,12 @@
     "League": "Big Bash League",
     "Matchup": "Adelaide Strikers vs Melbourne Stars",
     "Services": [
-      "Sky Sports Cricket",
-      "Sky Sports Main Event",
-      "Sky Sports Ultra HDR",
       "Adelaide Strikers",
       "Melbourne Stars",
-      "EUROSPORT INDIA"
+      "EUROSPORT INDIA",
+      "Sky Sports Cricket",
+      "Sky Sports Main Event",
+      "Sky Sports Ultra HDR"
     ]
   },
   {
@@ -103,10 +103,10 @@
     "League": "Big Bash League",
     "Matchup": "Melbourne Renegades vs Sydney Sixers",
     "Services": [
-      "Sky Sports Cricket",
       "Melbourne Renegades",
       "Sydney Sixers",
-      "EUROSPORT INDIA"
+      "EUROSPORT INDIA",
+      "Sky Sports Cricket"
     ]
   },
   {
@@ -151,10 +151,10 @@
     "League": "Big Bash League",
     "Matchup": "Sydney Thunder vs Perth Scorchers",
     "Services": [
-      "Sky Sports Cricket",
       "Sydney Thunder",
       "Perth Scorchers",
-      "EUROSPORT INDIA"
+      "EUROSPORT INDIA",
+      "Sky Sports Cricket"
     ]
   },
   {
@@ -164,6 +164,9 @@
     "League": "Big Bash League",
     "Matchup": "Sydney Sixers vs Adelaide Strikers",
     "Services": [
+      "Sydney Sixers",
+      "Adelaide Strikers",
+      "EUROSPORT INDIA",
       "Sky Sports+"
     ]
   },
@@ -177,18 +180,6 @@
       "Sky Sports Cricket",
       "Sky Sports Main Event",
       "Sky Sports Ultra HDR"
-    ]
-  },
-  {
-    "Date": "2027-01-03",
-    "Start_Time": "14:00",
-    "End_Time": "22:30",
-    "League": "One Day International",
-    "Matchup": "India vs Zimbabwe",
-    "Services": [
-      "TNT Sports",
-      "HBO Max",
-      "TNT Sports 2"
     ]
   },
   {
