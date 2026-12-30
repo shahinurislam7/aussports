@@ -1,34 +1,6 @@
 [
   {
     "Date": "2026-12-30",
-    "Start_Time": "04:30",
-    "End_Time": "09:00",
-    "League": "Women's T20 Super Smash",
-    "Matchup": "Canterbury Magicians vs Auckland Hearts",
-    "Services": []
-  },
-  {
-    "Date": "2026-12-30",
-    "Start_Time": "05:00",
-    "End_Time": "13:30",
-    "League": "Test Match Cricket",
-    "Matchup": "Australia vs New Zealand",
-    "Services": [
-      "TNT Sports",
-      "HBO Max",
-      "TNT Sports 1"
-    ]
-  },
-  {
-    "Date": "2026-12-30",
-    "Start_Time": "05:00",
-    "End_Time": "09:30",
-    "League": "Women's T20 Super Smash",
-    "Matchup": "Otago Sparks vs Wellington Blaze",
-    "Services": []
-  },
-  {
-    "Date": "2026-12-30",
     "Start_Time": "06:30",
     "End_Time": "11:00",
     "League": "Women's T20 Super Smash",
@@ -180,10 +152,7 @@
     "League": "Big Bash League",
     "Matchup": "Sydney Sixers vs Adelaide Strikers",
     "Services": [
-      "Sky Sports+",
-      "Sydney Sixers",
-      "Adelaide Strikers",
-      "EUROSPORT INDIA"
+      "Sky Sports+"
     ]
   },
   {
@@ -280,6 +249,40 @@
   },
   {
     "Date": "2027-01-05",
+    "Start_Time": "05:00",
+    "End_Time": "13:30",
+    "League": "Test Match Cricket",
+    "Matchup": "Australia vs New Zealand",
+    "Services": [
+      "TNT Sports",
+      "HBO Max",
+      "TNT Sports 1"
+    ]
+  },
+  {
+    "Date": "2027-01-05",
+    "Start_Time": "13:45",
+    "End_Time": "18:15",
+    "League": "Big Bash League",
+    "Matchup": "Hobart Hurricanes vs Sydney",
+    "Services": [
+      "Sky Sports+"
+    ]
+  },
+  {
+    "Date": "2027-01-05",
+    "Start_Time": "14:00",
+    "End_Time": "22:30",
+    "League": "Test Match Cricket",
+    "Matchup": "South Africa vs England",
+    "Services": [
+      "Sky Sports Cricket",
+      "Sky Sports Main Event",
+      "Sky Sports Ultra HDR"
+    ]
+  },
+  {
+    "Date": "2027-01-06",
     "Start_Time": "05:00",
     "End_Time": "13:30",
     "League": "Test Match Cricket",
