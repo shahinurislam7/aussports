@@ -4,54 +4,6 @@
     "Start_Time": "01:00",
     "End_Time": "04:00",
     "League": "Premier League",
-    "Matchup": "Coventry City - Brentford",
-    "Services": [
-      "Peacock",
-      "NBCSN Extra",
-      "DAZN Canada"
-    ]
-  },
-  {
-    "Date": "2026-12-31",
-    "Start_Time": "01:00",
-    "End_Time": "04:00",
-    "League": "Premier League",
-    "Matchup": "Crystal Palace - AFC Bournemouth",
-    "Services": [
-      "Peacock",
-      "NBCSN Extra",
-      "DAZN Canada"
-    ]
-  },
-  {
-    "Date": "2026-12-31",
-    "Start_Time": "01:00",
-    "End_Time": "04:00",
-    "League": "Premier League",
-    "Matchup": "Fulham - Arsenal FC",
-    "Services": [
-      "Peacock",
-      "NBCSN Extra",
-      "DAZN Canada"
-    ]
-  },
-  {
-    "Date": "2026-12-31",
-    "Start_Time": "01:00",
-    "End_Time": "04:00",
-    "League": "Premier League",
-    "Matchup": "Newcastle United - Nottingham Forest",
-    "Services": [
-      "Peacock",
-      "NBCSN Extra",
-      "DAZN Canada"
-    ]
-  },
-  {
-    "Date": "2026-12-31",
-    "Start_Time": "01:00",
-    "End_Time": "04:00",
-    "League": "Premier League",
     "Matchup": "Coventry City vs Brentford",
     "Services": [
       "Arena Cloud TV",
