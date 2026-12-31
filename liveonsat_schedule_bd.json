@@ -1,36 +1,5 @@
 [
   {
-    "Date": "2026-12-31",
-    "Start_Time": "22:30",
-    "End_Time": "01:30",
-    "League": "Saudi Pro League",
-    "Matchup": "Al Ittihad vs Al Taawoun",
-    "Services": [
-      "Azam Sports 5 HD",
-      "DAZN Deutsch",
-      "DAZN France",
-      "Fox Deportes USA",
-      "Fox Soccer Plus USA",
-      "HT Spor Türkiye HD",
-      "M+ #Vamos Bar 1",
-      "M+ Liga de Campeones HD",
-      "M+ Vamos 1 España HD",
-      "New World Sport 1 Mauritius",
-      "OneFootball",
-      "Prima Sport RO 1 HD",
-      "Sport TV1 Portugal HD",
-      "SportKlub 1 Hrvatska HD",
-      "SportKlub 1 Slovenija HD",
-      "SporTV Brazil HD",
-      "Sporty TV Africa HD",
-      "SPOTV Malaysia HD",
-      "Spíler 1 TV Hungary HD",
-      "SuperSport ESPN HD",
-      "Thmanyah 1 HD",
-      "Thmanyah KSA"
-    ]
-  },
-  {
     "Date": "2027-01-01",
     "Start_Time": "18:20",
     "End_Time": "21:20",
