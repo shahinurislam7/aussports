@@ -244,5 +244,75 @@
       "HBO Max",
       "TNT Sports 1"
     ]
+  },
+  {
+    "Date": "2027-01-06",
+    "Start_Time": "13:45",
+    "End_Time": "18:15",
+    "League": "Big Bash League",
+    "Matchup": "Adelaide Strikers vs Melbourne Renegades",
+    "Services": [
+      "Sky Sports+"
+    ]
+  },
+  {
+    "Date": "2027-01-06",
+    "Start_Time": "14:00",
+    "End_Time": "22:30",
+    "League": "Test Match Cricket",
+    "Matchup": "South Africa vs England",
+    "Services": [
+      "Sky Sports Cricket",
+      "Sky Sports Main Event",
+      "Sky Sports Ultra HDR"
+    ]
+  },
+  {
+    "Date": "2027-01-06",
+    "Start_Time": "14:00",
+    "End_Time": "22:30",
+    "League": "One Day International",
+    "Matchup": "India vs Zimbabwe",
+    "Services": [
+      "TNT Sports",
+      "HBO Max",
+      "TNT Sports 2"
+    ]
+  },
+  {
+    "Date": "2027-01-07",
+    "Start_Time": "04:30",
+    "End_Time": "09:00",
+    "League": "Women's T20 Super Smash",
+    "Matchup": "Canterbury Magicians vs Northern Brave Women",
+    "Services": []
+  },
+  {
+    "Date": "2027-01-07",
+    "Start_Time": "05:00",
+    "End_Time": "13:30",
+    "League": "Test Match Cricket",
+    "Matchup": "Australia vs New Zealand",
+    "Services": [
+      "TNT Sports",
+      "HBO Max",
+      "TNT Sports 1"
+    ]
+  },
+  {
+    "Date": "2027-01-07",
+    "Start_Time": "05:00",
+    "End_Time": "09:30",
+    "League": "Women's T20 Super Smash",
+    "Matchup": "Otago Sparks vs Auckland Hearts",
+    "Services": []
+  },
+  {
+    "Date": "2027-01-07",
+    "Start_Time": "05:00",
+    "End_Time": "09:30",
+    "League": "Women's T20 Super Smash",
+    "Matchup": "Wellington Blaze vs Central Hinds",
+    "Services": []
   }
 ]
