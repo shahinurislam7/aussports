@@ -279,6 +279,44 @@
   },
   {
     "Date": "2027-01-02",
+    "Start_Time": "06:30",
+    "End_Time": "09:30",
+    "League": "Serie A",
+    "Matchup": "Fiorentina - Lazio",
+    "Services": [
+      "Paramount+",
+      "NBC Universo",
+      "DAZN Canada"
+    ]
+  },
+  {
+    "Date": "2027-01-02",
+    "Start_Time": "09:30",
+    "End_Time": "12:30",
+    "League": "Serie A",
+    "Matchup": "Roma - Frosinone",
+    "Services": [
+      "Paramount+",
+      "Telemundo",
+      "TLN",
+      "DAZN Canada"
+    ]
+  },
+  {
+    "Date": "2027-01-02",
+    "Start_Time": "12:15",
+    "End_Time": "15:15",
+    "League": "Serie A",
+    "Matchup": "Monza - AC Milan",
+    "Services": [
+      "Paramount+",
+      "Telemundo",
+      "TLN",
+      "DAZN Canada"
+    ]
+  },
+  {
+    "Date": "2027-01-02",
     "Start_Time": "18:00",
     "End_Time": "21:00",
     "League": "Premier League",
@@ -412,18 +450,6 @@
       "TV2 Sport Premium HD",
       "ViaPlay Norge HD",
       "Ziggo Sport 1 HD"
-    ]
-  },
-  {
-    "Date": "2027-01-02",
-    "Start_Time": "19:30",
-    "End_Time": "22:30",
-    "League": "Serie A",
-    "Matchup": "Fiorentina - Lazio",
-    "Services": [
-      "Paramount+",
-      "NBC Universo",
-      "DAZN Canada"
     ]
   },
   {
@@ -841,19 +867,6 @@
     "Start_Time": "22:30",
     "End_Time": "01:30",
     "League": "Serie A",
-    "Matchup": "Roma - Frosinone",
-    "Services": [
-      "Paramount+",
-      "Telemundo",
-      "TLN",
-      "DAZN Canada"
-    ]
-  },
-  {
-    "Date": "2027-01-02",
-    "Start_Time": "22:30",
-    "End_Time": "01:30",
-    "League": "Serie A",
     "Matchup": "Roma vs Frosinone",
     "Services": [
       "Arena Premium 2 BiH HD",
@@ -1037,19 +1050,6 @@
     "Start_Time": "01:15",
     "End_Time": "04:15",
     "League": "Serie A",
-    "Matchup": "Monza - AC Milan",
-    "Services": [
-      "Paramount+",
-      "Telemundo",
-      "TLN",
-      "DAZN Canada"
-    ]
-  },
-  {
-    "Date": "2027-01-03",
-    "Start_Time": "01:15",
-    "End_Time": "04:15",
-    "League": "Serie A",
     "Matchup": "Monza vs AC Milan",
     "Services": [
       "Arena Premium 1 Slovenija",
@@ -1155,6 +1155,30 @@
       "TV2 Play Norge",
       "ViaPlay Norge HD",
       "Ziggo Sport 1 HD"
+    ]
+  },
+  {
+    "Date": "2027-01-03",
+    "Start_Time": "06:30",
+    "End_Time": "09:30",
+    "League": "Serie A",
+    "Matchup": "Udinese - Atalanta",
+    "Services": [
+      "Paramount+",
+      "CBSSN",
+      "DAZN Canada"
+    ]
+  },
+  {
+    "Date": "2027-01-03",
+    "Start_Time": "09:30",
+    "End_Time": "12:30",
+    "League": "Serie A",
+    "Matchup": "Parma - Napoli",
+    "Services": [
+      "Paramount+",
+      "NBC Universo",
+      "DAZN Canada"
     ]
   }
 ]
