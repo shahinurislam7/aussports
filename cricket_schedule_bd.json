@@ -1,16 +1,6 @@
 [
   {
     "Date": "2027-01-01",
-    "Start_Time": "10:30",
-    "End_Time": "15:00",
-    "League": "Big Bash League",
-    "Matchup": "Melbourne Renegades vs Sydney Sixers",
-    "Services": [
-      "Sky Sports Cricket"
-    ]
-  },
-  {
-    "Date": "2027-01-01",
     "Start_Time": "13:45",
     "End_Time": "18:15",
     "League": "Big Bash League",
@@ -96,6 +86,7 @@
       "STAR SPORTS 2 HINDI",
       "TATA PLAY 4K",
       "STAR SPORTS 2 TAMIL",
+      "SHOW MORE",
       "TNT Sports",
       "HBO Max",
       "TNT Sports 2"
@@ -249,10 +240,11 @@
     "Services": [
       "India",
       "Zimbabwe",
-      "JIOHOTSTAR STAR SPORTS 2 TATA PLAY 4K",
       "JioHotstar",
       "STAR SPORTS 2",
+      "STAR SPORTS 2 HINDI",
       "TATA PLAY 4K",
+      "STAR SPORTS 2 TAMIL",
       "TNT Sports",
       "HBO Max",
       "TNT Sports 2"
