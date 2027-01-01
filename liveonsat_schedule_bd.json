@@ -800,6 +800,19 @@
     "Start_Time": "21:30",
     "End_Time": "00:30",
     "League": "Ligue 1",
+    "Matchup": "Brest - Olympique Marseille",
+    "Services": [
+      "beIN USA",
+      "beIN USA Espanol",
+      "beIN Canada",
+      "beIN Canada Espanol"
+    ]
+  },
+  {
+    "Date": "2027-01-02",
+    "Start_Time": "21:30",
+    "End_Time": "00:30",
+    "League": "Ligue 1",
     "Matchup": "Brest vs Marseille",
     "Services": [
       "Arena Premium 4 BiH HD",
@@ -1825,6 +1838,17 @@
       "Telemundo",
       "TLN",
       "DAZN Canada"
+    ]
+  },
+  {
+    "Date": "2027-01-04",
+    "Start_Time": "01:15",
+    "End_Time": "04:15",
+    "League": "Ligue 1",
+    "Matchup": "Lens - PSG",
+    "Services": [
+      "beIN USA",
+      "beIN Canada"
     ]
   },
   {
