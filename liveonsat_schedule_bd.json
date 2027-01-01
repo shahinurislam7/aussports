@@ -68,9 +68,11 @@
       "New World Sport 1 Mauritius",
       "Okko Futbol HD",
       "Okko Prime Sport HD",
+      "Persiana Sport HD",
       "Polsat Sport 3 HD",
       "Prima Sport RO 1 HD",
       "S Sport+ Streaming",
+      "Setanta Sports 1 Georgia HD",
       "Setanta Sports 2 Baltic",
       "Setanta Sports 2 Eurasia HD",
       "Sport TV1 Portugal HD",
@@ -95,6 +97,7 @@
     "League": "English Championship",
     "Matchup": "Burnley vs Sheffield United",
     "Services": [
+      "Arena M1 Premium MKD HD",
       "Arena Premium 1 Srbija HD",
       "Arena Sport 1 BiH HD",
       "Arena Sport 1 Hrvatska HD",
@@ -108,6 +111,7 @@
       "Magenta Hellas Sport 1 HD",
       "Nova Sport 4 Czech HD",
       "Paramount+ USA",
+      "Persiana Sports 3 HD",
       "S Sport+ Streaming",
       "Setanta Sports 1 Baltic",
       "Sky Go UK",
@@ -157,6 +161,7 @@
     "Matchup": "Leeds United vs Everton",
     "Services": [
       "Arena Cloud TV",
+      "Arena M1 Premium MKD HD",
       "Arena Premium 1 Srbija HD",
       "Arena Sport 1 BiH HD",
       "Arena Sport 1 Hrvatska HD",
@@ -190,9 +195,12 @@
       "Monomax Streaming",
       "Nova Sports Premier League HD",
       "NOW Premier League HK 1",
+      "Persiana Sports 2 HD",
       "Play Sports 1 Belgium",
       "Premier League+",
+      "Premier Sports 2 Mongolia HD",
       "Setanta Sports 1 Eurasia HD",
+      "Setanta Sports 1 Georgia HD",
       "Sky Go UK",
       "Sky Sport 1 Austria HD",
       "Sky Sport 8 NZ HD",
@@ -1367,7 +1375,9 @@
     "League": "Premier League",
     "Matchup": "Chelsea - Newcastle United",
     "Services": [
+      "Sling TV",
       "NBC Universo",
+      "USA Network",
       "DAZN Canada"
     ]
   },
