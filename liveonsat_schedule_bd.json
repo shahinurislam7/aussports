@@ -314,6 +314,16 @@
   },
   {
     "Date": "2027-01-02",
+    "Start_Time": "18:25",
+    "End_Time": "21:25",
+    "League": "Saudi Pro League",
+    "Matchup": "Dubai United vs Al Ain",
+    "Services": [
+      "Thriller TV+"
+    ]
+  },
+  {
+    "Date": "2027-01-02",
     "Start_Time": "18:30",
     "End_Time": "21:30",
     "League": "La Liga",
@@ -369,6 +379,16 @@
   },
   {
     "Date": "2027-01-02",
+    "Start_Time": "19:00",
+    "End_Time": "22:00",
+    "League": "Saudi Pro League",
+    "Matchup": "Al Faisaly vs Al Riyadh",
+    "Services": [
+      "Thmanyah KSA"
+    ]
+  },
+  {
+    "Date": "2027-01-02",
     "Start_Time": "19:30",
     "End_Time": "22:30",
     "League": "Serie A",
@@ -405,6 +425,7 @@
       "Digi Sport 1 Romania HD",
       "Eleven Sports 2 Polska HD",
       "Fast Sports",
+      "LaLiga TV Bar 4",
       "Magenta Hellas Sport 1 HD",
       "MATCH! Futbol 1 HD",
       "MAX Sport 3 Bulgaria HD",
@@ -425,6 +446,16 @@
       "TV4 Play Sverige",
       "VG+ Sport Norge",
       "Ziggo Sport 2"
+    ]
+  },
+  {
+    "Date": "2027-01-02",
+    "Start_Time": "20:25",
+    "End_Time": "23:25",
+    "League": "Saudi Pro League",
+    "Matchup": "Al Diriyah vs Al Shabab",
+    "Services": [
+      "Thmanyah KSA"
     ]
   },
   {
@@ -752,6 +783,20 @@
   },
   {
     "Date": "2027-01-02",
+    "Start_Time": "20:45",
+    "End_Time": "23:45",
+    "League": "La Liga",
+    "Matchup": "Girona vs Sabadell",
+    "Services": [
+      "DAZN España",
+      "DAZN Norge",
+      "DAZN Sverige",
+      "LaLiga Hypermotion HD",
+      "LaLiga TV Bar 2"
+    ]
+  },
+  {
+    "Date": "2027-01-02",
     "Start_Time": "21:30",
     "End_Time": "00:30",
     "League": "Ligue 1",
@@ -774,6 +819,7 @@
       "Arena Sport 3 Hrvatska HD",
       "Arena Sport 3 Srbija HD",
       "beIN Sports MENA 8 HD",
+      "Cablenet Sports 2 HD",
       "DAZN Deutsch",
       "DAZN España",
       "Eleven Sports 2 Polska HD",
@@ -792,6 +838,16 @@
   },
   {
     "Date": "2027-01-02",
+    "Start_Time": "21:30",
+    "End_Time": "00:30",
+    "League": "Saudi Pro League",
+    "Matchup": "Al Wasl vs Al Nasr",
+    "Services": [
+      "Thriller TV+"
+    ]
+  },
+  {
+    "Date": "2027-01-02",
     "Start_Time": "22:00",
     "End_Time": "01:00",
     "League": "Saudi Pro League",
@@ -799,6 +855,28 @@
     "Services": [
       "FOX Deportes",
       "FOX Soccer Plus"
+    ]
+  },
+  {
+    "Date": "2027-01-02",
+    "Start_Time": "22:00",
+    "End_Time": "01:00",
+    "League": "Saudi Pro League",
+    "Matchup": "Al Qadisiyah vs Al Khaleej",
+    "Services": [
+      "Azam Sports 5 HD",
+      "Como TV",
+      "DAZN Deutsch",
+      "DAZN France",
+      "M+ #Vamos Bar 1",
+      "M+ Liga de Campeones HD",
+      "M+ Vamos 1 España HD",
+      "New World Sport 1 Mauritius",
+      "Okko Futbol HD",
+      "Sportdigital FUSSBALL HD",
+      "Sportitalia HD",
+      "SuperSport ESPN HD",
+      "Thmanyah KSA"
     ]
   },
   {
@@ -840,6 +918,7 @@
       "Eleven Sports 1 Polska HD",
       "Fast Sports",
       "Go3 Sport 2 Baltic HD",
+      "LaLiga TV Bar 4",
       "Magenta Hellas Sport 1 HD",
       "MATCH! Futbol 1 HD",
       "MAX Sport 3 Bulgaria HD",
@@ -1005,6 +1084,21 @@
     ]
   },
   {
+    "Date": "2027-01-02",
+    "Start_Time": "23:00",
+    "End_Time": "02:00",
+    "League": "La Liga",
+    "Matchup": "Real Valladolid vs Burgos",
+    "Services": [
+      "beIN Sports MENA 4 HD",
+      "DAZN España",
+      "DAZN Norge",
+      "DAZN Sverige",
+      "LaLiga Hypermotion HD",
+      "LaLiga TV Bar 2"
+    ]
+  },
+  {
     "Date": "2027-01-03",
     "Start_Time": "01:15",
     "End_Time": "04:15",
@@ -1108,6 +1202,7 @@
       "Fast Sports",
       "Go3 Sport 1 Baltic HD",
       "Idman TV HD",
+      "LaLiga TV Bar 3",
       "LaLiga TV Bar HD",
       "Magenta Hellas Sport 3 League",
       "MATCH! Futbol 2 HD",
@@ -1131,6 +1226,29 @@
       "TV2 Play Norge",
       "ViaPlay Norge HD",
       "Ziggo Sport 1 HD"
+    ]
+  },
+  {
+    "Date": "2027-01-03",
+    "Start_Time": "01:30",
+    "End_Time": "04:30",
+    "League": "La Liga",
+    "Matchup": "Granada vs Almería",
+    "Services": [
+      "beIN Sports 2 HD",
+      "beIN Sports MENA 3 HD",
+      "DAZN España",
+      "DAZN Norge",
+      "DAZN Sverige",
+      "LaLiga Hypermotion 2",
+      "LaLiga Hypermotion HD",
+      "LaLiga TV Bar 2",
+      "LaLiga TV Bar 4",
+      "Orange Fútbol 2 HD",
+      "Premier Sports GB Player HD",
+      "Prima Sport RO PPV 1",
+      "S Sport+ Streaming",
+      "TSN Malta 1 HD"
     ]
   },
   {
@@ -1160,6 +1278,7 @@
       "Eleven Sports 3 Polska HD",
       "Fast Sports",
       "Go3 Sport 2 Baltic HD",
+      "LaLiga TV Bar 4",
       "Magenta Hellas Sport 1 HD",
       "MATCH! Futbol 1 HD",
       "MAX Sport 3 Bulgaria HD",
@@ -1637,6 +1756,7 @@
       "ESPN+ USA",
       "Fast Sports",
       "Idman TV HD",
+      "LaLiga TV Bar HD",
       "M+ LaLiga 2 HD",
       "M+ LaLiga 2 HDR",
       "Magenta Hellas Sport 4 League",
@@ -1694,6 +1814,7 @@
       "Disney+ UK",
       "ESPN+ USA",
       "Fast Sports",
+      "LaLiga TV Bar 2",
       "Magenta Hellas Sport 3 League",
       "MATCH! Futbol 2 HD",
       "Prima Sport RO 3 HD",
@@ -1757,6 +1878,7 @@
       "Fast Sports",
       "Go3 Sport 1 Baltic HD",
       "HBO Max",
+      "LaLiga TV Bar 4",
       "Magenta Hellas Sport 1 HD",
       "MATCH! Futbol 1 HD",
       "MATCH! Russia HD",
