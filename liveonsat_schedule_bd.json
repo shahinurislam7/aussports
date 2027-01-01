@@ -140,6 +140,20 @@
     "Start_Time": "01:30",
     "End_Time": "04:30",
     "League": "Premier League",
+    "Matchup": "Leeds United - Everton",
+    "Services": [
+      "Sling TV",
+      "NBC Universo",
+      "TeleXitos",
+      "USA Network",
+      "DAZN Canada"
+    ]
+  },
+  {
+    "Date": "2027-01-02",
+    "Start_Time": "01:30",
+    "End_Time": "04:30",
+    "League": "Premier League",
     "Matchup": "Leeds United vs Everton",
     "Services": [
       "Arena Cloud TV",
@@ -208,6 +222,19 @@
       "ViaPlay Suomi HD",
       "ViaPlay Sverige HD",
       "VOYO Pro TV Romania"
+    ]
+  },
+  {
+    "Date": "2027-01-02",
+    "Start_Time": "18:00",
+    "End_Time": "21:00",
+    "League": "Premier League",
+    "Matchup": "Brighton & Hove Albion - Manchester United",
+    "Services": [
+      "Sling TV",
+      "Telemundo",
+      "USA Network",
+      "DAZN Canada"
     ]
   },
   {
@@ -429,6 +456,55 @@
     "Matchup": "Al Diriyah vs Al Shabab",
     "Services": [
       "Thmanyah KSA"
+    ]
+  },
+  {
+    "Date": "2027-01-02",
+    "Start_Time": "20:30",
+    "End_Time": "23:30",
+    "League": "Premier League",
+    "Matchup": "Arsenal FC - Ipswich Town",
+    "Services": [
+      "Peacock",
+      "NBCS Network",
+      "DAZN Canada"
+    ]
+  },
+  {
+    "Date": "2027-01-02",
+    "Start_Time": "20:30",
+    "End_Time": "23:30",
+    "League": "Premier League",
+    "Matchup": "Brentford - Crystal Palace",
+    "Services": [
+      "Peacock",
+      "NBCSN Extra",
+      "DAZN Canada"
+    ]
+  },
+  {
+    "Date": "2027-01-02",
+    "Start_Time": "20:30",
+    "End_Time": "23:30",
+    "League": "Premier League",
+    "Matchup": "Liverpool FC - Coventry City",
+    "Services": [
+      "Sling TV",
+      "Telemundo",
+      "USA Network",
+      "DAZN Canada"
+    ]
+  },
+  {
+    "Date": "2027-01-02",
+    "Start_Time": "20:30",
+    "End_Time": "23:30",
+    "League": "Premier League",
+    "Matchup": "Nottingham Forest - Fulham",
+    "Services": [
+      "Peacock",
+      "NBCSN Extra",
+      "DAZN Canada"
     ]
   },
   {
@@ -872,6 +948,21 @@
     "Start_Time": "23:00",
     "End_Time": "02:00",
     "League": "Premier League",
+    "Matchup": "AFC Bournemouth - Aston Villa",
+    "Services": [
+      "Sling TV",
+      "Peacock",
+      "NBC",
+      "NBC Universo",
+      "TeleXitos",
+      "Show more"
+    ]
+  },
+  {
+    "Date": "2027-01-02",
+    "Start_Time": "23:00",
+    "End_Time": "02:00",
+    "League": "Premier League",
     "Matchup": "Bournemouth vs Aston Villa",
     "Services": [
       "Arena Cloud TV",
@@ -1273,6 +1364,17 @@
     "Date": "2027-01-03",
     "Start_Time": "19:30",
     "End_Time": "22:30",
+    "League": "Premier League",
+    "Matchup": "Chelsea - Newcastle United",
+    "Services": [
+      "NBC Universo",
+      "DAZN Canada"
+    ]
+  },
+  {
+    "Date": "2027-01-03",
+    "Start_Time": "19:30",
+    "End_Time": "22:30",
     "League": "Serie A",
     "Matchup": "Udinese - Atalanta",
     "Services": [
@@ -1460,6 +1562,19 @@
       "TV2 Sport Premium HD",
       "ViaPlay Norge HD",
       "Ziggo Sport 1 HD"
+    ]
+  },
+  {
+    "Date": "2027-01-03",
+    "Start_Time": "22:00",
+    "End_Time": "01:00",
+    "League": "Premier League",
+    "Matchup": "Manchester City - Tottenham Hotspur",
+    "Services": [
+      "Sling TV",
+      "Telemundo",
+      "USA Network",
+      "DAZN Canada"
     ]
   },
   {
