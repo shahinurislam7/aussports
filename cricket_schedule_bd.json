@@ -6,9 +6,6 @@
     "League": "Big Bash League",
     "Matchup": "Melbourne Renegades vs Sydney Sixers",
     "Services": [
-      "Melbourne Renegades",
-      "Sydney Sixers",
-      "EUROSPORT INDIA",
       "Sky Sports Cricket"
     ]
   },
@@ -250,6 +247,12 @@
     "League": "One Day International",
     "Matchup": "India vs Zimbabwe",
     "Services": [
+      "India",
+      "Zimbabwe",
+      "JIOHOTSTAR STAR SPORTS 2 TATA PLAY 4K",
+      "JioHotstar",
+      "STAR SPORTS 2",
+      "TATA PLAY 4K",
       "TNT Sports",
       "HBO Max",
       "TNT Sports 2"
