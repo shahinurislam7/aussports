@@ -1,37 +1,6 @@
 [
   {
     "Date": "2027-01-01",
-    "Start_Time": "18:20",
-    "End_Time": "21:20",
-    "League": "Saudi Pro League",
-    "Matchup": "Abha Club vs Al Fateh",
-    "Services": [
-      "DAZN France",
-      "Thmanyah KSA"
-    ]
-  },
-  {
-    "Date": "2027-01-01",
-    "Start_Time": "19:30",
-    "End_Time": "22:30",
-    "League": "Saudi Pro League",
-    "Matchup": "NEOM SC vs Al Ahli",
-    "Services": [
-      "Como TV",
-      "Fast Sports TV Armenia",
-      "Okko Futbol HD",
-      "Sport TV1 Portugal HD",
-      "Sportdigital FUSSBALL HD",
-      "Sportitalia HD",
-      "SportKlub 1 Hrvatska HD",
-      "SportKlub 1 Slovenija HD",
-      "Spíler 1 TV Hungary HD",
-      "Strike TV Czechia",
-      "Thmanyah KSA"
-    ]
-  },
-  {
-    "Date": "2027-01-01",
     "Start_Time": "22:00",
     "End_Time": "01:00",
     "League": "Saudi Pro League",
