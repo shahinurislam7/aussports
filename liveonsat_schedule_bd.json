@@ -4,19 +4,6 @@
     "Start_Time": "18:00",
     "End_Time": "21:00",
     "League": "Premier League",
-    "Matchup": "Brighton & Hove Albion - Manchester United",
-    "Services": [
-      "Sling TV",
-      "Telemundo",
-      "USA Network",
-      "DAZN Canada"
-    ]
-  },
-  {
-    "Date": "2027-01-02",
-    "Start_Time": "18:00",
-    "End_Time": "21:00",
-    "League": "Premier League",
     "Matchup": "Brighton vs Manchester United",
     "Services": [
       "Arena Cloud TV",
@@ -173,18 +160,6 @@
     "Matchup": "Al Faisaly vs Al Riyadh",
     "Services": [
       "Thmanyah KSA"
-    ]
-  },
-  {
-    "Date": "2027-01-02",
-    "Start_Time": "19:30",
-    "End_Time": "22:30",
-    "League": "Serie A",
-    "Matchup": "Fiorentina - Lazio",
-    "Services": [
-      "Paramount+",
-      "NBC Universo",
-      "DAZN Canada"
     ]
   },
   {
