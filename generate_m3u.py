@@ -19,16 +19,16 @@ from PIL import Image, ImageDraw, ImageFilter, ImageFont
 # ==================== CONFIGURATION ====================
 BANGLADESH_TZ = pytz.timezone("Asia/Dhaka")
 
-GITHUB_RAW_BASE = "https://raw.githubusercontent.com/sani3122/sanify/main"
-GITHUB_REFS_RAW_BASE = "https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main"
+GITHUB_RAW_BASE = "https://raw.githubusercontent.com/shahinurislam7/sanify/main"
+GITHUB_REFS_RAW_BASE = "https://raw.githubusercontent.com/shahinurislam7/sanify/refs/heads/main"
 BRANDING_TEXT = "SANIFY TV"
 
 FOOTBALL_JSON_LOCAL = "liveonsat_schedule_bd.json"
 CRICKET_JSON_LOCAL = "cricket_schedule_bd.json"
 CHANNELS_TXT_LOCAL = "channels.txt"
 
-FOOTBALL_JSON_URL = f"{GITHUB_RAW_BASE}/liveonsat_schedule_bd.json"
-CRICKET_JSON_URL = f"{GITHUB_RAW_BASE}/cricket_schedule_bd.json"
+FOOTBALL_JSON_URL = "https://raw.githubusercontent.com/shahinurislam7/sanify/refs/heads/main/liveonsat_schedule_bd.json"
+CRICKET_JSON_URL = "https://raw.githubusercontent.com/shahinurislam7/sanify/refs/heads/main/cricket_schedule_bd.json"
 CHANNELS_TXT_URL = "https://raw.githubusercontent.com/sani3122/Why/refs/heads/main/channels.txt"
 
 FOOTBALL_ICON_FOLDERS = [
