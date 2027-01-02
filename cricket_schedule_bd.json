@@ -308,5 +308,15 @@
       "HBO Max",
       "TNT Sports 1"
     ]
+  },
+  {
+    "Date": "2027-01-08",
+    "Start_Time": "13:45",
+    "End_Time": "18:15",
+    "League": "Big Bash League",
+    "Matchup": "Brisbane Heat vs Perth Scorchers",
+    "Services": [
+      "Sky Sports Cricket"
+    ]
   }
 ]
