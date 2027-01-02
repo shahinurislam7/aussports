@@ -19,8 +19,8 @@ from PIL import Image, ImageDraw, ImageFilter, ImageFont
 # ==================== CONFIGURATION ====================
 BANGLADESH_TZ = pytz.timezone("Asia/Dhaka")
 
-GITHUB_RAW_BASE = "https://raw.githubusercontent.com/shahinurislam7/sanify/main"
-GITHUB_REFS_RAW_BASE = "https://raw.githubusercontent.com/shahinurislam7/sanify/refs/heads/main"
+GITHUB_RAW_BASE = "https://raw.githubusercontent.com/sani3122/sanify/main"
+GITHUB_REFS_RAW_BASE = "https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main"
 BRANDING_TEXT = "SANIFY TV"
 
 FOOTBALL_JSON_LOCAL = "liveonsat_schedule_bd.json"
